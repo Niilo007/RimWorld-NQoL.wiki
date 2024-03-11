@@ -39,4 +39,8 @@ flowchart TD
   JobGiver_GotoTravelDestination --> tgjo(TryGiveJob) --> goto 
   Pawn --> pem --> emajocc --> fctjf
   CaravanExitMapUtility --> emajocc(ExitMapAndJoinOrCreateCaravan) & fctjf(FindCaravanToJoinFor) --> pem
+  LordToil_ExitMap --> ExitMapBest{{ExitMapBest}} & uadoo(UpdateAllDuties)
+  LordToil_ExitMap --> fltem(LordToil_ExitMap) --> LordToilData_ExitMap
+  uadoo --> ExitMapBest
+  LordToilData -.-> LordToilData_ExitMap
   
