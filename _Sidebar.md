@@ -1,3 +1,3 @@
 [](.)<details><summary>NQualityOfLife.XML</summary>  
-  [NQualityOfLife.XML.Log](.) Log 
-  [](.) AddOrReplace
+  [Log](NQualityOfLife.XML.Log)
+  [AddOrReplace](.)
