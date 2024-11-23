@@ -1,4 +1,4 @@
-* [](.)<details><summary>NQualityOfLife.XML</summary>  
+* <details><summary>NQualityOfLife.XML</summary>  
   * [](.)<details><summary>Log</summary>  
     * [](.)<details><summary>TravelOrLeave</summary>  
       1. JobGiver_GotoTravelDestination
