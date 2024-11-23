@@ -1,6 +1,6 @@
 ### NQualityOfLife.XML
 
-* [](.)<details><summary>Defs</summary>  
+* [](.)<details><summary>Log</summary>  
   * [](.)<details><summary>DutyDef</summary>  
     * [](.)<details><summary>TravelOrLeave</summary>  
       1. JobGiver_GotoTravelDestination
