@@ -1,6 +1,6 @@
-* <details><summary>NQualityOfLife.XML</summary>  
-  * [](.)<details><summary>Log</summary>  
-    * [](.)<details><summary>TravelOrLeave</summary>  
+[](.)<details><summary>NQualityOfLife.XML</summary>  
+  [](.)<details><summary>Log</summary>  
+    [](.)<details><summary>TravelOrLeave</summary>  
       1. JobGiver_GotoTravelDestination
       2. JobGiver_ExitMapRandom
     * [](.)<details><summary>PrisonerEscape</summary>  
