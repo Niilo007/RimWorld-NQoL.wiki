@@ -1,3 +1,4 @@
 * [](.)<details><summary>NQualityOfLife.XML</summary>  
   * [Log](NQualityOfLife.XML.Log)
-  * [AddOrReplace](.)
+  * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
+  * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
