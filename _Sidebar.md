@@ -2,6 +2,7 @@
   * [Log](NQualityOfLife.XML.Log)
   * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
   * [AddDeep](NQualityOfLife.XML.AddDeep)
+  * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
   * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
   * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled) 
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
