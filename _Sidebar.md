@@ -1,4 +1,4 @@
-### Modding Helper Documentation
+### NQualityOfLife.XML
 
 * [](.)<details><summary>Defs</summary>  
   * [](.)<details><summary>DutyDef</summary>  
