@@ -1,0 +1,1 @@
+Documentation for NQualityOfLife.XML operations
