@@ -5,7 +5,8 @@
   * [AddDeep](NQualityOfLife.XML.AddDeep)
   * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
   * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
-  * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled) 
+  * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
+  * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
   * [SetAttribute](NQualityOfLife.XML.SetAttribute)
 * [](.)<details><summary>NQualityOfLife.PlaceWorkers</summary>  
