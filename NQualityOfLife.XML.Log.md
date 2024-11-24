@@ -1,3 +1,14 @@
+## XML
+
+```xml
+<Operation Class="NQualityOfLife.XML.Log">
+	<text>string<text>
+	<warning>string<warning>
+	<error>string<error>
+	<debug>bool<debug>
+</Operation>
+```
+
 ## Usage
 
 ```xml
