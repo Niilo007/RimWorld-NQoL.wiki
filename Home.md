@@ -1,5 +1,5 @@
 # NQualityOfLife
-* [](.)<details><summary>XML</summary>  
+* [](.)<details><summary>NQualityOfLife.XML</summary>  
   * [Log](NQualityOfLife.XML.Log)
   * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
   * [AddDeep](NQualityOfLife.XML.AddDeep)
@@ -8,7 +8,14 @@
   * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled) 
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
   * [SetAttribute](NQualityOfLife.XML.SetAttribute)
-* [](.)<details><summary>Utils</summary>  
+* [](.)<details><summary>NQualityOfLife.PlaceWorkers</summary>  
+    * [PlaceWorker_NQoL_NeverAdjacentTo](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo)
+    * [PlaceWorker_NQoL_NeverAdjacentTo_Bed](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo_Bed)
+* [](.)<details><summary>NQualityOfLife.Medical</summary>  
+* [](.)<details><summary>NQualityOfLife.Progression</summary>  
+* [](.)<details><summary>NQualityOfLife.UI_</summary>  
+  * [](NQualityOfLife.UI_.HyperLinks)<details><summary>HyperLinks</summary>  
+* [](.)<details><summary>NQualityOfLife.Utils</summary>  
   * [](NQualityOfLife.Utils.Log)<details><summary>Log</summary>  
     * [Message](NQualityOfLife.Utils.Log.Message)
     * [Warning](NQualityOfLife.Utils.Log.Warning)
@@ -72,3 +79,4 @@
     * [GetHomeOwner](NQualityOfLife.Utils.RoomExtensions.GetHomeOwner)
     * [DoorWays](NQualityOfLife.Utils.RoomExtensions.DoorWays)
     * [Doors](NQualityOfLife.Utils.RoomExtensions.Doors)
+  * [](NQualityOfLife.Utils.XML)<details><summary>XML</summary>  
