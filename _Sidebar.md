@@ -7,3 +7,5 @@
   * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled) 
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
   * [SetAttribute](NQualityOfLife.XML.SetAttribute)
+* [](.)<details><summary>NQualityOfLife.Utils</summary>  
+  * [Log](NQualityOfLife.Utils.Log)
