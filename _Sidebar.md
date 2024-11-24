@@ -8,4 +8,29 @@
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
   * [SetAttribute](NQualityOfLife.XML.SetAttribute)
 * [](.)<details><summary>NQualityOfLife.Utils</summary>  
-  * [Log](NQualityOfLife.Utils.Log)
+  * [](NQualityOfLife.Utils.Log)<details><summary>Log</summary>  
+    * [Message](NQualityOfLife.Utils.Log.Message)
+    * [Warning](NQualityOfLife.Utils.Log.Warning)
+    * [Error](NQualityOfLife.Utils.Log.Error)
+  * [](NQualityOfLife.Utils.LogParamExtensions)<details><summary>LogParamExtensions</summary>  
+    * [OrNull](NQualityOfLife.Utils.LogParamExtensions.OrNull)
+    * [AsParam](NQualityOfLife.Utils.LogParamExtensions.AsParam)
+    * [AndParams](NQualityOfLife.Utils.LogParamExtensions.AndParams)
+    * [AndMethodParams](NQualityOfLife.Utils.LogParamExtensions.AndMethodParams)
+    * [AsNamedParam](NQualityOfLife.Utils.LogParamExtensions.AsNamedParam)
+  * [](NQualityOfLife.Utils.ThingExtensions)<details><summary>ThingExtensions</summary>  
+    * [IsThingOrFrameOrBlueprintOfDef](NQualityOfLife.Utils.ThingExtensions.IsThingOrFrameOrBlueprintOfDef)
+    * [IsThingOrFrameOrBlueprintOfType](NQualityOfLife.Utils.ThingExtensions.IsThingOrFrameOrBlueprintOfType)
+    * [SameOrFriendlyFaction](NQualityOfLife.Utils.ThingExtensions.SameOrFriendlyFaction)
+    * [AllPrerequisites](NQualityOfLife.Utils.ThingExtensions.AllPrerequisites)
+  * [](NQualityOfLife.Utils.ListExtensions)<details><summary>ListExtensions</summary>  
+    * [GetTypeWithHighestValueInDictionary](NQualityOfLife.Utils.ListExtensions.GetTypeWithHighestValueInDictionary)
+    * [GetTypeWithMostDuplicates](NQualityOfLife.Utils.ListExtensions.GetTypeWithMostDuplicates)
+    * [CountDuplicatesInAList](NQualityOfLife.Utils.ListExtensions.CountDuplicatesInAList)
+    * [RemoveDuplicates_ToList](NQualityOfLife.Utils.ListExtensions.RemoveDuplicates_ToList)
+    * [RemoveDuplicates](NQualityOfLife.Utils.ListExtensions.RemoveDuplicates)
+    * [RemoveAllInstancesWithDuplicates](NQualityOfLife.Utils.ListExtensions.RemoveAllInstancesWithDuplicates)
+    * [RemoveAllInstancesWithDuplicates_ToList](NQualityOfLife.Utils.ListExtensions.RemoveAllInstancesWithDuplicates_ToList)
+    * [ContainsAny](NQualityOfLife.Utils.ListExtensions.ContainsAny)
+    * [ContainsAll](NQualityOfLife.Utils.ListExtensions.ContainsAll)
+    * [IsAny](NQualityOfLife.Utils.ListExtensions.IsAny)
