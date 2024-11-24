@@ -12,6 +12,10 @@
     * [PlaceWorker_NQoL_NeverAdjacentTo](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo)
     * [PlaceWorker_NQoL_NeverAdjacentTo_Bed](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo_Bed)
 * [](.)<details><summary>NQualityOfLife.Medical</summary>  
+  * [](NQualityOfLife.Medical.Surgery)<details><summary>Surgery</summary>  
+    * [](NQualityOfLife.Medical.Surgery.Utils_Surgery)<details><summary>Utils_Surgery</summary>  
+      * [CanEverFail](NQualityOfLife.Medical.Surgery.CanEverFail)
+      * [RestorePartAndSpawnAllPreviousParts](NQualityOfLife.Medical.Surgery.RestorePartAndSpawnAllPreviousParts)
 * [](.)<details><summary>NQualityOfLife.Progression</summary>  
 * [](.)<details><summary>NQualityOfLife.UI_</summary>  
   * [](NQualityOfLife.UI_.HyperLinks)<details><summary>HyperLinks</summary>  
