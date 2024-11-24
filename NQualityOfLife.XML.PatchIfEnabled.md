@@ -1,3 +1,18 @@
+## XML
+
+```xml
+<Operation Class="NQualityOfLife.XML.PatchIfEnabled">
+	<settingKey>string</settingKey>
+	<debugAlwaysEnabled>false</debugAlwaysEnabled>
+	<enabled Class="PatchOperation">
+
+	</enabled>
+	<disabled Class="PatchOperation">
+
+	</disabled>
+</Operation>
+```
+
 ## Usage
 
 ```xml
