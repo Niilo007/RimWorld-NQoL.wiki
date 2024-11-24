@@ -1,46 +1,74 @@
-### Modding Helper Documentation
-
-* [](.)<details><summary>Defs</summary>  
-  * [](.)<details><summary>DutyDef</summary>  
-    * [](.)<details><summary>TravelOrLeave</summary>  
-      1. JobGiver_GotoTravelDestination
-      2. JobGiver_ExitMapRandom
-    * [](.)<details><summary>PrisonerEscape</summary>  
-      1. JobGiver_GotoTravelDestination
-  * [](.)<details><summary>JobDef</summary>  
-    * [](.)<details><summary>Goto</summary>  
-      1. JobDriver_Goto
-* [](.)<details><summary>Rimworld</summary>  
-  * [](.)<details><summary>IncidentWorker</summary>  
-    * [](.)<details><summary>IncidentWorker_GiveQuest</summary>  
-      * [](.)<details><summary>IncidentWorker_GiveQuest_Map</summary>  
-        1. Give world map quests
-  * [](.)<details><summary>PrisonBreakUtility</summary>  
-  * [](.)<details><summary>LordJob</summary>  
-    * [](.)<details><summary>LordJob_PrisonBreak</summary>  
-  * [](.)<details><summary>LordToil</summary>  
-    * [](.)<details><summary>LordToil_Travel</summary>  
-      * [](.)<details><summary>LordToil_PrisonerEscape</summary>  
-    * [](.)<details><summary>LordToil_ExitMap</summary>  
-
-```mermaid
-flowchart TD
-  d{{Defs}} --> dd & jd
-  dd{{DutyDef}} --> tol & pe
-  jd{{JobDef}} --> goto{{Goto}} --> JobDriver_Goto --> mnt(MakeNewToils) --> tem(TryExitMap) --> pem(ExitMap)
-  JobDriver -.-> JobDriver_Goto
-  LordToil -.-> LordToil_ExitMap
-  PrisonBreakUtility --> spbi(StartPrisonBreakIn) --> LordJob_PrisonBreak  
-  LordToil -.-> LordToil_Travel -.-> LordToil_PrisonerEscape 
-  LordToil_PrisonerEscape --> uado(UpdateAllDuties) --> pe{{PrisonerEscape}} --> JobGiver_GotoTravelDestination 
-  LordJob -.-> LordJob_PrisonBreak  --> cg(CreateGraph) --> LordToil_PrisonerEscape & LordToil_ExitMap
-  LordToil_Travel --> uad(UpdateAllDuties) --> tol{{TravelOrLeave}} --> JobGiver_GotoTravelDestination & JobGiver_ExitMapRandom
-  ThinkNode -.-> ThinkNode_JobGiver -.-> JobGiver_GotoTravelDestination & tgj(TryGiveJob)
-  JobGiver_GotoTravelDestination --> tgjo(TryGiveJob) --> goto 
-  Pawn --> pem --> emajocc --> fctjf
-  CaravanExitMapUtility --> emajocc(ExitMapAndJoinOrCreateCaravan) & fctjf(FindCaravanToJoinFor) --> pem
-  LordToil_ExitMap --> ExitMapBest{{ExitMapBest}} & uadoo(UpdateAllDuties)
-  LordToil_ExitMap --> fltem(LordToil_ExitMap) --> LordToilData_ExitMap
-  uadoo --> ExitMapBest
-  LordToilData -.-> LordToilData_ExitMap
-  
+# NQualityOfLife
+* [](.)<details><summary>NQualityOfLife.XML</summary>  
+  * [Log](NQualityOfLife.XML.Log)
+  * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
+  * [AddDeep](NQualityOfLife.XML.AddDeep)
+  * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+  * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+  * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled) 
+  * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
+  * [SetAttribute](NQualityOfLife.XML.SetAttribute)
+* [](.)<details><summary>NQualityOfLife.Utils</summary>  
+  * [](NQualityOfLife.Utils.Log)<details><summary>Log</summary>  
+    * [Message](NQualityOfLife.Utils.Log.Message)
+    * [Warning](NQualityOfLife.Utils.Log.Warning)
+    * [Error](NQualityOfLife.Utils.Log.Error)
+  * [](NQualityOfLife.Utils.LogParamExtensions)<details><summary>LogParamExtensions</summary>  
+    * [OrNull](NQualityOfLife.Utils.LogParamExtensions.OrNull)
+    * [AsParam](NQualityOfLife.Utils.LogParamExtensions.AsParam)
+    * [AndParams](NQualityOfLife.Utils.LogParamExtensions.AndParams)
+    * [AndMethodParams](NQualityOfLife.Utils.LogParamExtensions.AndMethodParams)
+    * [AsNamedParam](NQualityOfLife.Utils.LogParamExtensions.AsNamedParam)
+  * [](NQualityOfLife.Utils.ThingExtensions)<details><summary>ThingExtensions</summary>  
+    * [IsThingOrFrameOrBlueprintOfDef](NQualityOfLife.Utils.ThingExtensions.IsThingOrFrameOrBlueprintOfDef)
+    * [IsThingOrFrameOrBlueprintOfType](NQualityOfLife.Utils.ThingExtensions.IsThingOrFrameOrBlueprintOfType)
+    * [SameOrFriendlyFaction](NQualityOfLife.Utils.ThingExtensions.SameOrFriendlyFaction)
+    * [AllPrerequisites](NQualityOfLife.Utils.ThingExtensions.AllPrerequisites)
+  * [](NQualityOfLife.Utils.ListExtensions)<details><summary>ListExtensions</summary>  
+    * [GetTypeWithHighestValueInDictionary](NQualityOfLife.Utils.ListExtensions.GetTypeWithHighestValueInDictionary)
+    * [GetTypeWithMostDuplicates](NQualityOfLife.Utils.ListExtensions.GetTypeWithMostDuplicates)
+    * [CountDuplicatesInAList](NQualityOfLife.Utils.ListExtensions.CountDuplicatesInAList)
+    * [RemoveDuplicates_ToList](NQualityOfLife.Utils.ListExtensions.RemoveDuplicates_ToList)
+    * [RemoveDuplicates](NQualityOfLife.Utils.ListExtensions.RemoveDuplicates)
+    * [RemoveAllInstancesWithDuplicates](NQualityOfLife.Utils.ListExtensions.RemoveAllInstancesWithDuplicates)
+    * [RemoveAllInstancesWithDuplicates_ToList](NQualityOfLife.Utils.ListExtensions.RemoveAllInstancesWithDuplicates_ToList)
+    * [ContainsAny](NQualityOfLife.Utils.ListExtensions.ContainsAny)
+    * [ContainsAll](NQualityOfLife.Utils.ListExtensions.ContainsAll)
+    * [IsAny](NQualityOfLife.Utils.ListExtensions.IsAny)
+  * [](NQualityOfLife.Utils.PawnExtensions)<details><summary>PawnExtensions</summary>  
+    * [CanEverBond](NQualityOfLife.Utils.PawnExtensions.CanEverBond)
+    * [CanBond](NQualityOfLife.Utils.PawnExtensions.CanBond)
+    * [Starving](NQualityOfLife.Utils.PawnExtensions.Starving)
+    * [GetHediff_Fast](NQualityOfLife.Utils.PawnExtensions.GetHediff_Fast)
+    * [Capable](NQualityOfLife.Utils.PawnExtensions.Capable)
+    * [CanDraft](NQualityOfLife.Utils.PawnExtensions.CanDraft)
+    * [DraftIfCan](NQualityOfLife.Utils.PawnExtensions.DraftIfCan)
+    * [CanReach_Fast](NQualityOfLife.Utils.PawnExtensions.CanReach_Fast)
+    * [IsBrawler](NQualityOfLife.Utils.PawnExtensions.IsBrawler)
+    * [HasTrait](NQualityOfLife.Utils.PawnExtensions.HasTrait)
+    * [HasAWeapon](NQualityOfLife.Utils.PawnExtensions.HasAWeapon)
+    * [CapableOfViolence](NQualityOfLife.Utils.PawnExtensions.CapableOfViolence)
+    * [IsPregnant](NQualityOfLife.Utils.PawnExtensions.IsPregnant)
+    * [Pregnancy](NQualityOfLife.Utils.PawnExtensions.Pregnancy)
+    * [IsRelatedTo](NQualityOfLife.Utils.PawnExtensions.IsRelatedTo)
+    * [IsHomeOwner](NQualityOfLife.Utils.PawnExtensions.IsHomeOwner)
+    * [Home](NQualityOfLife.Utils.PawnExtensions.Home)
+    * [IsRelatedToAnyHomeOwner](NQualityOfLife.Utils.PawnExtensions.IsRelatedToAnyHomeOwner)
+    * [IsOccupantOf](NQualityOfLife.Utils.PawnExtensions.IsOccupantOf)
+    * [IsLoverOfAnyOccupant](NQualityOfLife.Utils.PawnExtensions.IsLoverOfAnyOccupant)
+    * [IsPetOfFamily](NQualityOfLife.Utils.PawnExtensions.IsPetOfFamily)
+    * [MyLoverIs](NQualityOfLife.Utils.PawnExtensions.MyLoverIs)
+    * [HasALoverOnMap](NQualityOfLife.Utils.PawnExtensions.HasALoverOnMap)
+    * [MyLoverHasAHome](NQualityOfLife.Utils.PawnExtensions.MyLoverHasAHome)
+  * [](NQualityOfLife.Utils.RoomExtensions)<details><summary>RoomExtensions</summary>  
+    * [Neighbours](NQualityOfLife.Utils.RoomExtensions.Neighbours)
+    * [Cells](NQualityOfLife.Utils.RoomExtensions.Cells)
+    * [EdgeAndWallCells](NQualityOfLife.Utils.RoomExtensions.EdgeAndWallCells)
+    * [EdgeCells](NQualityOfLife.Utils.RoomExtensions.EdgeCells)
+    * [WallsAndCells](NQualityOfLife.Utils.RoomExtensions.WallsAndCells)
+    * [WallCells](NQualityOfLife.Utils.RoomExtensions.WallCells)
+    * [GetHomeID](NQualityOfLife.Utils.RoomExtensions.GetHomeID)
+    * [GetHome](NQualityOfLife.Utils.RoomExtensions.GetHome)
+    * [GetHomeOwner](NQualityOfLife.Utils.RoomExtensions.GetHomeOwner)
+    * [DoorWays](NQualityOfLife.Utils.RoomExtensions.DoorWays)
+    * [Doors](NQualityOfLife.Utils.RoomExtensions.Doors)
