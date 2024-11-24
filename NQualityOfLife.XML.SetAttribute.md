@@ -1,3 +1,17 @@
+## XML
+
+```xml
+<Operation Class="NQualityOfLife.XML.GetOrAddAttribute">
+	<xpath>string</xpath>
+	<attribute>string</attribute>
+	<value>string</value>
+	<toVar>string</toVar>
+	<done Class="PatchOperation">
+	
+	</done>
+</Operation>
+```
+
 ## Usage
 
 ```xml
