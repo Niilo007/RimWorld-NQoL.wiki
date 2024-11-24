@@ -1,5 +1,5 @@
 # NQualityOfLife
-* [](.)<details><summary>NQualityOfLife.XML</summary>  
+* [](.)<details><summary>XML</summary>  
   * [Log](NQualityOfLife.XML.Log)
   * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
   * [AddDeep](NQualityOfLife.XML.AddDeep)
@@ -8,7 +8,7 @@
   * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled) 
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
   * [SetAttribute](NQualityOfLife.XML.SetAttribute)
-* [](.)<details><summary>NQualityOfLife.Utils</summary>  
+* [](.)<details><summary>Utils</summary>  
   * [](NQualityOfLife.Utils.Log)<details><summary>Log</summary>  
     * [Message](NQualityOfLife.Utils.Log.Message)
     * [Warning](NQualityOfLife.Utils.Log.Warning)
