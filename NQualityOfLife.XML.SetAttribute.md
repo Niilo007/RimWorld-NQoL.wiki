@@ -1,14 +1,10 @@
 ## XML
 
 ```xml
-<Operation Class="NQualityOfLife.XML.GetOrAddAttribute">
+<Operation Class="NQualityOfLife.XML.SetAttribute">
 	<xpath>string</xpath>
 	<attribute>string</attribute>
 	<value>string</value>
-	<toVar>string</toVar>
-	<done Class="PatchOperation">
-	
-	</done>
 </Operation>
 ```
 
