@@ -1,3 +1,21 @@
+## XML
+
+```xml
+<Operation Class="NQualityOfLife.XML.AddIfMissing">
+	<xpath>string</xpath>
+	<probeNode>string</probeNode>
+	<value>
+
+	</value>
+	<done Class="PatchOperation">
+
+	</done>
+	<error Class="PatchOperation">
+
+	</error>
+</Operation>
+```
+
 ## Usage
 
 ```xml
