@@ -13,7 +13,16 @@
 </Operation>
 ```
 
+#### Related:
+* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
+
 ## Usage
+
+#### Used In Example:
+* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+* [Verse.PatchOperationSequence](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationSequence)
+* [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndExists">
