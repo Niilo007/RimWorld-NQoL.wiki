@@ -14,6 +14,7 @@
 ```
 
 ## Usage
+Does not currently support using settings from other mods, but this is a planned feature.
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabled">
