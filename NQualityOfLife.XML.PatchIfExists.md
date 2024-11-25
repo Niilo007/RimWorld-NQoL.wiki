@@ -13,8 +13,16 @@
 	<oneOrBothMissing Class="PatchOperation"/>
 </Operation>
 ```
+#### Related:
+* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 
 ## Usage
+
+#### Used In Example:
+* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+* [Verse.PatchOperationRemove](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationRemove)
+* [Log](NQualityOfLife.XML.Log)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfExists">
@@ -28,6 +36,10 @@
 </Operation>
 ```
 
+#### Used In Example:
+* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+* [Verse.PatchOperationRemove](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationRemove)
+
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfExists">
 	<xpath>Defs/ResearchProjectDef[tab="VanillaExpanded"]</xpath>
@@ -37,6 +49,11 @@
 	</onlyProbeExists>
 </Operation>
 ```
+
+#### Used In Example:
+* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+* [AddDeep](NQualityOfLife.XML.AddDeep)
+* [Log](NQualityOfLife.XML.Log)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfExists">
