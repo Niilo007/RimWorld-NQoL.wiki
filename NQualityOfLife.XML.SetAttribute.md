@@ -8,7 +8,14 @@
 </Operation>
 ```
 
+#### Related:
+* [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
+
 ## Usage
+
+#### Used In Example:
+* [SetAttribute](NQualityOfLife.XML.SetAttribute)
+* [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.GetOrAddAttribute">
