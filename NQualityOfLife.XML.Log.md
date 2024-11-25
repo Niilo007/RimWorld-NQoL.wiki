@@ -14,6 +14,8 @@
 ## Usage
 Currently only intended to be used to log NQoL related messages, and does not support other mods using it.
 
+The string nodes support the variable system as long as the input is only and exactly the variable name.
+
 ### Formatting
 
 #### Special Formatting Rules
