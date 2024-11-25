@@ -2,6 +2,7 @@
 
 ```xml
 <NQualityOfLife.Medical.Surgery.RecipeDef>
+	<workerClass>NQualityOfLife.Medical.Surgery.Recipe_InstallArtificialBodyPart</workerClass>
 	<canFail>bool</canFail>
 	<canHarvestNaturalOnSwap>bool</canHarvestNaturalOnSwap>
 	<canHarvestNonNaturalOnSwap>bool</canHarvestNonNaturalOnSwap>
