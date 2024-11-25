@@ -14,6 +14,9 @@
 
 ## Usage
 
+Currently allows invoking methods or property getters that do not take any input parameters.   
+If the invoked method or property has a return type other than void, and `toVar` is given; the result will be converted to string and stored in `toVar`
+
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
 * [Log](NQualityOfLife.XML.Log)
