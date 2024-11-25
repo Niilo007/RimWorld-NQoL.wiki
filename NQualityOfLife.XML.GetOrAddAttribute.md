@@ -12,7 +12,14 @@
 </Operation>
 ```
 
+#### Related:
+* [SetAttribute](NQualityOfLife.XML.SetAttribute)
+
 ## Usage
+
+#### Used In Example:
+* [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
+* [SetAttribute](NQualityOfLife.XML.SetAttribute)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.GetOrAddAttribute">
