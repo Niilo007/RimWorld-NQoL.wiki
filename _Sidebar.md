@@ -8,6 +8,8 @@
   * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
   * [SetAttribute](NQualityOfLife.XML.SetAttribute)
+  * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+  * [StringConcat](NQualityOfLife.XML.StringConcat)
 * [](.)<details><summary>NQualityOfLife.PlaceWorkers</summary>  
     * [PlaceWorker_NQoL_NeverAdjacentTo](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo)
     * [PlaceWorker_NQoL_NeverAdjacentTo_Bed](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo_Bed)
