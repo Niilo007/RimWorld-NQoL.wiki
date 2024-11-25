@@ -1,6 +1,3 @@
-#### Related:
-
-
 ## XML
 
 ```xml
@@ -11,7 +8,17 @@
 </Operation>
 ```
 
+#### Related:
+* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+
+
 ## Usage
+
+#### Used In Example:
+* [StringConcat](NQualityOfLife.XML.StringConcat)
+* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.AddTextVariable">
