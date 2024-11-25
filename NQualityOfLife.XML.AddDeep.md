@@ -1,4 +1,31 @@
+## XML
+```xml
+<Operation Class="NQualityOfLife.XML.AddDeep">
+	<xpath>string</xpath>
+	<probeNode>string</probeNode>
+	<value>
+
+	</value>
+	<deepValue>
+
+	</deepValue>
+	<done Class="PatchOperaion">
+
+	</done>
+	<error Class="PatchOperaion">
+
+	</error>
+</Operation>
+```
+
+#### Related:
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+
 ## Usage
+
+#### Used In Example:
+* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+* [AddDeep](NQualityOfLife.XML.AddDeep)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfExists">
