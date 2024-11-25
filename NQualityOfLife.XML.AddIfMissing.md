@@ -21,6 +21,10 @@
 
 ## Usage
 
+#### Used In Example:
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+* [Verse.PatchOperationAdd](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationAdd)
+
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
 	<xpath>Defs/ResearchProjectDef[defName="Hydroponics"]</xpath>
