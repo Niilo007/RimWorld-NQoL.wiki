@@ -16,6 +16,9 @@
 </Operation>
 ```
 
+#### Related:
+* [AddDeep](NQualityOfLife.XML.AddDeep)
+
 ## Usage
 
 ```xml
