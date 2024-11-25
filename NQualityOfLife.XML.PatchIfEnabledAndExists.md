@@ -18,6 +18,7 @@
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 
 ## Usage
+Does not currently support using settings from other mods, but this is a planned feature.
 
 #### Used In Example:
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
