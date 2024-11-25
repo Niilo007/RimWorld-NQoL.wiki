@@ -14,6 +14,7 @@
 * [](.)<details><summary>NQualityOfLife.Weapons</summary>  
   * [](NQualityOfLife.Weapons.Comps)<details><summary>Comps</summary>  
     * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
+  * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
 * [](.)<details><summary>NQualityOfLife.PlaceWorkers</summary>  
     * [PlaceWorker_NQoL_NeverAdjacentTo](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo)
     * [PlaceWorker_NQoL_NeverAdjacentTo_Bed](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo_Bed)
