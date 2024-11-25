@@ -1,4 +1,25 @@
+## XML
+
+```xml
+<Operation Class="NQualityOfLife.XML.AddOrReplace">
+	<success>Always</success>
+	<xpath>string</xpath>
+	<value>
+
+	</value>
+</Operation>
+```
+
+#### Related:
+* [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
+* [Add](NQualityOfLife.XML.Add)
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+* [AddDeep](NQualityOfLife.XML.AddDeep)
+
 ## Usage
+
+#### Used In Example:
+* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.AddOrReplace">
