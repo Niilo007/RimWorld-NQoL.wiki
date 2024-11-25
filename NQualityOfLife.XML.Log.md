@@ -1,5 +1,4 @@
 ## XML
-
 ```xml
 <Operation Class="NQualityOfLife.XML.Log">
 	<text>string<text>
@@ -13,6 +12,21 @@
 * [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
 
 ## Usage
+Currently only intended to be used to log NQoL related messages, and does not support other mods using it.
+
+### Formatting
+
+#### Special Formatting Rules
+The first instance of `"NQoL"` is always colorized and or added if it was not in the input text.     
+All instances of the string `"Niilo's QoL"` are colored with the specified NQoL identifier color.   
+Text inside `(` & `)` is colored with -> `Utils.Log.Colors.Method_Quote_3_Color`    
+And text inside `'` & `'` is colored with -> `Utils.Log.Colors.Method_Quote_2_Color` and `Utils.Log.Colors.Method_Quote_1_Color_Tag` if multiple.  
+All instances of `"'False'"`, `"'false'"`, `"'True'"` & `"'true'"` are colored with red or green respectively.  
+
+#### Special Formatting Symbols
+The first instance of this: `"###"` string is turned to -> `<color={Utils.Log.Colors.ModWarning_OtherMod_2_Color_Value}>`  
+Any subsequent instances of: `"###"` are then turned to -> `<color={Utils.Log.Colors.ModWarning_OtherMod_Color_Value}>`  
+All instanced of: `"##"` are turned to -> `</color>`  
 
 #### Used In Example:
 * [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
