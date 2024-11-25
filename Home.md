@@ -21,6 +21,7 @@
     * [PlaceWorker_NQoL_NeverAdjacentTo_Bed](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo_Bed)
 * [](.)<details><summary>NQualityOfLife.Medical</summary>  
   * [](NQualityOfLife.Medical.Surgery)<details><summary>Surgery</summary>  
+    * [RecipeDef](NQualityOfLife.Medical.Surgery.RecipeDef)
     * [](NQualityOfLife.Medical.Surgery.Utils_Surgery)<details><summary>Utils_Surgery</summary>  
       * [CanEverFail](NQualityOfLife.Medical.Surgery.CanEverFail)
       * [RestorePartAndSpawnAllPreviousParts](NQualityOfLife.Medical.Surgery.RestorePartAndSpawnAllPreviousParts)
