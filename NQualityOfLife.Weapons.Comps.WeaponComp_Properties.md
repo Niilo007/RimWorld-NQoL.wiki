@@ -15,6 +15,7 @@
 ```
 
 #### Related:
+* [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
 
 ## Usage
 
@@ -22,8 +23,28 @@ Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbCl
 
 #### Used In Example:
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
+* [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
 
 ```xml
+<verbs>
+    <li>
+        <verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_NMS_Gun_Panzerschreck</defaultProjectile>
+        <forcedMissRadius>0</forcedMissRadius>
+        <warmupTime>4.5</warmupTime>
+        <ai_AvoidFriendlyFireRadius>8</ai_AvoidFriendlyFireRadius>
+        <range>35.9</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>RocketswarmLauncher_Fire</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <onlyManualCast>false</onlyManualCast>
+        <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <muzzleFlashScale>20</muzzleFlashScale>
+    </li>
+</verbs>
 <comps Inherit="true">
     <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
         <magazineSize>1</magazineSize>
@@ -39,8 +60,21 @@ Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbCl
 
 #### Used In Example:
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
+* [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
 
 ```xml
+<verbs>
+    <li>
+        <verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_NMS_Gun_M1_Garand</defaultProjectile>
+        <warmupTime>0.85</warmupTime>
+        <range>34.9</range>
+        <soundCast>GunShot_NMS_Gun_M1_Garand</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+    </li>
+</verbs>
 <comps Inherit="true">
     <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
         <magazineSize>8</magazineSize>
