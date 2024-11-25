@@ -11,6 +11,9 @@
   * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
   * [StringConcat](NQualityOfLife.XML.StringConcat)
   * [Invoke](NQualityOfLife.XML.Invoke)
+* [](.)<details><summary>NQualityOfLife.Weapons</summary>  
+  * [](NQualityOfLife.Weapons.Comps)<details><summary>Comps</summary>  
+    * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
 * [](.)<details><summary>NQualityOfLife.PlaceWorkers</summary>  
     * [PlaceWorker_NQoL_NeverAdjacentTo](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo)
     * [PlaceWorker_NQoL_NeverAdjacentTo_Bed](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo_Bed)
