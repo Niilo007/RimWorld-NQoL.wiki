@@ -2,15 +2,15 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndExists">
-	<settingKey>string</settingKey>
-	<debugAlwaysEnabled>false</debugAlwaysEnabled>
-	<xpath>string</xpath>
-	<toVar>string</toVar>
-	<enabledAndExists Class="PatchOperation"/>
-	<disabledAndExists Class="PatchOperation"/>
-	<enabledAndDoesNotExist Class="PatchOperation"/>
-	<disabledAndDoesNotExist Class="PatchOperation"/>
-	<doesNotExist Class="PatchOperation"/>
+    <settingKey>string</settingKey>
+    <debugAlwaysEnabled>false</debugAlwaysEnabled>
+    <xpath>string</xpath>
+    <toVar>string</toVar>
+    <enabledAndExists Class="PatchOperation"/>
+    <disabledAndExists Class="PatchOperation"/>
+    <enabledAndDoesNotExist Class="PatchOperation"/>
+    <disabledAndDoesNotExist Class="PatchOperation"/>
+    <doesNotExist Class="PatchOperation"/>
 </Operation>
 ```
 
@@ -54,14 +54,14 @@ Does not currently support using settings from other mods, but this is a planned
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndExists">
-	<settingKey>NiilosQoL_Settings_Disable_SunLampTimer</settingKey>
-	<xpath>Defs/ThingDef[thingClass="Building_SunLamp" or defName[contains(text(), "SunLamp")]]/comps/li[@Class="CompProperties_Schedule"]</xpath>
-	<toVar>{targetXpathSunLampTimer}</toVar>
-	<enabledAndExists Class="NQualityOfLife.XML.Remove">
-		<xpath>{targetXpathSunLampTimer}</xpath>
-	</enabledAndExists>
-	<doesNotExist Class="NQualityOfLife.XML.Log">
-		<warning>NQoL [W] - (No Action Needed) - Failed to remove sun lamp off period! It was not found or was already removed by some other mod. (NiilosQoL_Settings_Disable_SunLampTimer)</warning>
-	</doesNotExist>
+    <settingKey>NiilosQoL_Settings_Disable_SunLampTimer</settingKey>
+    <xpath>Defs/ThingDef[thingClass="Building_SunLamp" or defName[contains(text(), "SunLamp")]]/comps/li[@Class="CompProperties_Schedule"]</xpath>
+    <toVar>{targetXpathSunLampTimer}</toVar>
+    <enabledAndExists Class="NQualityOfLife.XML.Remove">
+        <xpath>{targetXpathSunLampTimer}</xpath>
+    </enabledAndExists>
+    <doesNotExist Class="NQualityOfLife.XML.Log">
+        <warning>NQoL [W] - (No Action Needed) - Failed to remove sun lamp off period! It was not found or was already removed by some other mod. (NiilosQoL_Settings_Disable_SunLampTimer)</warning>
+    </doesNotExist>
 </Operation>
 ```
