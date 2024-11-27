@@ -19,8 +19,7 @@
 ## Usage
 
 #### Used In Example:
-* [Remove](NQualityOfLife.XML.Remove)
-* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+* [Add](NQualityOfLife.XML.Add)
 
 ```xml
 
