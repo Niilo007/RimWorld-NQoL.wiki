@@ -2,11 +2,12 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.Add">
-	<success>Always</success>
-	<xpath>string</xpath>
-	<value>
+    <success>Always</success>
+    <xpath>string</xpath>
+    <toVar>string</toVar>
+    <value>
 
-	</value>
+    </value>
 </Operation>
 ```
 
