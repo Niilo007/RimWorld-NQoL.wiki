@@ -1,5 +1,7 @@
 * [](.)<details><summary>NQualityOfLife.XML</summary>  
   * [Log](NQualityOfLife.XML.Log)
+  * [Add](NQualityOfLife.XML.Add)
+  * [Remove](NQualityOfLife.XML.Remove)
   * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
   * [AddDeep](NQualityOfLife.XML.AddDeep)
   * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
