@@ -2,17 +2,17 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
-	<xpath>string</xpath>
-	<probeNode>string</probeNode>
-	<value>
+    <xpath>string</xpath>
+    <probeNode>string</probeNode>
+    <value>
 
-	</value>
-	<done Class="PatchOperation">
+    </value>
+    <done Class="PatchOperation">
 
-	</done>
-	<error Class="PatchOperation">
+    </done>
+    <error Class="PatchOperation">
 
-	</error>
+    </error>
 </Operation>
 ```
 
@@ -27,17 +27,17 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
-	<xpath>Defs/ResearchProjectDef[defName="Hydroponics"]</xpath>
-	<probeNode>hiddenPrerequisites</probeNode>
-	<value>
-		<hiddenPrerequisites/>
-	</value>
-	<done Class="PatchOperationAdd">
-		<xpath>Defs/ResearchProjectDef[defName="Hydroponics"]/hiddenPrerequisites</xpath>
-		<value>
-			<li>NQoL_Agriculture_Late</li>
-			<li>NMS_TillingN</li>
-		</value>
-	</done>
+    <xpath>Defs/ResearchProjectDef[defName="Hydroponics"]</xpath>
+    <probeNode>hiddenPrerequisites</probeNode>
+    <value>
+        <hiddenPrerequisites/>
+    </value>
+    <done Class="PatchOperationAdd">
+        <xpath>Defs/ResearchProjectDef[defName="Hydroponics"]/hiddenPrerequisites</xpath>
+        <value>
+            <li>NQoL_Agriculture_Late</li>
+            <li>NMS_TillingN</li>
+        </value>
+    </done>
 </Operation>
 ```
