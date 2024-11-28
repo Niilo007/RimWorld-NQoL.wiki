@@ -3,7 +3,7 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfSetToAndModsLoaded">
     <settingKey>string</settingKey>
-    <debugAlwaysEnabled>false</debugAlwaysEnabled>
+    <debugAlwaysEnabled>bool</debugAlwaysEnabled>
     <mode>string</mode>
     <inverse>bool</inverse>
     <useName>bool</useName>
