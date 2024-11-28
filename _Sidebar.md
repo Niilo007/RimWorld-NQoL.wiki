@@ -3,6 +3,7 @@
   * [Replace](NQualityOfLife.XML.Replace)
   * [Remove](NQualityOfLife.XML.Remove)
   * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
+  * [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
   * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
   * [AddDeep](NQualityOfLife.XML.AddDeep)
   * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
