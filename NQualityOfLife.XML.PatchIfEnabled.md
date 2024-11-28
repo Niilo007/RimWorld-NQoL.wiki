@@ -2,14 +2,14 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabled">
-	<settingKey>string</settingKey>
-	<debugAlwaysEnabled>false</debugAlwaysEnabled>
-	<enabled Class="PatchOperation">
+    <settingKey>string</settingKey>
+    <debugAlwaysEnabled>false</debugAlwaysEnabled>
+    <enabled Class="PatchOperation">
 
-	</enabled>
-	<disabled Class="PatchOperation">
+    </enabled>
+    <disabled Class="PatchOperation">
 
-	</disabled>
+    </disabled>
 </Operation>
 ```
 
@@ -29,28 +29,28 @@ Does not currently support using settings from other mods, but this is a planned
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabled">
-	<settingKey>NiilosQoL_Settings_Research_Changes_A</settingKey>
-	<enabled Class="PatchOperationSequence">
-		<operations>
-			<li Class="PatchOperationAdd">
-				<xpath>Defs</xpath>
-				<value>
-					<ResearchProjectDef ParentName="NQoL_Progression_Project">
-						<defName>NQoL_Trapping_Research</defName>
-						<label>trapping</label>
-						<description>Learn how to make simple traps.</description>
-						<baseCost>50</baseCost>
-						<techLevel>Neolithic</techLevel>
-						<tags>
-							<li>ClassicStart</li>
-							<li>TribalStart</li>
-						</tags>
-						<researchViewX>0.00</researchViewX>
-						<researchViewY>4.80</researchViewY>
-					</ResearchProjectDef>
-				</value>
-			</li>
-		</operations>
-	</enabled>
+    <settingKey>NiilosQoL_Settings_Research_Changes_A</settingKey>
+    <enabled Class="PatchOperationSequence">
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs</xpath>
+                <value>
+                    <ResearchProjectDef ParentName="NQoL_Progression_Project">
+                        <defName>NQoL_Trapping_Research</defName>
+                        <label>trapping</label>
+                        <description>Learn how to make simple traps.</description>
+                        <baseCost>50</baseCost>
+                        <techLevel>Neolithic</techLevel>
+                        <tags>
+                            <li>ClassicStart</li>
+                            <li>TribalStart</li>
+                        </tags>
+                        <researchViewX>0.00</researchViewX>
+                        <researchViewY>4.80</researchViewY>
+                    </ResearchProjectDef>
+                </value>
+            </li>
+        </operations>
+    </enabled>
 </Operation>
 ```
