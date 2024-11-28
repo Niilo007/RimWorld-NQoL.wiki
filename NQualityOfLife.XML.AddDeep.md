@@ -68,14 +68,9 @@ Converting the above to:
         [not(defName="NQoL_Trapping_Research")]
         [not(prerequisites/li="NQoL_Trapping_Research")]
     </xpath>
+    <toVar>{TrapsXpath}</toVar>
     <exists Class="NQualityOfLife.XML.AddDeep">
-        <xpath>
-            Defs/ResearchProjectDef
-            [label[contains(text(),"trap") or contains(text(),"IEDs")]]
-            [description[contains(text(),"trap")]]
-            [not(defName="NQoL_Trapping_Research")]
-            [not(prerequisites/li="NQoL_Trapping_Research")]
-        </xpath>
+        <xpath>{TrapsXpath}</xpath>
         <probeNode>hiddenPrerequisites</probeNode>
         <value>
             <hiddenPrerequisites/>
