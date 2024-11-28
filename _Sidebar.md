@@ -8,6 +8,7 @@
   * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
   * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
   * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+  * [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
   * [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
   * [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
