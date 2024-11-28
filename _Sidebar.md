@@ -10,6 +10,7 @@
   * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
   * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
   * [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
+  * [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
   * [SetAttribute](NQualityOfLife.XML.SetAttribute)
   * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
