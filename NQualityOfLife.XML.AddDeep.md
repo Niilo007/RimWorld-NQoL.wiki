@@ -23,6 +23,10 @@
 
 ## Usage
 
+#### Used In Example:
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+* [Verse.PatchOperationAdd](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationAdd)
+
 `AddDeep` is essentially a more streamlined version of this `AddIfMissing` implementation:
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
@@ -41,6 +45,10 @@
 </Operation>
 ```
 Converting the above to:
+
+#### Used In Example:
+* [AddDeep](NQualityOfLife.XML.AddDeep)
+
 ```xml
 <Operation Class="NQualityOfLife.XML.AddDeep">
     <xpath>Defs/ResearchProjectDef[defName="Hydroponics"]</xpath>
