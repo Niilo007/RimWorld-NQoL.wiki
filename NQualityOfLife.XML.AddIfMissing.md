@@ -18,6 +18,8 @@
 
 #### Related:
 * [AddDeep](NQualityOfLife.XML.AddDeep)
+* [Add](NQualityOfLife.XML.Add)
+* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 
 ## Usage
 
