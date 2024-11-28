@@ -1,12 +1,10 @@
 * [](.)<details><summary>NQualityOfLife.XML</summary>  
-  * [Log](NQualityOfLife.XML.Log)
-  * [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
   * [Add](NQualityOfLife.XML.Add)
   * [Replace](NQualityOfLife.XML.Replace)
   * [Remove](NQualityOfLife.XML.Remove)
   * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
-  * [AddDeep](NQualityOfLife.XML.AddDeep)
   * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+  * [AddDeep](NQualityOfLife.XML.AddDeep)
   * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
   * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
   * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
@@ -17,6 +15,8 @@
   * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
   * [StringConcat](NQualityOfLife.XML.StringConcat)
   * [Invoke](NQualityOfLife.XML.Invoke)
+  * [Log](NQualityOfLife.XML.Log)
+  * [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
 * [](.)<details><summary>NQualityOfLife.Weapons</summary>  
   * [](NQualityOfLife.Weapons.Comps)<details><summary>Comps</summary>  
     * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
