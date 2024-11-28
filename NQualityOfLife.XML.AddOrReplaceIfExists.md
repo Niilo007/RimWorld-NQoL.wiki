@@ -2,13 +2,14 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.AddOrReplaceIfExists">
-	<xpath>string</xpath>
-	<value>
+    <xpath>string</xpath>
+    <toVar>string</toVar>
+    <value>
 
-	</value>
-	<doesNotExist Class="PatchOperation">
+    </value>
+    <doesNotExist Class="PatchOperation">
 
-	</doesNotExist>
+    </doesNotExist>
 </Operation>
 ```
 
@@ -26,19 +27,19 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.AddOrReplaceIfExists">
-	<xpath>
-		Defs/ResearchProjectDef
-		[defName[contains(text(),"Net")]]
-		[defName[contains(text(),"Fish")]]
-		[not(defName="NQoL_Trapping_Research")]
-	</xpath>
-	<value>
-		<researchViewX>2.00</researchViewX>
-		<researchViewY>4.80</researchViewY>
-	</value>
-	<doesNotExist Class="NQualityOfLife.XML.Log">
-		<warning>Did not find any fish trap researches to patch!</warning>
-		<debug>true</debug>
-	</doesNotExist>
+    <xpath>
+        Defs/ResearchProjectDef
+        [defName[contains(text(),"Net")]]
+        [defName[contains(text(),"Fish")]]
+        [not(defName="NQoL_Trapping_Research")]
+    </xpath>
+    <value>
+        <researchViewX>2.00</researchViewX>
+        <researchViewY>4.80</researchViewY>
+    </value>
+    <doesNotExist Class="NQualityOfLife.XML.Log">
+        <warning>Did not find any fish trap researches to patch!</warning>
+        <debug>true</debug>
+    </doesNotExist>
 </Operation>
 ```
