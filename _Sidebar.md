@@ -18,6 +18,7 @@
   * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
   * [StringConcat](NQualityOfLife.XML.StringConcat)
   * [Invoke](NQualityOfLife.XML.Invoke)
+  * [Surround](NQualityOfLife.XML.Surround)
   * [Log](NQualityOfLife.XML.Log)
   * [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
 * [](.)<details><summary>NQualityOfLife.Weapons</summary>  
