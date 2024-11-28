@@ -3,6 +3,7 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfExists">
 	<xpath>string</xpath>
+	<toVar>string</toVar>
 	<probe>string</probe>
 	<exists Class="PatchOperation"/>
 	<doesNotExist Class="PatchOperation"/>
