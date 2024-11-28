@@ -4,6 +4,7 @@
 <Operation Class="NQualityOfLife.XML.Remove">
 	<success>Always</success>
 	<xpath>string</xpath>
+	<toVar>string</toVar>
 </Operation>
 ```
 
