@@ -30,7 +30,6 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
     <xpath>Defs/ResearchProjectDef[defName="Hydroponics"]</xpath>
-    <probeNode>hiddenPrerequisites</probeNode>
     <value>
         <hiddenPrerequisites/>
     </value>
@@ -51,7 +50,6 @@ Converting the above to:
 ```xml
 <Operation Class="NQualityOfLife.XML.AddDeep">
     <xpath>Defs/ResearchProjectDef[defName="Hydroponics"]</xpath>
-    <probeNode>hiddenPrerequisites</probeNode>
     <value>
         <hiddenPrerequisites/>
     </value>
@@ -78,7 +76,6 @@ Converting the above to:
     <toVar>{TrapsXpath}</toVar>
     <exists Class="NQualityOfLife.XML.AddDeep">
         <xpath>{TrapsXpath}</xpath>
-        <probeNode>hiddenPrerequisites</probeNode>
         <value>
             <hiddenPrerequisites/>
         </value>
