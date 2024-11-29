@@ -18,6 +18,7 @@
 ```
 
 #### Related:
+* [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
 * [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
 * [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
