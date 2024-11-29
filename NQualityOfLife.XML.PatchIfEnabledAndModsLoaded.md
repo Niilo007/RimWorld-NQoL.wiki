@@ -6,13 +6,16 @@
     <debugAlwaysEnabled>bool</debugAlwaysEnabled>
     <useName>bool</useName>
     <useId>bool</useId>
-    <inverse>bool</inverse>
+    <mode>Any | All | Or | And</mode>
     <mods>
         <li>string</li>
     </mods>
-    <enabled Class="PatchOperation">
+    <loaded Class="PatchOperation">
 
-    </enabled>
+    </loaded>
+    <notLoaded Class="PatchOperation">
+
+    </notLoaded>
     <disabled Class="PatchOperation">
 
     </disabled>
