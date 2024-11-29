@@ -1,4 +1,6 @@
 * [](.)<details><summary>NQualityOfLife.XML</summary>  
+  * [](NQualityOfLife.XML.Vars)<details><summary>Vars</summary>  
+    * [Class](NQualityOfLife.XML.Vars)
   * [Add](NQualityOfLife.XML.Add)
   * [Replace](NQualityOfLife.XML.Replace)
   * [Remove](NQualityOfLife.XML.Remove)
