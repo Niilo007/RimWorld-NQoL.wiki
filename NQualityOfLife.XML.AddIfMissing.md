@@ -3,7 +3,6 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
     <xpath>string</xpath>
-    <probeNode>string</probeNode>
     <value>
 
     </value>
@@ -30,7 +29,6 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
     <xpath>Defs/ResearchProjectDef[defName="Hydroponics"]</xpath>
-    <probeNode>hiddenPrerequisites</probeNode>
     <value>
         <hiddenPrerequisites/>
     </value>
