@@ -11,6 +11,7 @@
   * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
   * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
   * [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
+  * [PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
   * [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
   * [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
