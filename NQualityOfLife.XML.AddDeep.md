@@ -2,7 +2,6 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.AddDeep">
     <xpath>string</xpath>
-    <probeNode>string</probeNode>
     <value>
 
     </value>
