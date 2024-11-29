@@ -6,6 +6,7 @@
     <debugAlwaysEnabled>bool</debugAlwaysEnabled>
     <useName>bool</useName>
     <useId>bool</useId>
+    <inverse>bool</inverse>
     <mods>
         <li>string</li>
     </mods>
