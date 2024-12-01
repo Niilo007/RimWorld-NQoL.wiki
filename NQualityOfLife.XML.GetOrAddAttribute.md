@@ -17,6 +17,8 @@
 
 ## Usage
 
+* If `<toVar>` is provided, the existing `<attribute>` at `<xpath>` is stored in it, else the given attribute in `<value>`.
+
 #### Used In Example:
 * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
 * [SetAttribute](NQualityOfLife.XML.SetAttribute)
