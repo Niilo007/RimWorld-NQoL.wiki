@@ -16,7 +16,7 @@
 
 ## Usage
 
-Used the same way as `Verse.PatchOperationRemove` but supports NQoL variables.
+Used the same way as `Verse.PatchOperationRemove` but supports NQoL xml variables.
 
 #### Used In Example:
 * [Remove](NQualityOfLife.XML.Remove)
