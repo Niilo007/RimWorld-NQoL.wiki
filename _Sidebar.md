@@ -19,6 +19,7 @@
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
   * [SetAttribute](NQualityOfLife.XML.SetAttribute)
   * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+  * [ClearVariable](NQualityOfLife.XML.ClearVariable)
   * [StringConcat](NQualityOfLife.XML.StringConcat)
   * [Invoke](NQualityOfLife.XML.Invoke)
   * [Surround](NQualityOfLife.XML.Surround)
