@@ -3,6 +3,7 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
     <xpath>string</xpath>
+    <toVar>string</toVar>
     <value>
 
     </value>
@@ -21,6 +22,9 @@
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 
 ## Usage
+
+* If `<toVar>` is provided, the given `<xpath>` is saved to it.
+  * Variable names must begin and end with '`{`' & '`}`'
 
 #### Used In Example:
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
