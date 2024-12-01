@@ -21,6 +21,7 @@
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
 * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.AddTextVariable">
@@ -63,5 +64,13 @@
             <designatorDropdown>PatchPack_Coolers</designatorDropdown>
         </value>
     </bothExist>
+</Operation>
+
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{probe}</name>
+</Operation>
+
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{myXpath}</name>
 </Operation>
 ```
