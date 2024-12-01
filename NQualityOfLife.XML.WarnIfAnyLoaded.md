@@ -2,15 +2,15 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.WarnIfAnyLoaded">
-	<text>string<text>
-	<warning>string<warning>
-	<error>string<error>
-	<debug>bool<debug>
-	<useName>bool<useName>
-	<useId>bool<useId>
-	<mods>
-		<li>string</li>
-	</mods>
+    <text>string<text>
+    <warning>string<warning>
+    <error>string<error>
+    <debug>bool<debug>
+    <useName>bool<useName>
+    <useId>bool<useId>
+    <mods>
+        <li>string</li>
+    </mods>
 </Operation>
 ```
 
@@ -26,21 +26,21 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndExists">
-	<settingKey>NiilosQoL_Settings_Warn_About_Mods</settingKey>
-	<xpath>Defs</xpath>
-	<enabledAndExists Class="PatchOperationSequence">
-		<operations>
-			<li Class="NQualityOfLife.XML.WarnIfAnyLoaded">
-				<useName>true</useName>
-				<useId>true</useId>
-				<warning>NQoL Notice - ###Weight price## | Niilo's QoL - Have overlapping functionality! - Sort items by 'value / mass'</warning>
-				<mods>
-					<li>deivisis.weightprice</li>
-					<li>Weight price</li>
-					<li>Weight price (Continued)</li>
-				</mods>
-			</li>
-		</operations>
-	</enabledAndExists>
+    <settingKey>NiilosQoL_Settings_Warn_About_Mods</settingKey>
+    <xpath>Defs</xpath>
+    <enabledAndExists Class="PatchOperationSequence">
+        <operations>
+            <li Class="NQualityOfLife.XML.WarnIfAnyLoaded">
+                <useName>true</useName>
+                <useId>true</useId>
+                <warning>NQoL Notice - ###Weight price## | Niilo's QoL - Have overlapping functionality! - Sort items by 'value / mass'</warning>
+                <mods>
+                    <li>deivisis.weightprice</li>
+                    <li>Weight price</li>
+                    <li>Weight price (Continued)</li>
+                </mods>
+            </li>
+        </operations>
+    </enabledAndExists>
 </Operation>
 ```
