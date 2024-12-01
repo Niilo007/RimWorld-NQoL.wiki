@@ -21,6 +21,7 @@
   * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
   * [ClearVariable](NQualityOfLife.XML.ClearVariable)
   * [StringConcat](NQualityOfLife.XML.StringConcat)
+  * [PrintVariables](NQualityOfLife.XML.PrintVariables)
   * [Invoke](NQualityOfLife.XML.Invoke)
   * [Surround](NQualityOfLife.XML.Surround)
   * [Log](NQualityOfLife.XML.Log)
