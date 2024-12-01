@@ -32,6 +32,7 @@ Used to clear a variable when it is no longer needed.
         <warning>NQoL [W] - (No Action Needed) - Failed to remove sun lamp off period! It was not found or was already removed by some other mod. (NiilosQoL_Settings_Disable_SunLampTimer)</warning>
     </doesNotExist>
 </Operation>
+
 <Operation Class="NQualityOfLife.XML.ClearVariable">
     <name>{targetXpathSunLampTimer}</name>
 </Operation>
@@ -60,6 +61,7 @@ Used to clear a variable when it is no longer needed.
         <warning>Failed to find any fire spreading things!</warning>
     </enabledAndDoesNotExist>
 </Operation>
+
 <Operation Class="NQualityOfLife.XML.ClearVariable">
     <name>{ThingsToPatchWithSparks}</name>
 </Operation>
