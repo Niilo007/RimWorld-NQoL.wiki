@@ -45,3 +45,29 @@
     </done>
 </Operation>
 ```
+
+#### Used In Example:
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+* [Add](NQualityOfLife.XML.Add)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+
+```xml
+<Operation Class="NQualityOfLife.XML.AddIfMissing">
+    <xpath>Defs/ResearchProjectDef[defName="Hydroponics"]</xpath>
+    <toVar>{myXpath}</toVar>
+    <value>
+        <hiddenPrerequisites/>
+    </value>
+    <done Class="NQualityOfLife.XML.Add">
+        <xpath>{myXpath}/hiddenPrerequisites</xpath>
+        <value>
+            <li>NQoL_Agriculture_Late</li>
+            <li>NMS_TillingN</li>
+        </value>
+    </done>
+</Operation>
+
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{myXpath}</name>
+</Operation>
+```
