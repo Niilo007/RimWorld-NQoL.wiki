@@ -16,6 +16,8 @@
 
 ## Usage
 
+Concatenates the given strings, or the text contained in the given variables.
+
 #### Used In Example:
 * [StringConcat](NQualityOfLife.XML.StringConcat)
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
