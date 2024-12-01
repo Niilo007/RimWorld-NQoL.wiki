@@ -8,6 +8,7 @@
 ```
 
 #### Related:
+* [Vars](NQualityOfLife.XML.Vars)
 * [StringConcat](NQualityOfLife.XML.StringConcat)
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
 * [PrintVariables](NQualityOfLife.XML.PrintVariables)
