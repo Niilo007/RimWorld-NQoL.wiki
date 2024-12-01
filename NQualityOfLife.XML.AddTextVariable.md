@@ -35,7 +35,7 @@ Trying to add a variable with an incorrectly formatted name results in the follo
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
 
 The below XML patches result in the following log message:   
-`NQoL - TableButcher description: 'A heavy table for butchering dead creatures into pieces of raw meat. Rotting or dessicated corpses cannot be butchered.'`
+> NQoL - TableButcher description: 'A heavy table for butchering dead creatures into pieces of raw meat. Rotting or dessicated corpses cannot be butchered.'
 
 ```xml
 <Operation Class="NQualityOfLife.XML.AddTextVariable">
