@@ -51,6 +51,7 @@ Does not currently support using settings from other mods, but this is a planned
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 * [Remove](NQualityOfLife.XML.Remove)
 * [Log](NQualityOfLife.XML.Log)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndExists">
@@ -63,6 +64,9 @@ Does not currently support using settings from other mods, but this is a planned
     <doesNotExist Class="NQualityOfLife.XML.Log">
         <warning>NQoL [W] - (No Action Needed) - Failed to remove sun lamp off period! It was not found or was already removed by some other mod. (NiilosQoL_Settings_Disable_SunLampTimer)</warning>
     </doesNotExist>
+</Operation>
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{targetXpathSunLampTimer}</name>
 </Operation>
 ```
 
