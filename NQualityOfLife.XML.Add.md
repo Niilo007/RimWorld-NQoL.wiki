@@ -25,6 +25,9 @@
 
 ## Usage
 
+* If `<toVar>` is provided, the given `<xpath>` is saved to it.
+  * Variable names must begin and end with '`{`' & '`}`'
+
 #### Used In Example:
 * [Add](NQualityOfLife.XML.Add)
 
