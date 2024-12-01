@@ -27,22 +27,28 @@
 
 #### Used In Example:
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
-* [Verse.PatchOperationAdd](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationAdd)
+* [Add](NQualityOfLife.XML.Add)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
 
 `AddDeep` is essentially a more streamlined version of this `AddIfMissing` implementation:
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
     <xpath>Defs/ResearchProjectDef[defName="Hydroponics"]</xpath>
+    <toVar>{myXpath}</toVar>
     <value>
         <hiddenPrerequisites/>
     </value>
-    <done Class="PatchOperationAdd">
-        <xpath>Defs/ResearchProjectDef[defName="Hydroponics"]/hiddenPrerequisites</xpath>
+    <done Class="NQualityOfLife.XML.Add">
+        <xpath>{myXpath}/hiddenPrerequisites</xpath>
         <value>
             <li>NQoL_Agriculture_Late</li>
             <li>NMS_TillingN</li>
         </value>
     </done>
+</Operation>
+
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{myXpath}</name>
 </Operation>
 ```
 Converting the above to:
@@ -64,8 +70,9 @@ Converting the above to:
 ```
 
 #### Used In Example:
-* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
 * [AddDeep](NQualityOfLife.XML.AddDeep)
+* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfExists">
@@ -86,5 +93,9 @@ Converting the above to:
             <li>NQoL_Trapping_Research</li>
         </deepValue>
     </exists>
+</Operation>
+
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{TrapsXpath}</name>
 </Operation>
 ```
