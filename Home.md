@@ -1,5 +1,7 @@
 # NQualityOfLife
 * [](.)<details><summary>NQualityOfLife.XML</summary>  
+  * [](NQualityOfLife.XML.Vars)<details><summary>Vars</summary>  
+    * [Class](NQualityOfLife.XML.Vars)
   * [Add](NQualityOfLife.XML.Add)
   * [Replace](NQualityOfLife.XML.Replace)
   * [Remove](NQualityOfLife.XML.Remove)
@@ -18,6 +20,7 @@
   * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
   * [SetAttribute](NQualityOfLife.XML.SetAttribute)
   * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+  * [ClearVariable](NQualityOfLife.XML.ClearVariable)
   * [StringConcat](NQualityOfLife.XML.StringConcat)
   * [Invoke](NQualityOfLife.XML.Invoke)
   * [Surround](NQualityOfLife.XML.Surround)
