@@ -3,6 +3,9 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.ClearVariable">
     <name>string</name>
+    <names>
+        <li>string</li>
+    </names>
 </Operation>
 ```
 
