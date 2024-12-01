@@ -65,3 +65,31 @@ Does not currently support using settings from other mods, but this is a planned
     </doesNotExist>
 </Operation>
 ```
+
+#### Used In Example:
+* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+* [AddDeep](NQualityOfLife.XML.AddDeep)
+* [Log](NQualityOfLife.XML.Log)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+
+```xml
+<Operation Class="NQualityOfLife.XML.PatchIfEnabledAndExists">
+    <settingKey>spark comp test</settingKey>
+    <debugAlwaysEnabled>true</debugAlwaysEnabled>
+    <xpath>Defs/ThingDef[comps[li[@Class="CompProperties_FireOverlay"]]]</xpath>
+    <toVar>{ThingsToPatchWithSparks}</toVar>
+    <enabledAndExists Class="NQualityOfLife.XML.AddDeep">
+        <xpath>{ThingsToPatchWithSparks}</xpath>
+        <value><comps/></value>
+        <deepValue>
+            <li Class="NQualityOfLife.Comps.FireSpreader_Properties"/>
+        </deepValue>
+    </enabledAndExists>
+    <enabledAndDoesNotExist Class="NQualityOfLife.XML.Log">
+        <warning>Failed to find any fire spreading things!</warning>
+    </enabledAndDoesNotExist>
+</Operation>
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{ThingsToPatchWithSparks}</name>
+</Operation>
+```
