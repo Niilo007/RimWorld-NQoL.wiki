@@ -5,6 +5,7 @@
 ```
 
 #### Related:
+* [Vars](NQualityOfLife.XML.Vars)
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
 * [StringConcat](NQualityOfLife.XML.StringConcat)
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
