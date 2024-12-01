@@ -2,13 +2,15 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.AddTextVariable">
-	<toVar>string</toVar>
-	<value>string</value>
+    <toVar>string</toVar>
+    <value>string</value>
 </Operation>
 ```
 
 #### Related:
 * [StringConcat](NQualityOfLife.XML.StringConcat)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+* [PrintVariables](NQualityOfLife.XML.PrintVariables)
 
 ## Usage
 
