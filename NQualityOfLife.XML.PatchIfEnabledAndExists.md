@@ -27,9 +27,9 @@ Does not currently support using settings from other mods, but this is a planned
 ### Errors
 Setting `debugAlwaysEnabled` to `true` results in the following errors:   
 
-`Config error in Niilo's QoL patch NQualityOfLife.XML.PatchIfEnabledAndExists: debugAlwaysEnabled - Key: 'spark comp test' -> 'NQualityOfLife.XML.PatchIfEnabledAndExists' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\WIP\WIP_SparkComp.xml'! - 'debugAlwaysEnabled' is 'True'!`   
+> Config error in Niilo's QoL patch NQualityOfLife.XML.PatchIfEnabledAndExists: debugAlwaysEnabled - Key: 'spark comp test' -> 'NQualityOfLife.XML.PatchIfEnabledAndExists' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\WIP\WIP_SparkComp.xml'! - 'debugAlwaysEnabled' is 'True'!
 
-`NQoL [E] - debugAlwaysEnabled - Key: 'spark comp test' -> 'NQualityOfLife.XML.PatchIfEnabledAndExists' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\WIP\WIP_SparkComp.xml'! - 'debugAlwaysEnabled' is 'True'!`   
+> NQoL [E] - debugAlwaysEnabled - Key: 'spark comp test' -> 'NQualityOfLife.XML.PatchIfEnabledAndExists' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\WIP\WIP_SparkComp.xml'! - 'debugAlwaysEnabled' is 'True'! 
 
 #### Used In Example:
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
