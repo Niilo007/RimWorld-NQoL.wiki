@@ -25,6 +25,8 @@
 
 ## Usage
 
+Used the same way as `Verse.PatchOperationAdd` but supports NQoL xml variables.
+
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
 
