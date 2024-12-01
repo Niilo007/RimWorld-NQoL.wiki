@@ -2,13 +2,13 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.GetOrAddAttribute">
-	<xpath>string</xpath>
-	<attribute>string</attribute>
-	<value>string</value>
-	<toVar>string</toVar>
-	<done Class="PatchOperation">
+    <xpath>string</xpath>
+    <attribute>string</attribute>
+    <value>string</value>
+    <toVar>string</toVar>
+    <done Class="PatchOperation">
 	
-	</done>
+    </done>
 </Operation>
 ```
 
@@ -23,14 +23,14 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.GetOrAddAttribute">
-	<xpath>Defs/ThingDef[defName="SimpleResearchBench"]</xpath>
-	<attribute>Name</attribute>
-	<value>SimpleResearchBench</value>
-	<toVar>{newOrExistingAttribute}</toVar>
-	<done Class="NQualityOfLife.XML.SetAttribute">
-		<xpath>Defs/ThingDef[defName="NQoL_ResearchSpot"]</xpath>
-		<attribute>ParentName</attribute>
-		<value>{newOrExistingAttribute}</value>
-	</done>
+    <xpath>Defs/ThingDef[defName="SimpleResearchBench"]</xpath>
+    <attribute>Name</attribute>
+    <value>SimpleResearchBench</value>
+    <toVar>{newOrExistingAttribute}</toVar>
+    <done Class="NQualityOfLife.XML.SetAttribute">
+        <xpath>Defs/ThingDef[defName="NQoL_ResearchSpot"]</xpath>
+        <attribute>ParentName</attribute>
+        <value>{newOrExistingAttribute}</value>
+    </done>
 </Operation>
 ```
