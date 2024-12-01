@@ -9,6 +9,7 @@
 #### Related:
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
 * [StringConcat](NQualityOfLife.XML.StringConcat)
+* [PrintVariables](NQualityOfLife.XML.PrintVariables)
 
 ## Usage
 Used to clear a variable when it is no longer needed.
