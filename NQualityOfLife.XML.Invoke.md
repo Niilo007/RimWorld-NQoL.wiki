@@ -20,6 +20,7 @@ If the invoked method or property has a return type other than void, and `toVar`
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
 * [Log](NQualityOfLife.XML.Log)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
 
 The below code will print the following message to the log -> '`NQoL - 0.6445323`'
 
@@ -32,5 +33,9 @@ The below code will print the following message to the log -> '`NQoL - 0.6445323
 
 <Operation Class="NQualityOfLife.XML.Log">
     <text>{Test}</text>
+</Operation>
+
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{Test}</name>
 </Operation>
 ```
