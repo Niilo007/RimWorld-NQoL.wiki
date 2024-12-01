@@ -13,6 +13,8 @@
 
 ## Usage
 
+Sets the `<attribute>` of `<xpath>` to `<value>`.
+
 #### Used In Example:
 * [SetAttribute](NQualityOfLife.XML.SetAttribute)
 * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
