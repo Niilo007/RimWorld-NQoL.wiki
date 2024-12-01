@@ -4,6 +4,7 @@
 <Operation Class="NQualityOfLife.XML.AddTextVariable">
     <toVar>string</toVar>
     <value>string</value>
+    <xpath>string</xpath>
 </Operation>
 ```
 
