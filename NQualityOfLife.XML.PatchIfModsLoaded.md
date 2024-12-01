@@ -34,6 +34,7 @@
 * [StringConcat](NQualityOfLife.XML.StringConcat)
 * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
 * [Add](NQualityOfLife.XML.Add)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfModsLoaded">
@@ -88,6 +89,12 @@
                 <doesNotExist Class="NQualityOfLife.XML.Log">
                     <warning>NQoL [W] - Failed to find ThingDef 'TableButcher'!</warning>
                 </doesNotExist>
+            </li>
+            <li Class="NQualityOfLife.XML.ClearVariable">
+                <name>{graphicDataXpath}</name>
+            </li>
+            <li Class="NQualityOfLife.XML.ClearVariable">
+                <name>{graphicDataXpath_maskPath}</name>
             </li>
         </operations>
     </notLoaded>
