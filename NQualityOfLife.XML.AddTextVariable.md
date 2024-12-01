@@ -76,3 +76,26 @@
     <name>{myXpath}</name>
 </Operation>
 ```
+
+#### Used In Example:
+* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+* [Log](NQualityOfLife.XML.Log)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+
+The below XML patches result in the following log message:   
+`NQoL - TableButcher description: 'A heavy table for butchering dead creatures into pieces of raw meat. Rotting or dessicated corpses cannot be butchered.'`
+
+```xml
+<Operation Class="NQualityOfLife.XML.AddTextVariable">
+    <toVar>{myVariable}</toVar>
+    <xpath>Defs/ThingDef[defName="TableButcher"]/description</xpath>
+</Operation>
+
+<Operation Class="NQualityOfLife.XML.Log">
+    <text>TableButcher description: '{myVariable}'</text>
+</Operation>
+
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{myVariable}</name>
+</Operation>
+```
