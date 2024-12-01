@@ -2,6 +2,7 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.AddDeep">
     <xpath>string</xpath>
+    <toVar>string</toVar>
     <value>
 
     </value>
@@ -21,6 +22,8 @@
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
 
 ## Usage
+* If `<toVar>` is provided, the given `<xpath>` is saved to it.
+  * Variable names must begin and end with '`{`' & '`}`'
 
 #### Used In Example:
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
