@@ -2,10 +2,10 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.Invoke">
-	<type>string</type>
-	<propertyGet>string</propertyGet>
-	<method>string</method>
-	<toVar>string</toVar>
+    <type>string</type>
+    <propertyGet>string</propertyGet>
+    <method>string</method>
+    <toVar>string</toVar>
 </Operation>
 ```
 
@@ -25,11 +25,12 @@ The below code will print the following message to the log -> '`NQoL - 0.6445323
 
 ```xml
 <Operation Class="NQualityOfLife.XML.Invoke">
-	<type>Rand</type>
-	<propertyGet>Value</propertyGet>
-	<toVar>{Test}</toVar>
+    <type>Rand</type>
+    <propertyGet>Value</propertyGet>
+    <toVar>{Test}</toVar>
 </Operation>
+
 <Operation Class="NQualityOfLife.XML.Log">
-	<text>{Test}</text>
+    <text>{Test}</text>
 </Operation>
 ```
