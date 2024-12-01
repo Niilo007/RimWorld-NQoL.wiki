@@ -21,6 +21,9 @@
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
 
+* If `<toVar>` is provided, the given `<xpath>` is saved to it.
+  * Variable names must begin and end with '`{`' & '`}`'
+
 #### Used In Example:
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 * [Verse.PatchOperationSequence](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationSequence)
