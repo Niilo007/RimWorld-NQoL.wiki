@@ -43,6 +43,8 @@
 * [](.)<details><summary>NQualityOfLife.UI_</summary>  
   * [](NQualityOfLife.UI_.HyperLinks)<details><summary>HyperLinks</summary>  
 * [](.)<details><summary>NQualityOfLife.Utils</summary>  
+  * [](NQualityOfLife.Utils.Common)<details><summary>Common</summary>  
+    * [FormatAsString](NQualityOfLife.Utils.Common.FormatAsString)
   * [](NQualityOfLife.Utils.Log)<details><summary>Log</summary>  
     * [Message](NQualityOfLife.Utils.Log.Message)
     * [Warning](NQualityOfLife.Utils.Log.Warning)
