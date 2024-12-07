@@ -6,6 +6,15 @@
     <propertyGet>string</propertyGet>
     <method>string</method>
     <toVar>string</toVar>
+    <parameters>
+        <li>string</li>
+    </parameters>
+    <done Class="PatchOperation">
+
+    </done>
+    <error Class="PatchOperation">
+
+    </error>
 </Operation>
 ```
 
@@ -18,6 +27,72 @@ Currently allows invoking methods or property getters that do not take any input
 If the invoked method or property has a return type other than void, and `toVar` is given; the result will be converted to string and stored in `toVar`
 
 If namespace is not specified, will default to `Verse.`
+
+### Parameter Formatting
+
+#### Float
+The parameter must end with `f` or `F` or contain `.` to be parsed as a `float`.
+```xml
+<parameters>
+    <li>0.5f</li> 
+    <li>0.5F</li> 
+    <li>0.5</li>
+    <li>500f</li>
+    <li>0f</li>
+    <li>500.0</li> 
+</parameters>
+```
+#### Int
+The parameter must not contain decimals to be parsed as an `int`.
+```xml
+<parameters>
+    <li>5</li>
+    <li>500</li> 
+</parameters>
+```
+#### Double
+The parameter must end with `d` or `D` to be parsed as a `double`.
+```xml
+<parameters>
+    <li>0.5d</li> 
+    <li>0.5D</li> 
+    <li>5000D</li> 
+    <li>5000d</li> 
+</parameters>
+```
+#### String
+The parameter must begin and end with `"` to be parsed as a `string`.
+```xml
+<parameters>
+    <li>"500"</li>
+    <li>"ABC"</li> 
+    <li>"abc"</li> 
+    <li>"0.5d"</li> 
+    <li>"True"</li>
+    <li>"false"</li>
+</parameters>
+```
+#### Char
+The parameter must begin and end with `'` to be parsed as a `char`.
+```xml
+<parameters>
+    <li>'A'</li> 
+    <li>'b'</li>
+    <li>'c'</li>  
+    <li>'5'</li> 
+    <li>','</li> 
+    <li>'.'</li> 
+</parameters>
+```
+#### Bool
+```xml
+<parameters>
+    <li>true</li>
+    <li>True</li>
+    <li>false</li>
+    <li>False</li>
+</parameters>
+```
 
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
