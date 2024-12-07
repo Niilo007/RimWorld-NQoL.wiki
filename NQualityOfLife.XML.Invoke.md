@@ -96,6 +96,22 @@ The parameter must begin and end with `'` to be parsed as a `char`.
 
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
+* Verse.Log.Message
+
+The below code will print the following message to the log -> '`Hello World!`'
+
+```xml
+<Operation Class="NQualityOfLife.XML.Invoke">
+    <type>Log</type>
+    <method>Message</method>
+    <parameters>
+        <li>"Hello World!"</li>
+    </parameters>
+</Operation>
+```
+
+#### Used In Example:
+* [Invoke](NQualityOfLife.XML.Invoke)
 * [Log](NQualityOfLife.XML.Log)
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
 
