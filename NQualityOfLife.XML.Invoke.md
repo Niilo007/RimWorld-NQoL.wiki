@@ -236,6 +236,7 @@ The below code will print the following message to the log -> '`NQoL - Testing`'
 * [Log](NQualityOfLife.XML.Log)
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
 * [Common.SubstringInsideOf_Exclusive](NQualityOfLife.Utils.Common.SubstringInsideOf_Exclusive)
+* [Common.FirstSymbol](NQualityOfLife.Utils.Common.FirstSymbol)
 
 The below code will print the following messages to the log -> '`NQoL - Testing`' -> '`NQoL - T`'
 
