@@ -230,3 +230,44 @@ The below code will print the following message to the log -> '`NQoL - Testing`'
     </done>
 </Operation>
 ```
+
+#### Used In Example:
+* [Invoke](NQualityOfLife.XML.Invoke)
+* [Log](NQualityOfLife.XML.Log)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+* [Common.SubstringInsideOf_Exclusive](NQualityOfLife.Utils.Common.SubstringInsideOf_Exclusive)
+
+The below code will print the following messages to the log -> '`NQoL - Testing`' -> '`NQoL - T`'
+
+```xml
+<Operation Class="NQualityOfLife.XML.Invoke">
+    <type>NQualityOfLife.Utils.Common</type>
+    <method>SubstringInsideOf_Exclusive</method>
+    <parameters>
+        <li>"Invoke.Testing.Call"</li>
+        <li>'.'</li>
+        <li>'.'</li>
+    </parameters>
+    <toVar>{Test}</toVar>
+    <done Class="NQualityOfLife.XML.Log">
+        <text>{Test}</text>
+        <done Class="NQualityOfLife.XML.Invoke">
+            <type>NQualityOfLife.Utils.Common</type>
+            <method>FirstSymbol</method>
+            <parameters>
+                <li>"{Test}"</li>
+            </parameters>
+            <toVar>{Test_Char}</toVar>
+            <done Class="NQualityOfLife.XML.Log">
+                <text>{Test_Char}</text>
+                <done Class="NQualityOfLife.XML.ClearVariable">
+                    <names>
+                        <li>{Test}</li>
+                        <li>{Test_Char}</li>
+                    </names>
+                </done>
+            </done>
+        </done>
+    </done>
+</Operation>
+```
