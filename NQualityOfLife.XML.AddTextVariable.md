@@ -6,6 +6,12 @@
     <value>string</value>
     <xpath>string</xpath>
     <settingKey>string</settingKey>
+    <done Class="PatchOperation">
+
+    </done>
+    <error Class="PatchOperation">
+
+    </error>
 </Operation>
 ```
 
@@ -50,6 +56,80 @@ The below XML patches result in the following log message:
 
 <Operation Class="NQualityOfLife.XML.ClearVariable">
     <name>{myVariable}</name>
+</Operation>
+```
+
+#### Used In Example:
+* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+* [Remove](NQualityOfLife.XML.Remove)
+* [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
+* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
+* [Log](NQualityOfLife.XML.Log)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+
+```xml
+<Operation Class="NQualityOfLife.XML.AddTextVariable">
+    <value>
+        Defs/ThingDef
+        [
+            thingClass="Building_Storage"
+            or @ParentName="LWM_DeepStorage"
+            or @Name="FridgeBase"
+            or (@ParentName="BuildingBase" and thingClass="Building_Storage")
+        ]
+        [not(
+            thingClass="Building_Grave"
+            or thingClass="Building_Sarcophagus"
+            or thingClass="Building_GibbetCage"
+            or weaponTags
+            or verbs
+        )]
+        /building/defaultStorageSettings
+    </value>
+    <toVar>{VARstorageBuildingsdefaultStorageSettings}</toVar>
+    <done Class="NQualityOfLife.XML.PatchIfExists">
+        <xpath>{VARstorageBuildingsdefaultStorageSettings}</xpath>
+        <exists Class="PatchOperationSequence">
+            <operations>
+                <li Class="NQualityOfLife.XML.PatchIfEnabledAndExists">
+                    <settingKey>NiilosQoL_Settings_No_Default_Filters_Storage</settingKey>
+                    <xpath>{VARstorageBuildingsdefaultStorageSettings}/filter/categories/li</xpath>
+                    <enabledAndExists Class="NQualityOfLife.XML.Remove">
+                        <xpath>{VARstorageBuildingsdefaultStorageSettings}/filter/categories/li</xpath>
+                    </enabledAndExists>
+                    <enabledAndDoesNotExist Class="NQualityOfLife.XML.Log">
+                        <warning>Found no storage filters to patch! this may mean that some other mod already removed default thing filters. (NiilosQoL_Settings_No_Default_Filters_Storage)</warning>
+                    </enabledAndDoesNotExist>
+                </li>
+                <li Class="NQualityOfLife.XML.AddTextVariable">
+                    <settingKey>NiilosQoL_Settings_Default_Storage_Priority</settingKey>
+                    <toVar>{NiilosQoL_Settings_Default_Storage_Priority}</toVar>
+                </li>
+                <li Class="NQualityOfLife.XML.PatchIfSetTo">
+                    <settingKey>NiilosQoL_Settings_Default_Storage_Priority</settingKey>
+                    <mode>OFF</mode>
+                    <inverse>true</inverse>
+                    <enabled Class="NQualityOfLife.XML.AddOrReplace">
+                        <xpath>{VARstorageBuildingsdefaultStorageSettings}</xpath>
+                        <value>
+                            <priority>{NiilosQoL_Settings_Default_Storage_Priority}</priority>
+                        </value>
+                    </enabled>
+                    <done Class="NQualityOfLife.XML.ClearVariable">
+                        <name>{NiilosQoL_Settings_Default_Storage_Priority}</name>
+                    </done>
+                </li>
+            </operations>
+        </exists>
+        <doesNotExist Class="NQualityOfLife.XML.Log">
+            <warning>NQoL [W] - No storage buildings found to patch!</warning>
+        </doesNotExist>
+        <done Class="NQualityOfLife.XML.ClearVariable">
+            <name>{VARstorageBuildingsdefaultStorageSettings}</name>
+        </done>
+    </done>
 </Operation>
 ```
 
