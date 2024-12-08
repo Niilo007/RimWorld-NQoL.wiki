@@ -5,6 +5,7 @@
     <toVar>string</toVar>
     <value>string</value>
     <xpath>string</xpath>
+    <settingKey>string</settingKey>
 </Operation>
 ```
 
