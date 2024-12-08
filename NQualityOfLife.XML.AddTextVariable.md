@@ -22,6 +22,8 @@
 * [PrintVariables](NQualityOfLife.XML.PrintVariables)
 
 ## Usage
+Does not currently support using settings from other mods, but this is a planned feature.
+
 * Variables are global.
 * Variable names must begin with '`{`' and end with '`}`'
 
