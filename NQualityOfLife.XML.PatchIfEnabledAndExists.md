@@ -11,6 +11,13 @@
     <enabledAndDoesNotExist Class="PatchOperation"/>
     <disabledAndDoesNotExist Class="PatchOperation"/>
     <doesNotExist Class="PatchOperation"/>
+    <disabled Class="PatchOperation"/>
+    <done Class="PatchOperation">
+
+    </done>
+    <error Class="PatchOperation">
+
+    </error>
 </Operation>
 ```
 
