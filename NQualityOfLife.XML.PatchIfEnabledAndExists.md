@@ -3,7 +3,7 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndExists">
     <settingKey>string</settingKey>
-    <debugAlwaysEnabled>false</debugAlwaysEnabled>
+    <debugAlwaysEnabled>bool</debugAlwaysEnabled>
     <xpath>string</xpath>
     <toVar>string</toVar>
     <enabledAndExists Class="PatchOperation"/>
