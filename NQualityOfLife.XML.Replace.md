@@ -8,6 +8,12 @@
     <value>
 
     </value>
+    <done Class="PatchOperation">
+
+    </done>
+    <error Class="PatchOperation">
+
+    </error>
 </Operation>
 ```
 
