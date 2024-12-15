@@ -22,6 +22,7 @@ public static object Invoke_Method(string nameSpaceDotTypeColonMethod, params ob
 
 #### Related:
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
+* [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
 
 ## Usage
 
