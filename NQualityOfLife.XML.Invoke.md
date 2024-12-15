@@ -19,7 +19,8 @@
 ```
 
 #### Related:
-
+* [Utils.Reflection_.Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
+* [Utils.Reflection_.Invoker.Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
 
 ## Usage
 
