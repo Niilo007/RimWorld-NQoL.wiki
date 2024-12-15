@@ -44,6 +44,22 @@
 * [](.)<details><summary>NQualityOfLife.UI_</summary>  
   * [](NQualityOfLife.UI_.HyperLinks)<details><summary>HyperLinks</summary>  
 * [](.)<details><summary>NQualityOfLife.Utils</summary>  
+  * [](NQualityOfLife.Utils.Common)<details><summary>Common</summary>  
+    * [FormatAsString](NQualityOfLife.Utils.Common.FormatAsString)
+  * [](NQualityOfLife.Utils.Reflection_)<details><summary>Reflection_</summary>  
+    * [IsHarmonyPatchClass](NQualityOfLife.Utils.Reflection_.IsHarmonyPatchClass)
+    * [IsHarmonyPatch](NQualityOfLife.Utils.Reflection_.IsHarmonyPatch)
+    * [IsDestructiveHarmonyPrefix](NQualityOfLife.Utils.Reflection_.IsDestructiveHarmonyPrefix)
+    * [IsHarmonyPrefix](NQualityOfLife.Utils.Reflection_.IsHarmonyPrefix)
+    * [IsHarmonyPostfix](NQualityOfLife.Utils.Reflection_.IsHarmonyPostfix)
+    * [IsHarmonyTranspiler](NQualityOfLife.Utils.Reflection_.IsHarmonyTranspiler)
+    * [IsHarmonyFinalizer](NQualityOfLife.Utils.Reflection_.IsHarmonyFinalizer)
+    * [HasConflictingHarmonyAttributeAndOrName](NQualityOfLife.Utils.Reflection_.HasConflictingHarmonyAttributeAndOrName)
+    * [GetTypes_Safe](NQualityOfLife.Utils.Reflection_.GetTypes_Safe)
+    * [GetAttributes_Safe](NQualityOfLife.Utils.Reflection_.GetAttributes_Safe)
+    * [](NQualityOfLife.Utils.Reflection_.Invoker)<details><summary>Invoker</summary>  
+      * [Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
+      * [Invoke_PropertyGet](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_PropertyGet)
   * [](NQualityOfLife.Utils.Log)<details><summary>Log</summary>  
     * [Message](NQualityOfLife.Utils.Log.Message)
     * [Warning](NQualityOfLife.Utils.Log.Warning)
