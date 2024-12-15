@@ -47,6 +47,7 @@
   * [](NQualityOfLife.Utils.Common)<details><summary>Common</summary>  
     * [FormatAsString](NQualityOfLife.Utils.Common.FormatAsString)
   * [](NQualityOfLife.Utils.Reflection_)<details><summary>Reflection_</summary>  
+    * [Class](NQualityOfLife.Utils.Reflection_)
     * [IsHarmonyPatchClass](NQualityOfLife.Utils.Reflection_.IsHarmonyPatchClass)
     * [IsHarmonyPatch](NQualityOfLife.Utils.Reflection_.IsHarmonyPatch)
     * [IsDestructiveHarmonyPrefix](NQualityOfLife.Utils.Reflection_.IsDestructiveHarmonyPrefix)
@@ -58,6 +59,7 @@
     * [GetTypes_Safe](NQualityOfLife.Utils.Reflection_.GetTypes_Safe)
     * [GetAttributes_Safe](NQualityOfLife.Utils.Reflection_.GetAttributes_Safe)
     * [](NQualityOfLife.Utils.Reflection_.Invoker)<details><summary>Invoker</summary>  
+      * [Class](NQualityOfLife.Utils.Reflection_.Invoker)
       * [Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
       * [Invoke_PropertyGet](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_PropertyGet)
   * [](NQualityOfLife.Utils.Log)<details><summary>Log</summary>  
