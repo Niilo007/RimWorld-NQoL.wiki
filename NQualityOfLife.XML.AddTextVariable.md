@@ -27,6 +27,21 @@ Does not currently support using settings from other mods, but this is a planned
 * Variables are global.
 * Variable names must begin with '`{`' and end with '`}`'
 
+### `<settingKey>`
+* Gets the value of the provided setting as a string.
+* Cannot be used simultaneously with `xpath` or `value`.
+
+### `<xpath>`
+* Gets the value of the provided node as a string.
+* Cannot be used simultaneously with `settingKey` or `value`.
+
+### `<value>`
+* Sets the variable to the provided string.
+* Cannot be used simultaneously with `settingKey` or `xpath`.
+
+### `<toVar>`
+* The variable name formatted as "{MyVariableName}".
+
 ### Errors 
 Trying to add a variable with an incorrectly formatted name results in the following errors:    
 
