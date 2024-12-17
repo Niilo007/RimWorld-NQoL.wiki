@@ -26,6 +26,14 @@ The `Vars` class handles the XML patch variables.
 
 Variable names must begin with '`{`' and end with '`}`'.
  
+Variables must be cleared before the main menu screen / when your patches are done.   
+Best practice is to clear a variable as soon as it is no longer needed, such as after the patch that uses it or at the end of the file if the variable is used a lot in that file.   
+
+Variables can also be used across multiple patch files. In that case its best to clear it after all other patches in a separate file that is know to run last.  
+
+### Errors
+
+
 #### Used In Example:
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
 * [StringConcat](NQualityOfLife.XML.StringConcat)
