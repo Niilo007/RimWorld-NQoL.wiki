@@ -20,9 +20,8 @@
 
 #### Related:
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
-* [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
+* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 * [Add](NQualityOfLife.XML.Add)
-* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
 
 ## Usage
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
