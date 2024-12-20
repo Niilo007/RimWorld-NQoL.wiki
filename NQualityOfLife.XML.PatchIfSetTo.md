@@ -3,9 +3,9 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfSetTo">
     <settingKey>string</settingKey>
-    <debugAlwaysEnabled>false</debugAlwaysEnabled>
+    <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <mode>string</mode>
-    <inverse>bool</inverse>
+    <inverse>bool</inverse> <!-- false -->
     <enabled Class="PatchOperation">
 
     </enabled>
