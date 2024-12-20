@@ -3,14 +3,14 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.AddIfMissing">
     <xpath>string</xpath>
-    <toVar>string</toVar>
+    <toVar>string</toVar> <!-- Optional -->
     <value>
 
     </value>
-    <done Class="PatchOperation">
+    <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
-    <error Class="PatchOperation">
+    <error Class="PatchOperation"> <!-- Optional -->
 
     </error>
 </Operation>
@@ -25,6 +25,8 @@
 
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
+
+### Errors  
 
 #### Used In Example:
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
