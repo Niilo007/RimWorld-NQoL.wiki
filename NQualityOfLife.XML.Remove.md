@@ -5,6 +5,12 @@
     <success>Always</success>
     <xpath>string</xpath>
     <toVar>string</toVar>
+    <done Class="PatchOperation">
+
+    </done>
+    <error Class="PatchOperation">
+
+    </error>
 </Operation>
 ```
 
