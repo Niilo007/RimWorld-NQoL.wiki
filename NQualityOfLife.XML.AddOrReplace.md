@@ -22,6 +22,10 @@
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
 
+### Errors
+Ending the xpath with the node you are trying to add will result in the following error:   
+> NQoL [E] - Incorrect usage of: 'NQualityOfLife.XML.AddOrReplace' In: '∅'! - 'xpath' (Defs/ThingDef[defName="Steel"]/stuffProps/statFactors/Flammability) should not end with the node we are adding or replacing (Flammability)!  
+
 #### Used In Example:
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 
