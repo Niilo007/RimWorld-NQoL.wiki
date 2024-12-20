@@ -10,10 +10,10 @@
     <disabled Class="PatchOperation">
 
     </disabled>
-    <done Class="PatchOperation">
+    <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
-    <error Class="PatchOperation">
+    <error Class="PatchOperation"> <!-- Optional -->
 
     </error>
 </Operation>
