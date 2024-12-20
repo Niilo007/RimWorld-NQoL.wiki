@@ -3,13 +3,19 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.AddOrReplaceIfExists">
     <xpath>string</xpath>
-    <toVar>string</toVar>
+    <toVar>string</toVar> <!-- Optional -->
     <value>
 
     </value>
-    <doesNotExist Class="PatchOperation">
+    <doesNotExist Class="PatchOperation"> <!-- Optional -->
 
     </doesNotExist>
+    <done Class="PatchOperation"> <!-- Optional -->
+
+    </done>
+    <error Class="PatchOperation"> <!-- Optional -->
+
+    </error>
 </Operation>
 ```
 
