@@ -4,7 +4,7 @@
     <text>string<text>
     <warning>string<warning>
     <error>string<error>
-    <debug>bool<debug>
+    <debug>bool<debug> <!-- false -->
 </Operation>
 ```
 
