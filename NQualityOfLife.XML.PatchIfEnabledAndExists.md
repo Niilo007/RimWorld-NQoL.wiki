@@ -3,19 +3,19 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndExists">
     <settingKey>string</settingKey>
-    <debugAlwaysEnabled>bool</debugAlwaysEnabled>
     <xpath>string</xpath>
-    <toVar>string</toVar>
+    <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
+    <toVar>string</toVar> <!-- Optional -->
     <enabledAndExists Class="PatchOperation"/>
     <disabledAndExists Class="PatchOperation"/>
     <enabledAndDoesNotExist Class="PatchOperation"/>
     <disabledAndDoesNotExist Class="PatchOperation"/>
     <doesNotExist Class="PatchOperation"/>
     <disabled Class="PatchOperation"/>
-    <done Class="PatchOperation">
+    <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
-    <error Class="PatchOperation">
+    <error Class="PatchOperation"> <!-- Optional -->
 
     </error>
 </Operation>
