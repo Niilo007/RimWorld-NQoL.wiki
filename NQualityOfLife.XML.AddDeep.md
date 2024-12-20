@@ -2,17 +2,17 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.AddDeep">
     <xpath>string</xpath>
-    <toVar>string</toVar>
+    <toVar>string</toVar> <!-- Optional -->
     <value>
 
     </value>
     <deepValue>
 
     </deepValue>
-    <done Class="PatchOperation">
+    <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
-    <error Class="PatchOperation">
+    <error Class="PatchOperation"> <!-- Optional -->
 
     </error>
 </Operation>
