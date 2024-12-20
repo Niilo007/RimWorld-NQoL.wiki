@@ -3,8 +3,8 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfExists">
     <xpath>string</xpath>
-    <toVar>string</toVar>
     <probe>string</probe>
+    <toVar>string</toVar> <!-- Optional -->
     <exists Class="PatchOperation"/>
     <doesNotExist Class="PatchOperation"/>
     <bothExist Class="PatchOperation"/>
@@ -12,8 +12,15 @@
     <onlyXpathExists Class="PatchOperation"/>
     <bothDoNotExist Class="PatchOperation"/>
     <oneOrBothMissing Class="PatchOperation"/>
+    <done Class="PatchOperation"> <!-- Optional -->
+
+    </done>
+    <error Class="PatchOperation"> <!-- Optional -->
+
+    </error>
 </Operation>
 ```
+
 #### Related:
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
