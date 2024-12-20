@@ -3,13 +3,19 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabled">
     <settingKey>string</settingKey>
-    <debugAlwaysEnabled>bool</debugAlwaysEnabled>
+    <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <enabled Class="PatchOperation">
 
     </enabled>
     <disabled Class="PatchOperation">
 
     </disabled>
+    <done Class="PatchOperation">
+
+    </done>
+    <error Class="PatchOperation">
+
+    </error>
 </Operation>
 ```
 
