@@ -9,10 +9,10 @@
     <deepValue>
 
     </deepValue>
-    <done Class="PatchOperaion">
+    <done Class="PatchOperation">
 
     </done>
-    <error Class="PatchOperaion">
+    <error Class="PatchOperation">
 
     </error>
 </Operation>
