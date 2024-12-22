@@ -6,6 +6,12 @@
     <names>
         <li>string</li>
     </names>
+    <done Class="PatchOperation"> <!-- Optional -->
+
+    </done>
+    <error Class="PatchOperation"> <!-- Optional -->
+
+    </error>
 </Operation>
 ```
 
