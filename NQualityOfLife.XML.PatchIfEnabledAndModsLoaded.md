@@ -23,6 +23,7 @@
 ```
 
 #### Related:
+* [PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
 * [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
 * [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
