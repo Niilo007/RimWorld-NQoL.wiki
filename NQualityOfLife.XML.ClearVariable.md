@@ -6,6 +6,7 @@
     <names>
         <li>string</li>
     </names>
+    <debugAllowNoClear>bool</debugAllowNoClear> <!-- false -->
     <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
