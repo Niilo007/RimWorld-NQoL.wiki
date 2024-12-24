@@ -1,10 +1,9 @@
 # NQoL
-* [](.)<details><summary>Tools</summary>  
-  * [Def Finder](Def-Finder)
-    * [Standard Search](Def-Finder#standard-search)
-    * [Xpath Search](Def-Finder#xpath-search)
-## NQualityOfLife
-* [](.)<details><summary>NQualityOfLife</summary>  
+  * [](.)<details><summary>Tools</summary>  
+    * [Def Finder](Def-Finder)
+      * [Standard Search](Def-Finder#standard-search)
+      * [Xpath Search](Def-Finder#xpath-search)
+# NQualityOfLife
   * [](.)<details><summary>NQualityOfLife.XML</summary>  
     * [](NQualityOfLife.XML.Vars)<details><summary>Vars</summary>  
       * [Class](NQualityOfLife.XML.Vars)
