@@ -97,6 +97,8 @@ The label of 'Meat_Yak' contains the search term.
 
 ### Usage
 
+The xpath search supports [NQoL xml variables](NQualityOfLife.XML.Vars).
+
 ------------------------------------------------
 
 #### Example
