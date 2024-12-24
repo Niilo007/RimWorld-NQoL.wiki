@@ -1,7 +1,7 @@
 * [](.)<details><summary>Tools</summary>  
-  * [Def Finder]()
-    * [Standard Search]()
-    * [Xpath Search]()
+  * [Def Finder](Def-Finder)
+    * [Standard Search](Def-Finder#standard-search)
+    * [Xpath Search](Def-Finder#xpath-search)
 * [](.)<details><summary>NQualityOfLife</summary>  
   * [](.)<details><summary>NQualityOfLife.XML</summary>  
     * [](NQualityOfLife.XML.Vars)<details><summary>Vars</summary>  
