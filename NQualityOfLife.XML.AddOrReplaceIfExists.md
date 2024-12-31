@@ -1,3 +1,11 @@
+# AddOrReplaceIfExists
+
+#### Related:
+* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
+* [Add](NQualityOfLife.XML.Add)
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+* [AddDeep](NQualityOfLife.XML.AddDeep)
+
 ## XML
 
 ```xml
@@ -18,13 +26,6 @@
     </error>
 </Operation>
 ```
-
-#### Related:
-* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
-* [Add](NQualityOfLife.XML.Add)
-* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
-* [AddDeep](NQualityOfLife.XML.AddDeep)
-
 ## Usage
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
