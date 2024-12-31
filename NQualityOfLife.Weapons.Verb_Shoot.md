@@ -1,3 +1,9 @@
+# Verb_Shoot
+
+#### Related:
+* [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
+
+
 ## XML
 
 ```xml
@@ -8,9 +14,6 @@
     </li>
 </verbs>
 ```
-
-#### Related:
-* [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
 
 ## Usage
 
