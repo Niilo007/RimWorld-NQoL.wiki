@@ -21,6 +21,10 @@
 
 ## Usage
 
+### Errors
+
+### Examples
+
 #### Used In Example:
 * [Surround](NQualityOfLife.XML.Surround)
 
