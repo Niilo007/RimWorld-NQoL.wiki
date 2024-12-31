@@ -1,3 +1,8 @@
+# Log
+
+#### Related:
+* [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
+
 ## XML
 ```xml
 <Operation Class="NQualityOfLife.XML.Log">
@@ -13,9 +18,6 @@
     </error>
 </Operation>
 ```
-
-#### Related:
-* [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
 
 ## Usage
 Currently only intended to be used to log NQoL related messages, and does not support other mods using it.
