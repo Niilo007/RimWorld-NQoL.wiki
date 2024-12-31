@@ -1,13 +1,22 @@
+# PatchIfSetToAndModsLoaded
+
+#### Related:
+* [PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
+* [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
+* [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
+* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
+* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+
 ## XML
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfSetToAndModsLoaded">
     <settingKey>string</settingKey>
-    <debugAlwaysEnabled>bool</debugAlwaysEnabled>
     <mode>string</mode>
-    <inverse>bool</inverse>
     <useName>bool</useName>
     <useId>bool</useId>
+    <inverse>bool</inverse> <!-- false -->
+    <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <mods>
         <li>string</li>
     </mods>
@@ -19,13 +28,6 @@
     </disabled>
 </Operation>
 ```
-
-#### Related:
-* [PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
-* [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
-* [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
-* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
-* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
