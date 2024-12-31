@@ -19,6 +19,10 @@
 
 ## Usage
 
+### Errors  
+
+### Examples
+
 #### Used In Example:
 * [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
