@@ -32,6 +32,8 @@
 Ending the xpath with the node you are trying to add will result in the following error:   
 > NQoL [E] - Incorrect usage of: 'NQualityOfLife.XML.AddOrReplace' In: '∅'! - 'xpath' (Defs/ThingDef[defName="Steel"]/stuffProps/statFactors/Flammability) should not end with the node we are adding or replacing (Flammability)!  
 
+### Examples
+
 #### Used In Example:
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 
