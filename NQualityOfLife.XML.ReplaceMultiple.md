@@ -1,3 +1,11 @@
+# ReplaceMultiple
+
+#### Related:
+* [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
+* [Add](NQualityOfLife.XML.Add)
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+* [AddDeep](NQualityOfLife.XML.AddDeep)
+
 ## XML
 
 ```xml
@@ -16,13 +24,11 @@
 </Operation>
 ```
 
-#### Related:
-* [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
-* [Add](NQualityOfLife.XML.Add)
-* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
-* [AddDeep](NQualityOfLife.XML.AddDeep)
-
 ## Usage
+
+### Errors
+
+### Examples
 
 #### Used In Example:
 * [ReplaceMultiple](NQualityOfLife.XML.ReplaceMultiple)
