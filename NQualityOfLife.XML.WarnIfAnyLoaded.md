@@ -1,3 +1,10 @@
+# WarnIfAnyLoaded
+
+
+#### Related:
+* [Log](NQualityOfLife.XML.Log)
+* [PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
+
 ## XML
 
 ```xml
@@ -5,17 +12,14 @@
     <text>string<text>
     <warning>string<warning>
     <error>string<error>
-    <debug>bool<debug>
     <useName>bool<useName>
     <useId>bool<useId>
+    <debug>bool<debug> <!-- false -->
     <mods>
         <li>string</li>
     </mods>
 </Operation>
 ```
-
-#### Related:
-* [Log](NQualityOfLife.XML.Log)
 
 ## Usage
 
