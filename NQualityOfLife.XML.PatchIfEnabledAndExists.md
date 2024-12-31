@@ -47,6 +47,8 @@ A missing `settingKey` results in the following errors:
 
 > NQoL [E] - Incorrect usage of: 'NQualityOfLife.XML.PatchIfEnabledAndExists' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\BugFixes\Fix_HediffGiver_RandomDrugEffect.xml'! - 'settingKey' is '∅'!
 
+### Examples
+
 #### Used In Example:
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 * [Verse.PatchOperationSequence](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationSequence)
