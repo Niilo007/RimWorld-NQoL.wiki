@@ -17,6 +17,10 @@
 
 ## Usage
 
+### Errors
+
+### Examples
+
 #### Used In Example:
 * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
