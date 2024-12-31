@@ -29,7 +29,9 @@
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
 
-### Exampels
+### Errors  
+
+### Examples
 
 #### Used In Example:
 * [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
