@@ -1,3 +1,8 @@
+# GetOrAddAttribute
+
+#### Related:
+* [SetAttribute](NQualityOfLife.XML.SetAttribute)
+
 ## XML
 
 ```xml
@@ -5,19 +10,20 @@
     <xpath>string</xpath>
     <attribute>string</attribute>
     <value>string</value>
-    <toVar>string</toVar>
-    <done Class="PatchOperation">
+    <toVar>string</toVar> <!-- Optional -->
+    <done Class="PatchOperation"> <!-- Optional -->
 	
     </done>
 </Operation>
 ```
 
-#### Related:
-* [SetAttribute](NQualityOfLife.XML.SetAttribute)
-
 ## Usage
 
 * If `<toVar>` is provided, the existing `<attribute>` at `<xpath>` is stored in it, else the given attribute in `<value>`.
+
+### Errors
+
+### Examples
 
 #### Used In Example:
 * [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
