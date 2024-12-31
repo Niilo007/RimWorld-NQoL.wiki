@@ -28,6 +28,8 @@
 
 ### Errors  
 
+### Examples
+
 #### Used In Example:
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
 * [Verse.PatchOperationAdd](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationAdd)
