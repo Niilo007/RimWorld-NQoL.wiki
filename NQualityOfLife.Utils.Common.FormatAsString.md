@@ -1,3 +1,5 @@
+# FormatAsString
+
 ## C#
 
 ```c#
@@ -24,6 +26,10 @@ public static string FormatAsString<T>(this IEnumerable<T> list, FormatMode form
 ## Usage
 
 Formats the given list into a string according to the provided parameters.
+
+### Errors
+
+### Examples
 
 ```c#
 //[HarmonyPatch(typeof(RimWorld.SurgeryOutcomeEffectDef), nameof(RimWorld.SurgeryOutcomeEffectDef.GetOutcome), MethodType.Normal)]
