@@ -21,6 +21,10 @@
 
 Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbClass>` along with the comp!
 
+### Errors
+
+### Examples
+
 #### Used In Example:
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
 * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
