@@ -1,3 +1,11 @@
+# AddDeep
+
+
+#### Related:
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
+* [Add](NQualityOfLife.XML.Add)
+
 ## XML
 ```xml
 <Operation Class="NQualityOfLife.XML.AddDeep">
@@ -17,11 +25,6 @@
     </error>
 </Operation>
 ```
-
-#### Related:
-* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
-* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
-* [Add](NQualityOfLife.XML.Add)
 
 ## Usage
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
