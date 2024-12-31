@@ -1,3 +1,11 @@
+# AddTextVariable
+
+#### Related:
+* [Vars](NQualityOfLife.XML.Vars)
+* [StringConcat](NQualityOfLife.XML.StringConcat)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+* [PrintVariables](NQualityOfLife.XML.PrintVariables)
+
 ## XML
 
 ```xml
@@ -6,20 +14,14 @@
     <value>string</value>
     <xpath>string</xpath>
     <settingKey>string</settingKey>
-    <done Class="PatchOperation">
+    <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
-    <error Class="PatchOperation">
+    <error Class="PatchOperation"> <!-- Optional -->
 
     </error>
 </Operation>
 ```
-
-#### Related:
-* [Vars](NQualityOfLife.XML.Vars)
-* [StringConcat](NQualityOfLife.XML.StringConcat)
-* [ClearVariable](NQualityOfLife.XML.ClearVariable)
-* [PrintVariables](NQualityOfLife.XML.PrintVariables)
 
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
@@ -52,6 +54,8 @@ Trying to add a variable with an incorrectly formatted name results in the follo
 > NQoL [E] - Incorrect usage of: 'NQualityOfLife.XML.AddTextVariable' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\BugFixes\Fix_Masks.xml'! - 'toVar' is invalid: 'myVariable' - Must start with '{' and end with '}'!   
 
 > NQoL [E] - Tried to write an invalid variable: 'myVariable' with value: 'A heavy table for butchering dead creatures into pieces of raw meat. Rotting or dessicated corpses cannot be butchered.'  
+
+### Examples
 
 #### Used In Example:
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
