@@ -2,16 +2,16 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.Replace">
-    <success>Always</success>
     <xpath>string</xpath>
-    <toVar>string</toVar>
+    <success>Always</success> <!-- Optional -->
+    <toVar>string</toVar> <!-- Optional -->
     <value>
 
     </value>
-    <done Class="PatchOperation">
+    <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
-    <error Class="PatchOperation">
+    <error Class="PatchOperation"> <!-- Optional -->
 
     </error>
 </Operation>
@@ -24,6 +24,10 @@
 * [AddDeep](NQualityOfLife.XML.AddDeep)
 
 ## Usage
+
+### Errors  
+
+### Examples
 
 #### Used In Example:
 * [Replace](NQualityOfLife.XML.Replace)
