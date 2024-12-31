@@ -30,6 +30,10 @@
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
 
+### Errors  
+
+### Examples
+
 #### Used In Example:
 * [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
