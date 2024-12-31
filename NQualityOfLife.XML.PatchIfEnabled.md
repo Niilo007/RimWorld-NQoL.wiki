@@ -1,3 +1,12 @@
+# PatchIfEnabled
+
+
+#### Related:
+* [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
+* [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
+* [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
+* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+
 ## XML
 
 ```xml
@@ -19,14 +28,10 @@
 </Operation>
 ```
 
-#### Related:
-* [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
-* [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
-* [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
-* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
-
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
+
+### Errors
 
 ### Examples
 
