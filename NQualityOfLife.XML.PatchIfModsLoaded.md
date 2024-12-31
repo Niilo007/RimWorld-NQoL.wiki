@@ -6,6 +6,7 @@
 * [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+* [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
 
 ## XML
 
