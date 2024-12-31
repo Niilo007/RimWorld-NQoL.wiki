@@ -1,3 +1,13 @@
+# PatchIfEnabledAndModsLoaded
+
+
+#### Related:
+* [PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
+* [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
+* [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
+* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
+* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+
 ## XML
 
 ```xml
@@ -21,13 +31,6 @@
     </disabled>
 </Operation>
 ```
-
-#### Related:
-* [PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
-* [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
-* [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
-* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
-* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
