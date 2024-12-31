@@ -1,3 +1,9 @@
+# PatchIfEnabledAndExists
+
+#### Related:
+* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
+* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
+
 ## XML
 
 ```xml
@@ -20,10 +26,6 @@
     </error>
 </Operation>
 ```
-
-#### Related:
-* [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
-* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
