@@ -1,3 +1,12 @@
+# AddOrReplace
+
+
+#### Related:
+* [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
+* [Add](NQualityOfLife.XML.Add)
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+* [AddDeep](NQualityOfLife.XML.AddDeep)
+
 ## XML
 
 ```xml
@@ -16,12 +25,6 @@
     </error>
 </Operation>
 ```
-
-#### Related:
-* [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
-* [Add](NQualityOfLife.XML.Add)
-* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
-* [AddDeep](NQualityOfLife.XML.AddDeep)
 
 ## Usage
 
