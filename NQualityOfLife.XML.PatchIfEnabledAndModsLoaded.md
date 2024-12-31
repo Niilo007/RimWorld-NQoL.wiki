@@ -13,10 +13,10 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndModsLoaded">
     <settingKey>string</settingKey>
-    <debugAlwaysEnabled>bool</debugAlwaysEnabled>
     <useName>bool</useName>
     <useId>bool</useId>
     <mode>Any | All | Or | And</mode>
+    <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <mods>
         <li>string</li>
     </mods>
