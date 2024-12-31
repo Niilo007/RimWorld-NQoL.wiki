@@ -1,3 +1,12 @@
+# StringConcat
+
+#### Related:
+* [Vars](NQualityOfLife.XML.Vars)
+* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+* [PrintVariables](NQualityOfLife.XML.PrintVariables)
+
+
 ## XML
 
 ```xml
@@ -8,15 +17,13 @@
 </Operation>
 ```
 
-#### Related:
-* [Vars](NQualityOfLife.XML.Vars)
-* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
-* [ClearVariable](NQualityOfLife.XML.ClearVariable)
-* [PrintVariables](NQualityOfLife.XML.PrintVariables)
-
 ## Usage
 
 Concatenates the given strings, or the text contained in the given variables.
+
+### Errors
+
+### Examples
 
 #### Used In Example:
 * [StringConcat](NQualityOfLife.XML.StringConcat)
