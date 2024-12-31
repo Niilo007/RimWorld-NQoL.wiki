@@ -1,3 +1,8 @@
+# SetAttribute
+
+#### Related:
+* [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
+
 ## XML
 
 ```xml
@@ -5,15 +10,22 @@
     <xpath>string</xpath>
     <attribute>string</attribute>
     <value>string</value>
+    <done Class="PatchOperation"> <!-- Optional -->
+
+    </done>
+    <error Class="PatchOperation"> <!-- Optional -->
+
+    </error>
 </Operation>
 ```
-
-#### Related:
-* [GetOrAddAttribute](NQualityOfLife.XML.GetOrAddAttribute)
 
 ## Usage
 
 Sets the `<attribute>` of `<xpath>` to `<value>`.
+
+### Errors
+
+### Examples
 
 #### Used In Example:
 * [SetAttribute](NQualityOfLife.XML.SetAttribute)
