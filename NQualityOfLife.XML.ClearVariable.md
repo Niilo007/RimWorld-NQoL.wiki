@@ -1,3 +1,11 @@
+# ClearVariable
+
+#### Related:
+* [Vars](NQualityOfLife.XML.Vars)
+* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+* [StringConcat](NQualityOfLife.XML.StringConcat)
+* [PrintVariables](NQualityOfLife.XML.PrintVariables)
+
 ## XML
 
 ```xml
@@ -16,18 +24,14 @@
 </Operation>
 ```
 
-#### Related:
-* [Vars](NQualityOfLife.XML.Vars)
-* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
-* [StringConcat](NQualityOfLife.XML.StringConcat)
-* [PrintVariables](NQualityOfLife.XML.PrintVariables)
-
 ## Usage
 Used to clear a variable when it is no longer needed.
 
 ### Errors
 Trying to clear a variable that does not exist will result in the following error:   
 > NQoL [E] - Tried to clear variable: '{myVariable}' but no such variable exists!  
+
+### Examples
 
 #### Used In Example:
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
