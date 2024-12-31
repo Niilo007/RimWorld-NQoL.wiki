@@ -2,13 +2,13 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.Remove">
-    <success>Always</success>
     <xpath>string</xpath>
-    <toVar>string</toVar>
-    <done Class="PatchOperation">
+    <success>Always</success> <!-- Optional -->
+    <toVar>string</toVar> <!-- Optional -->
+    <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
-    <error Class="PatchOperation">
+    <error Class="PatchOperation"> <!-- Optional -->
 
     </error>
 </Operation>
@@ -23,6 +23,10 @@
 ## Usage
 
 Used the same way as `Verse.PatchOperationRemove` but supports NQoL xml variables.
+
+### Errors
+
+### Examples
 
 #### Used In Example:
 * [Remove](NQualityOfLife.XML.Remove)
