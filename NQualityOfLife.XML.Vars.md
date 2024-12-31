@@ -1,5 +1,11 @@
 # Class
 
+#### Related:
+* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+* [StringConcat](NQualityOfLife.XML.StringConcat)
+* [PrintVariables](NQualityOfLife.XML.PrintVariables)
+
 ## C#
 
 ```c#
@@ -15,12 +21,6 @@ internal static class Vars
 
 ```
 
-#### Related:
-* [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
-* [ClearVariable](NQualityOfLife.XML.ClearVariable)
-* [StringConcat](NQualityOfLife.XML.StringConcat)
-* [PrintVariables](NQualityOfLife.XML.PrintVariables)
-
 ## Usage
 The `Vars` class handles the XML patch variables.
 
@@ -33,6 +33,7 @@ Variables can also be used across multiple patch files. In that case its best to
 
 ### Errors
 
+### Examples
 
 #### Used In Example:
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
