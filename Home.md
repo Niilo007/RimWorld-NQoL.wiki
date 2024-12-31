@@ -3,6 +3,7 @@
     * [Def Finder](Def-Finder)
       * [Standard Search](Def-Finder#standard-search)
       * [Xpath Search](Def-Finder#xpath-search)
+    * [Grapher](Grapher)
 # NQualityOfLife
   * [](.)<details><summary>NQualityOfLife.XML</summary>  
     * [](NQualityOfLife.XML.Vars)<details><summary>Vars</summary>  
