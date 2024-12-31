@@ -32,6 +32,10 @@
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
 
+### Errors  
+
+### Examples
+
 #### Used In Example:
 * [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
 * [Verse.PatchOperationAdd](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationAdd)
