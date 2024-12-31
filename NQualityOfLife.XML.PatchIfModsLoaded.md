@@ -26,6 +26,10 @@
 
 ## Usage
 
+### Errors  
+
+### Examples
+
 #### Used In Example:
 * [PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
 * [Verse.PatchOperationSequence](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationSequence)
