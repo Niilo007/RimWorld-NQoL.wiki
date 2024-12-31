@@ -36,6 +36,10 @@ The first instance of this: `"###"` string is turned to -> `<color={Utils.Log.Co
 Any subsequent instances of: `"###"` are then turned to -> `<color={Utils.Log.Colors.ModWarning_OtherMod_Color_Value}>`  
 All instanced of: `"##"` are turned to -> `</color>`  
 
+### Errors  
+
+### Examples
+
 #### Used In Example:
 * [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
 * [Log](NQualityOfLife.XML.Log)
