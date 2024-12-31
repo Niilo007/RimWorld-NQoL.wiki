@@ -1,3 +1,9 @@
+# PatchIfExists
+
+#### Related:
+* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
+
 ## XML
 
 ```xml
@@ -21,14 +27,14 @@
 </Operation>
 ```
 
-#### Related:
-* [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
-* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
-
 ## Usage
 
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
+
+### Errors
+
+### Examples
 
 #### Used In Example:
 * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
