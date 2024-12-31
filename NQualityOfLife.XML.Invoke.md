@@ -1,3 +1,10 @@
+# Invoke
+
+#### Related:
+* [Utils.Reflection_.Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
+* [Utils.Reflection_.Invoker.Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
+* [Vars](NQualityOfLife.XML.Vars)
+
 ## XML
 
 ```xml
@@ -5,22 +12,18 @@
     <type>string</type>
     <propertyGet>string</propertyGet>
     <method>string</method>
-    <toVar>string</toVar>
+    <toVar>string</toVar> <!-- Optional -->
     <parameters>
         <li>string</li>
     </parameters>
-    <done Class="PatchOperation">
+    <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
-    <error Class="PatchOperation">
+    <error Class="PatchOperation"> <!-- Optional -->
 
     </error>
 </Operation>
 ```
-
-#### Related:
-* [Utils.Reflection_.Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
-* [Utils.Reflection_.Invoker.Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
 
 ## Usage
 
@@ -110,6 +113,10 @@ The below code will print the following message to the log -> '`Hello World!`'
     </parameters>
 </Operation>
 ```
+
+### Errors
+
+### Examples
 
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
