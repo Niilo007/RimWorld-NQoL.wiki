@@ -29,6 +29,12 @@
     <disabled Class="PatchOperation">
 
     </disabled>
+    <done Class="PatchOperation"> <!-- Optional -->
+
+    </done>
+    <error Class="PatchOperation"> <!-- Optional -->
+
+    </error>
 </Operation>
 ```
 
