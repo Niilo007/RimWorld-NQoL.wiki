@@ -12,6 +12,7 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabled">
     <settingKey>string</settingKey>
+    <applyVariables>bool</applyVariables> <!-- true -->
     <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <enabled Class="PatchOperation">
 
