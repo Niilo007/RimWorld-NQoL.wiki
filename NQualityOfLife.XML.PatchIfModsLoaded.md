@@ -15,6 +15,7 @@
     <useName>bool</useName>
     <useId>bool</useId>
     <mode>Any | All | Or | And</mode>
+    <applyVariables>bool</applyVariables> <!-- true -->
     <mods>
         <li>string</li>
     </mods>
