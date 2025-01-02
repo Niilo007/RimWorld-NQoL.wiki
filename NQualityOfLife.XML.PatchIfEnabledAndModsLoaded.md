@@ -13,8 +13,8 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndModsLoaded">
     <settingKey>string</settingKey>
-    <useName>bool</useName>
-    <useId>bool</useId>
+    <useName>bool</useName> <!-- true -->
+    <useId>bool</useId> <!-- false -->
     <mode>Any | All | Or | And</mode>
     <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <mods>
@@ -42,6 +42,12 @@
 Does not currently support using settings from other mods, but this is a planned feature.
 
 ### Errors  
+
+If the `<mods>` list is missing or empty, the following error will be printed:
+> Config error in Niilo's QoL patch NQualityOfLife.XML.PatchIfEnabledAndModsLoaded(null)(null): Incorrect usage of: 'NQualityOfLife.XML.PatchIfEnabledAndModsLoaded(null)(null)' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\Conditional_Mod_Expansions\1.5\XMLE\Patches\WIP\Ancient_Radiation_Patch.xml'! - 'mods' list is null or empty!
+
+Not providing the `<mode>` will result in the following error:
+> Config error in Niilo's QoL patch NQualityOfLife.XML.PatchIfEnabledAndModsLoaded(Vanilla Factions Expanded - Vikings)(Vanilla Factions Expanded - Vikings): Incorrect usage of: 'NQualityOfLife.XML.PatchIfEnabledAndModsLoaded(Vanilla Factions Expanded - Vikings)(Vanilla Factions Expanded - Vikings)' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\Misc\Misc_Patches_Sound.xml'! - 'mode' is 'Invalid'!
 
 ### Examples
 
