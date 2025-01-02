@@ -17,6 +17,7 @@
     <useId>bool</useId> <!-- false -->
     <mode>Any | All | Or | And</mode>
     <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
+    <applyVariables>bool</applyVariables> <!-- true -->
     <mods>
         <li>string</li>
     </mods>
