@@ -69,6 +69,7 @@
         * [Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
         * [Invoke_PropertyGet](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_PropertyGet)
     * [](NQualityOfLife.Utils.Log)<details><summary>Log</summary>  
+      * [Class](NQualityOfLife.Utils.Log)
       * [Message](NQualityOfLife.Utils.Log.Message)
       * [Warning](NQualityOfLife.Utils.Log.Warning)
       * [Error](NQualityOfLife.Utils.Log.Error)
