@@ -32,6 +32,10 @@ All log messages in the NQoL mod start with "NQoL".
 #### Log Look Targets
 
 NQoL implements look targets for log messages.   
+
+This allows for easily finding what or where in the actual map the issue happened.  
+Clicking the error message will pan the camera to the specified location on the local or world map.   
+
 There are currently two types of supported look targets.   
 
 ##### Map Targets
