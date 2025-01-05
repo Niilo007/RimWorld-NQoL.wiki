@@ -5,6 +5,15 @@
       * [Xpath Search](Def-Finder#xpath-search)
     * [Grapher](Grapher)
 * [](.)<details><summary>NQualityOfLife</summary>  
+  * [](.)<details><summary>Attributes</summary>  
+    * [CustomAttribute](NQualityOfLife.CustomAttribute)
+    * [Experimental](NQualityOfLife.Experimental)
+    * [DevTool](NQualityOfLife.DevTool)
+    * [ToDo](NQualityOfLife.ToDo)
+    * [PatchIfEnabled](NQualityOfLife.PatchIfEnabled)
+    * [Unused](NQualityOfLife.Unused)
+    * [HasQATester](NQualityOfLife.HasQATester)
+    * [ExcludeFromAnalyzerXML](NQualityOfLife.ExcludeFromAnalyzerXML)
   * [](.)<details><summary>NQualityOfLife.XML</summary>  
     * [](NQualityOfLife.XML.Vars)<details><summary>Vars</summary>  
       * [Class](NQualityOfLife.XML.Vars)
