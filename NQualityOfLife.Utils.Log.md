@@ -61,3 +61,11 @@ NQoL [E] - Utils.Rand:SelectRandom('IList`1 set == System.Collections.Generic.Li
 ```
 
 -------------
+
+The below error messages contain embedded look targets.
+
+```NQoL [E] - DwellingFinder:ValidDwellingsForPawn('Pawn == AEXP_Otter7108962', 'UnOrderedList`1 == null', 'Map == Map-2-PlayerHome', 'DwellingType == Invalid') - 'pawn', 'dwellings' or 'map' is 'null'!@{212|20}```
+
+```NQoL [E] - DwellingFinder:ValidDwellingsForPawn('Pawn == AEXP_WildGoose7110010', 'UnOrderedList`1 == null', 'Map == Map-0-PlayerHome', 'DwellingType == Invalid') - 'pawn', 'dwellings' or 'map' is 'null'!@{204|8}```
+
+-------------
