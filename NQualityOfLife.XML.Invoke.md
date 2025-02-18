@@ -296,3 +296,44 @@ The below code will print the following messages to the log -> '`NQoL - Testing`
     </done>
 </Operation>
 ```
+
+#### Used In Example:
+* [Invoke](NQualityOfLife.XML.Invoke)
+* [Log](NQualityOfLife.XML.Log)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+* [Common.SubstringAfter](NQualityOfLife.Utils.Common.SubstringAfter)
+* System.DateTime.Now
+
+The below code will print the following message to the log -> '`NQoL - XML Patches Start: 10:36:42 PM`'
+
+```xml
+<Operation Class="NQualityOfLife.XML.Invoke">
+    <type>System.DateTime</type>
+    <propertyGet>Now</propertyGet>
+    <toVar>{now}</toVar>
+    <done Class="NQualityOfLife.XML.Invoke"> 
+        <type>NQualityOfLife.Utils.Common</type>
+        <method>SubstringAfter</method>
+        <toVar>{nowSub}</toVar>
+        <parameters>
+            <li>"{now}"</li>
+            <li>' '</li>
+        </parameters>
+        <done Class="NQualityOfLife.XML.Log"> 
+            <text>XML Patches Start: {nowSub}</text>
+            <done Class="NQualityOfLife.XML.ClearVariable">
+                <name>{nowSub}</name>
+            </done>
+        </done>
+        <error Class="NQualityOfLife.XML.Log"> 
+            <warning>Failed to get: 'SubstringAfter'!</warning>
+        </error>
+    </done>
+    <error Class="NQualityOfLife.XML.Log"> 
+        <warning>Failed to get: 'System.DateTime:Now'!</warning>
+    </error>
+</Operation>
+<Operation Class="NQualityOfLife.XML.ClearVariable">
+    <name>{now}</name>
+</Operation>
+```
