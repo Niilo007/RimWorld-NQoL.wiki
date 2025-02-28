@@ -12,6 +12,9 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabled">
     <settingKey>string</settingKey>
+    <anySetting>
+        <li>string</li>
+    </anySetting>
     <applyVariables>bool</applyVariables> <!-- true -->
     <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <enabled Class="PatchOperation">
@@ -63,6 +66,36 @@ Does not currently support using settings from other mods, but this is a planned
                         <researchViewY>4.80</researchViewY>
                     </ResearchProjectDef>
                 </value>
+            </li>
+        </operations>
+    </enabled>
+</Operation>
+```
+
+#### Used In Example:
+* [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
+* [Verse.PatchOperationSequence](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationSequence)
+* [Add](NQualityOfLife.XML.Add)
+* [Log](NQualityOfLife.XML.Log)
+
+```xml
+<Operation Class="NQualityOfLife.XML.PatchIfEnabled">
+    <anySetting>
+        <li>NiilosQoL_Settings_Gizmo_FindBed</li>
+        <li>NiilosQoL_Settings_Gizmo_Trader_Best_Negotiator</li>
+        <li>NiilosQoL_Settings_Gizmo_Doctor_With_Best_Surgery</li>
+    </anySetting>
+    <debugAlwaysEnabled>false</debugAlwaysEnabled>
+    <enabled Class="PatchOperationSequence">
+        <operations>
+            <li Class="NQualityOfLife.XML.Add">
+                <xpath>Defs/ThingDef[@Name="BasePawn"]/comps</xpath>
+                <value>
+                    <li><compClass>NQualityOfLife.UI_.CompExtraGizmos</compClass></li>
+                </value>
+                <error Class="NQualityOfLife.XML.Log">
+                    <warning>Failed to add 'NQualityOfLife.UI_.CompExtraGizmos' to 'Defs/ThingDef[@Name="BasePawn"]/comps' for what ever reason! (NiilosQoL_Settings_Gizmo_FindBed, NiilosQoL_Settings_Gizmo_Trader_Best_Negotiator, NiilosQoL_Settings_Gizmo_Doctor_With_Best_Surgery)</warning>
+                </error>
             </li>
         </operations>
     </enabled>
