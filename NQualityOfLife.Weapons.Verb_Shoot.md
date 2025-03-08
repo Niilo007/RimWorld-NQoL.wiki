@@ -40,7 +40,32 @@ Weapons that have the [weapon comp](NQualityOfLife.Weapons.Comps.WeaponComp_Prop
         <muzzleFlashScale>9</muzzleFlashScale>
     </li>
 </verbs>
-<comps Inherit="true">
+<comps Inherit="True" MayRequire="Niilo007.NiilosQoL">
+    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
+        <magazineSize>8</magazineSize>
+        <reloadStartSound>NMS_Gun_M1_Garand_Ping</reloadStartSound>
+        <reloadTicks>180</reloadTicks>
+    </li>
+</comps>
+```
+
+#### Used In Example:
+* [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
+
+```xml
+<verbs>
+    <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_NMS_Gun_M1_Garand</defaultProjectile>
+        <warmupTime>0.85</warmupTime>
+        <range>34.9</range>
+        <soundCast>GunShot_NMS_Gun_M1_Garand</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+    </li>
+</verbs>
+<comps Inherit="True" MayRequire="Niilo007.NiilosQoL">
     <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
         <magazineSize>8</magazineSize>
         <reloadStartSound>NMS_Gun_M1_Garand_Ping</reloadStartSound>
