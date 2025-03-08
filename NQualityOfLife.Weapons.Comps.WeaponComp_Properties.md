@@ -11,8 +11,8 @@
         <magazineSize>int</magazineSize>
         <reloadTicks>int</reloadTicks>
         <reloadSound>SoundDef</reloadSound> <!-- null -->
-        <reloadStartSound>SoundDef</reloadStartSound> <!-- SoundDefOf.Interact_AssaultRifle -->
-        <reloadDoneSound>SoundDef</reloadDoneSound> <!-- SoundDefOf.Interact_Rifle -->
+        <reloadStartSound>SoundDef</reloadStartSound> <!-- Interact_AssaultRifle -->
+        <reloadDoneSound>SoundDef</reloadDoneSound> <!-- Interact_Rifle -->
         <postShotSmokeSize>float</postShotSmokeSize> <!-- -1 -->
         <backBlast>bool</backBlast> <!-- false -->
         <durabilityPerShot>byte</durabilityPerShot> <!-- 0 -->
