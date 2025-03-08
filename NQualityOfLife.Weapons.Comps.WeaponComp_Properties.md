@@ -10,11 +10,13 @@
     <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
         <magazineSize>int</magazineSize>
         <reloadTicks>int</reloadTicks>
-        <reloadStartSound>SoundDef</reloadStartSound>
-        <reloadDoneSound>SoundDef</reloadDoneSound>
-        <postShotSmokeSize>float</postShotSmokeSize>
-        <backBlast>bool</backBlast>
-        <durabilityPerShot>int</durabilityPerShot>
+        <reloadSound>SoundDef</reloadSound> <!-- null -->
+        <reloadStartSound>SoundDef</reloadStartSound> <!-- SoundDefOf.Interact_AssaultRifle -->
+        <reloadDoneSound>SoundDef</reloadDoneSound> <!-- SoundDefOf.Interact_Rifle-->
+        <postShotSmokeSize>float</postShotSmokeSize> <!-- -1 -->
+        <backBlast>bool</backBlast> <!-- false -->
+        <durabilityPerShot>byte</durabilityPerShot> <!-- 0 -->
+        <debug>bool</debug> <!-- false -->
     </li>
 </comps>
 ```
