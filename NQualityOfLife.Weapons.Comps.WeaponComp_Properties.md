@@ -28,6 +28,11 @@ Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbCl
 Using `<verbClass>Verb_Shoot</verbClass>` will work too.    
 The class will be changed over to `<verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>` during startup if the comp is present.
 
+If you add the comp to your own def with the `MayRequire="Niilo007.NiilosQoL"` as shown here, NQoL can be a soft dependency.   
+No patching or load folders needed!
+
+If you want to use NQoL for the weapon comp as a soft dependency, you must set `verbClass` to: `<verbClass>Verb_Shoot</verbClass>`.    
+
 ### Errors
 
 ### Examples
