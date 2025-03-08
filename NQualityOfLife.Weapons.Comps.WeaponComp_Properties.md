@@ -114,8 +114,8 @@ The class will be changed over to `<verbClass>NQualityOfLife.Weapons.Verb_Shoot<
             <muzzleFlashScale>9</muzzleFlashScale>
         </li>
     </verbs>
-    <comps Inherit="True" MayRequire="Niilo007.NiilosQoL">
-        <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
+    <comps Inherit="True">
+        <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
             <magazineSize>32</magazineSize>
             <reloadTicks>120</reloadTicks>
             <reloadStartSound>NMS_Gun_MP40_Reload_Start</reloadStartSound>
