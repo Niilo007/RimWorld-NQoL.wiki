@@ -23,7 +23,10 @@
 
 ## Usage
 
-Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbClass>` along with the comp!
+Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbClass>` along with the comp!    
+
+Using `<verbClass>Verb_Shoot</verbClass>` will work too.    
+The class will be changed over to `<verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>` during startup if the comp is present.
 
 ### Errors
 
@@ -90,4 +93,35 @@ Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbCl
         <reloadTicks>180</reloadTicks>
     </li>
 </comps>
+```
+
+* [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
+
+```xml
+<ThingDef ParentName="Base_NMS_SMG">
+    <defName>NMS_Gun_MP40_</defName>
+    <verbs>
+        <li>
+            <verbClass>Verb_Shoot</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <defaultProjectile>Bullet_NMS_MP40_</defaultProjectile>
+            <warmupTime>1</warmupTime>
+            <ticksBetweenBurstShots>7</ticksBetweenBurstShots> 
+            <burstShotCount>3</burstShotCount>
+            <range>20.9</range>
+            <soundCast>GunShot_NMS_MP40_</soundCast>
+            <soundCastTail>GunTail_Medium</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+        </li>
+    </verbs>
+    <comps Inherit="True" MayRequire="Niilo007.NiilosQoL">
+        <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
+            <magazineSize>32</magazineSize>
+            <reloadTicks>120</reloadTicks>
+            <reloadStartSound>NMS_Gun_MP40_Reload_Start</reloadStartSound>
+            <reloadDoneSound>NMS_Gun_MP40_Reload_Done</reloadDoneSound>
+            <debug>False</debug>
+        </li>
+    </comps>
+</ThingDef>
 ```
