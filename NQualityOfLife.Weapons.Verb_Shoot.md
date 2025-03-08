@@ -17,6 +17,8 @@
 
 ## Usage
 
+Weapons that have the [weapon comp](NQualityOfLife.Weapons.Comps.WeaponComp_Properties) will convert from `Verb_Shoot` to `NQualityOfLife.Weapons.Verb_Shoot` automatically.
+
 ### Errors
 
 ### Examples
