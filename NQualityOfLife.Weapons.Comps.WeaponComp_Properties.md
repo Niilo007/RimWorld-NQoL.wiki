@@ -6,8 +6,8 @@
 ## XML
 
 ```xml
-<comps Inherit="true">
-    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
+<comps Inherit="True">
+    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
         <magazineSize>int</magazineSize>
         <reloadTicks>int</reloadTicks>
         <reloadStartSound>SoundDef</reloadStartSound>
@@ -51,8 +51,8 @@ Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbCl
         <muzzleFlashScale>20</muzzleFlashScale>
     </li>
 </verbs>
-<comps Inherit="true">
-    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
+<comps Inherit="True">
+    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
         <magazineSize>1</magazineSize>
         <reloadTicks>300</reloadTicks>
         <reloadStartSound>Machining_Stop</reloadStartSound>
@@ -81,8 +81,8 @@ Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbCl
         <muzzleFlashScale>9</muzzleFlashScale>
     </li>
 </verbs>
-<comps Inherit="true">
-    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
+<comps Inherit="True">
+    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
         <magazineSize>8</magazineSize>
         <reloadStartSound>NMS_Gun_M1_Garand_Ping</reloadStartSound>
         <reloadTicks>180</reloadTicks>
