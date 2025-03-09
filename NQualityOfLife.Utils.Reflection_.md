@@ -6,6 +6,9 @@
 * [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
 * [Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
 * [Grapher](Grapher)
+#### Nested Classes:
+* [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
+* [ComparisonHelper](NQualityOfLife.Utils.Reflection_.ComparisonHelper)
 
 ## C#
 
