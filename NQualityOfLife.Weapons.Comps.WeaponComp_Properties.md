@@ -8,8 +8,8 @@
 ```xml
 <comps Inherit="True">
     <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
-        <magazineSize>int</magazineSize>
-        <reloadTicks>int</reloadTicks>
+        <magazineSize>ushort</magazineSize>
+        <reloadTicks>ushort</reloadTicks>
         <reloadSound>SoundDef</reloadSound> <!-- null -->
         <reloadStartSound>SoundDef</reloadStartSound> <!-- Interact_AssaultRifle -->
         <reloadDoneSound>SoundDef</reloadDoneSound> <!-- Interact_Rifle -->
