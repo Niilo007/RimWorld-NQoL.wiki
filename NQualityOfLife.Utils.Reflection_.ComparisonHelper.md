@@ -2,6 +2,7 @@
 
 #### Related:
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
+* [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
 * [Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
 * [Grapher](Grapher)
 
