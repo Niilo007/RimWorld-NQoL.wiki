@@ -78,6 +78,8 @@
         * [Class](NQualityOfLife.Utils.Reflection_.Invoker)
         * [Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
         * [Invoke_PropertyGet](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_PropertyGet)
+      * [](NQualityOfLife.Utils.Reflection_.ComparisonHelper)<details><summary>ComparisonHelper</summary>  
+        * [Class](NQualityOfLife.Utils.Reflection_.ComparisonHelper)
     * [](NQualityOfLife.Utils.Log)<details><summary>Log</summary>  
       * [Class](NQualityOfLife.Utils.Log)
       * [Message](NQualityOfLife.Utils.Log.Message)
