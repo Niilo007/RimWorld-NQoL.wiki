@@ -1,6 +1,6 @@
 # Class
 
-#### Parent:
+#### Containing Class:
 * [Reflection_](NQualityOfLife.Utils.Reflection_)
 #### Related:
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
