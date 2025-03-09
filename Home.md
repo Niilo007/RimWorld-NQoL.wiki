@@ -25,6 +25,7 @@
     * [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
     * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
     * [AddDeep](NQualityOfLife.XML.AddDeep)
+    * [PatchIf](NQualityOfLife.XML.PatchIf)
     * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
     * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
     * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
