@@ -1,8 +1,10 @@
 # Invoke
 
 #### Related:
+* [Utils.Reflection_](NQualityOfLife.Utils.Reflection_)
 * [Utils.Reflection_.Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
 * [Utils.Reflection_.Invoker.Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
+* [Utils.Reflection_.ComparisonHelper](NQualityOfLife.Utils.Reflection_.ComparisonHelper)
 * [Vars](NQualityOfLife.XML.Vars)
 
 ## XML
