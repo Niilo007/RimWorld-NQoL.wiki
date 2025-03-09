@@ -31,6 +31,14 @@
 
 ## Usage
 
+Currently supports expressions in the formats:    
+* `<expression>true == true</expression>`
+* `<expression>{var} == true</expression>`
+* `<expression>{var} >= {var}</expression>`
+* `<expression>"{var}" == "Some String"</expression>`
+
+The expression variables follow the same convention as [NQualityOfLife.XML.Invoke](NQualityOfLife.XML.Invoke).
+
 The evaluation result gets stored in `toVar` as 'True', 'False' or 'null'
 
 ### Errors
