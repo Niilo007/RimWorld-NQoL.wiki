@@ -2,6 +2,7 @@
 
 #### Related:
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
+* [ComparisonHelper](NQualityOfLife.Utils.Reflection_.ComparisonHelper)
 * [Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
 * [Grapher](Grapher)
 
