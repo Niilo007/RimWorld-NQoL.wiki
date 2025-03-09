@@ -4,8 +4,8 @@
 * [Reflection_](NQualityOfLife.Utils.Reflection_)
 #### Related:
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
-* [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
-* [Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
+* [Reflection_.Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
+* [Reflection_.Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
 * [Grapher](Grapher)
 
 ## C#
