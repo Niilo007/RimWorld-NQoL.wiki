@@ -1,8 +1,9 @@
 # Invoke_Method
 
+#### Containing Class:
+* [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
 #### Related:
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
-* [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
 
 ## C#
 
