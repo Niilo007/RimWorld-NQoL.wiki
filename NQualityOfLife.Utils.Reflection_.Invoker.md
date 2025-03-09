@@ -1,5 +1,7 @@
 # Class
 
+#### Parent:
+* [Reflection_](NQualityOfLife.Utils.Reflection_)
 #### Related:
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
 * [ComparisonHelper](NQualityOfLife.Utils.Reflection_.ComparisonHelper)
