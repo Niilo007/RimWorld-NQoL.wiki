@@ -29,6 +29,10 @@ public static class Reflection_
 
 ## Usage
 
+* Getter: "`=>`"
+* Method call: "`:`"
+* Get field value: "`_`"
+
 ### Errors
 
 ### Examples
