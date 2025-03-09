@@ -37,7 +37,7 @@ Currently supports expressions in the formats:
 * `<expression>{var} >= {var}</expression>`
 * `<expression>"{var}" == "Some String"</expression>`
 
-The expression variables follow the same convention as [NQualityOfLife.XML.Invoke](NQualityOfLife.XML.Invoke).
+The expression variables follow the same convention as [Invoke](NQualityOfLife.XML.Invoke) and [Utils.Reflection_.Invoker](NQualityOfLife.Utils.Reflection_.Invoker).
 
 The evaluation result gets stored in `toVar` as 'True', 'False' or 'null'
 
