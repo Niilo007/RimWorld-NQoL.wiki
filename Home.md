@@ -1,4 +1,16 @@
 # NQoL
+  * [](.)<details><summary>QoL Features</summary>  
+    * [tba]()
+  * [](.)<details><summary>Non-QoL Features</summary>  
+    * [Disease Spread](Disease-Spread)
+    * [Bed Cramming](Bed-Cramming)
+    * [Animal Behaviours](Animal-Behaviours)
+  * [](.)<details><summary>Optimizations</summary>  
+    * [Holding Platform Target Comp](Holding-Platform-Target-Comp)
+    * [Egg Layer Comp](Egg-Layer-Comp)
+    * [Pregnancy Hediff](Pregnancy-Hediff)
+  * [](.)<details><summary>Fixes</summary>  
+    * [tba]()
   * [](.)<details><summary>Tools</summary>  
     * [Def Finder](Def-Finder)
       * [Standard Search](Def-Finder#standard-search)
