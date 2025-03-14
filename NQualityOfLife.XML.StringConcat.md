@@ -1,5 +1,5 @@
 # StringConcat
-
+* [Home](.)
 #### Related:
 * [Vars](NQualityOfLife.XML.Vars)
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
