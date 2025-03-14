@@ -1,5 +1,5 @@
 # PatchIfEnabled
-
+* [Home](.)
 #### Related:
 * [HasQATester](NQualityOfLife.HasQATester)
 * [NQualityOfLife.XML.PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
