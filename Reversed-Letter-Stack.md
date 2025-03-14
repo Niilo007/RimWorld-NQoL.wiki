@@ -4,5 +4,6 @@
 
 #### Related:
 * [Close All Letters](Close-All-Letters)
+* [Letter Filter](Letter-Filter)
 
 ## Usage
