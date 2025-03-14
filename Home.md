@@ -18,6 +18,7 @@
     * [Contextual Next Thing](Contextual-Next-Thing)
     * [Starting Pawn Helper](Starting-Pawn-Helper)
     * [Extra Map Size Settings](Extra-Map-Size-Settings)
+    * [Better Need Beds Alert](Better-Need-Beds-Alert)
     * [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
     * [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
     * [Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
