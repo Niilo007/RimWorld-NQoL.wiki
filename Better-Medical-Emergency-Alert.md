@@ -2,6 +2,7 @@
 
 #### Related:
 * [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
+* [Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
 
 ## Usage
 
