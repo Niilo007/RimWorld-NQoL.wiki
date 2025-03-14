@@ -14,7 +14,7 @@
       * [By Text]()
     * [Reversed Letter Stack]()
     * [Close All Letters]()
-    * [Select Similar]()
+    * [Select Similar](Select-Similar)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
       * [Rats Carry Plague](Rats-Carry-Plague)
