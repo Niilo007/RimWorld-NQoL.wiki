@@ -1,5 +1,5 @@
 # Extra Map Size Settings
-
+* [Home](.)
 #### Related:
 * [Starting Pawn Helper](Starting-Pawn-Helper)
 
