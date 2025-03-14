@@ -1,6 +1,7 @@
 # Better Medical Emergency Alert
 
 #### Related:
+* [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
 
 ## Usage
 
