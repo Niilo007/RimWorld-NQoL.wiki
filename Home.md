@@ -17,8 +17,10 @@
     * [Select Similar](Select-Similar)
     * [Contextual Next Thing](Contextual-Next-Thing)
     * [Starting Pawn Helper](Starting-Pawn-Helper)
-    * [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
     * [Extra Map Size Settings](Extra-Map-Size-Settings)
+    * [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
+    * [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
+    * [Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
       * [Rats Carry Plague](Rats-Carry-Plague)
