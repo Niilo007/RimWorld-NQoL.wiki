@@ -1,5 +1,5 @@
 # WeaponComp_Properties
-
+* [Home](.)
 #### Related:
 * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
 
