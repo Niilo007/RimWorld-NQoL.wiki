@@ -1,5 +1,7 @@
 # Grapher
 
+* [Home](.)
+
 #### Related:
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
 * [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
