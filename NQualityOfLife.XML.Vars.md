@@ -1,5 +1,7 @@
 # Class
 
+* [Home](.)
+
 #### Related:
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
