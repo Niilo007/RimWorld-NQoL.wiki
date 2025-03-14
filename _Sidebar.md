@@ -16,6 +16,7 @@
     * [Close All Letters]()
     * [Select Similar](Select-Similar)
     * [Starting Pawn Helper](Starting-Pawn-Helper)
+    * [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
       * [Rats Carry Plague](Rats-Carry-Plague)
