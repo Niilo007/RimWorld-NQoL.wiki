@@ -1,5 +1,5 @@
 # PatchIfSetToAndModsLoaded
-
+* [Home](.)
 #### Related:
 * [PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
 * [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
