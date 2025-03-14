@@ -1,6 +1,7 @@
 # Better Medical Emergency Alert
 
 #### Related:
+* [Better Need Beds Alert](Better-Need-Beds-Alert)
 * [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
 * [Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
 
