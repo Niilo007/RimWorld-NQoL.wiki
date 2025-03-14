@@ -1,6 +1,6 @@
-* [Home](.)
-
 # Better Need Beds Alert
+
+* [Home](.)
 
 #### Related:
 * [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
