@@ -1,5 +1,7 @@
 # Invoke
 
+* [Home](.)
+
 #### Related:
 * [Utils.Reflection_](NQualityOfLife.Utils.Reflection_)
 * [Utils.Reflection_.Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
