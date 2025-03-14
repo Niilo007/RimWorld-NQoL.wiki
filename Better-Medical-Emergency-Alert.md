@@ -1,5 +1,7 @@
 # Better Medical Emergency Alert
 
+* [Home]()
+
 #### Related:
 * [Better Need Beds Alert](Better-Need-Beds-Alert)
 * [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
