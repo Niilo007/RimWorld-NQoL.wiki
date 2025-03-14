@@ -1,8 +1,9 @@
 # PatchIfExists
-
+* [Home](.)
 #### Related:
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
+* [PatchIf](NQualityOfLife.XML.PatchIf)
 
 ## XML
 
