@@ -4,7 +4,7 @@
     * [Research Queue]()
     * [Research Tab Colors]()
     * [Research Tab Procedural Organization]()
-    * [Trader Spot]()
+    * [Trader Spot](Trader-Spot)
     * [Drop Pod Spot]()
     * [Letter Filter]()
       * [By Def]()
