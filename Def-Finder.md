@@ -1,5 +1,9 @@
 # Def Finder
 
+* [Home](.)
+
+#### Related:
+
 ## Standard Search
 The standard search uses search words to find the best matching def.
 
