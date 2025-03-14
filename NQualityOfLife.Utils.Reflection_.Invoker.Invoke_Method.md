@@ -1,5 +1,7 @@
 # Invoke_Method
 
+* [Home](.)
+
 #### Containing Class:
 * [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
 #### Related:
