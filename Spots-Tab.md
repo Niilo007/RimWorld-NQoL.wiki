@@ -1,6 +1,6 @@
-* [Home](.)
-
 # Spots Tab
+
+* [Home](.)
 
 #### Related:
 * [Storage Tab](Storage-Tab)
