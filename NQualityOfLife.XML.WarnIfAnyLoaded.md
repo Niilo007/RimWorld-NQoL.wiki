@@ -1,5 +1,5 @@
 # WarnIfAnyLoaded
-
+* [Home](.)
 
 #### Related:
 * [Log](NQualityOfLife.XML.Log)
