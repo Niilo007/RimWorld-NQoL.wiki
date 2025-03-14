@@ -1,6 +1,7 @@
 # Select Similar
 
 #### Related:
+* [Contextual Next Thing](Contextual-Next-Thing)
 
 ## Usage
 
