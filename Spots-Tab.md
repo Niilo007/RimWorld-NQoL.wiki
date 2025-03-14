@@ -1,3 +1,5 @@
+* [Home](.)
+
 # Spots Tab
 
 #### Related:
