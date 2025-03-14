@@ -1,6 +1,7 @@
 # Starting Pawn Helper
 
 #### Related:
+* [Extra Map Size Settings](Extra-Map-Size-Settings)
 
 ## Usage
 
