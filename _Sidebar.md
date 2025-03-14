@@ -4,6 +4,7 @@
     * [Research Queue](Research-Queue)
     * [Research Tab Colors](Research-Tab-Colors)
     * [Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
+    * [Storage Tab](Storage-Tab)
     * [Spots Tab](Spots-Tab)
     * [Trader Spot](Trader-Spot)
     * [Drop Pod Spot](Drop-Pod-Spot)
