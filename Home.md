@@ -15,6 +15,7 @@
     * [Reversed Letter Stack]()
     * [Close All Letters]()
     * [Select Similar](Select-Similar)
+    * [Contextual Next Thing](Contextual-Next-Thing)
     * [Starting Pawn Helper](Starting-Pawn-Helper)
     * [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
     * [Extra Map Size Settings](Extra-Map-Size-Settings)
