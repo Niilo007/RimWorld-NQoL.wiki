@@ -81,6 +81,7 @@
     * [StringConcat](NQualityOfLife.XML.StringConcat)
     * [PrintVariables](NQualityOfLife.XML.PrintVariables)
     * [Invoke](NQualityOfLife.XML.Invoke)
+    * [Math](NQualityOfLife.XML.Math)
     * [Surround](NQualityOfLife.XML.Surround)
     * [Log](NQualityOfLife.XML.Log)
     * [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
