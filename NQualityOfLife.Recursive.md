@@ -2,6 +2,7 @@
 * [Home](.)
 #### Related:
 * [HasQATester](NQualityOfLife.HasQATester)
+* [PatchIfEnabled](NQualityOfLife.PatchIfEnabled)
 
 ## C#
 ```csharp
