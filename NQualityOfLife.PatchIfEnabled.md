@@ -2,6 +2,7 @@
 * [Home](.)
 #### Related:
 * [HasQATester](NQualityOfLife.HasQATester)
+* [Recursive](NQualityOfLife.Recursive)
 * [NQualityOfLife.XML.PatchIfModsLoaded](NQualityOfLife.XML.PatchIfModsLoaded)
 * [NQualityOfLife.XML.PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
 * [NQualityOfLife.XML.PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
