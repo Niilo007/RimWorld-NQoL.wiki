@@ -54,6 +54,7 @@
     * [PatchIfEnabled](NQualityOfLife.PatchIfEnabled)
     * [Unused](NQualityOfLife.Unused)
     * [HasQATester](NQualityOfLife.HasQATester)
+    * [Recursive](NQualityOfLife.Recursive)
     * [ExcludeFromAnalyzerXML](NQualityOfLife.ExcludeFromAnalyzerXML)
   * [](.)<details><summary>NQualityOfLife.XML</summary>  
     * [](NQualityOfLife.XML.Vars)<details><summary>Vars</summary>  
