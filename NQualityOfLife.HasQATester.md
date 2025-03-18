@@ -2,6 +2,7 @@
 * [Home](.)
 #### Related:
 * [PatchIfEnabled](NQualityOfLife.PatchIfEnabled)
+* [Recursive](NQualityOfLife.Recursive)
 
 ## C#
 ```csharp
