@@ -22,6 +22,7 @@
     * [Select Similar](Select-Similar)
     * [Contextual Next Thing](Contextual-Next-Thing)
     * [Starting Pawn Helper](Starting-Pawn-Helper)
+    * [Extended Threat Response Range](Extended-Threat-Response-Range)
     * [Extra Map Size Settings](Extra-Map-Size-Settings)
     * [Better Need Beds Alert](Better-Need-Beds-Alert)
     * [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
