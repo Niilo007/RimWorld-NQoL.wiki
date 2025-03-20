@@ -6,6 +6,7 @@
 * [Better Need Beds Alert](Better-Need-Beds-Alert)
 * [Additional Situation Labels](Additional-Situation-Labels)
 * [Colored Social Tab](Colored-Social-Tab)
+* [Allow Prisoner Bed Assignment](Allow-Prisoner-Bed-Assignment)
 
 ## Usage
 
