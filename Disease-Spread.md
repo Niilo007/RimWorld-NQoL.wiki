@@ -3,6 +3,7 @@
 * [Home](.)
 
 #### Related:
+* [Edit Allowed Disease Events](Edit-Allowed-Disease-Events)
 
 ## Usage
 
