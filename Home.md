@@ -31,8 +31,8 @@
     * [Animal Behaviours](Animal-Behaviours)
     * [CPR](CPR)
     * [Research Changes](Research-Changes)
-    * [Start With No Research]()
-    * [Tech Level Progression]()
+    * [Start With No Research](Start-With-No-Research)
+    * [Tech Level Progression](Tech-Level-Progression)
     * [Infestation Food Attraction](Infestation-Food-Attraction)
   * [](.)<details><summary>Optimizations</summary>  
     * [Holding Platform Target Comp](Holding-Platform-Target-Comp)
