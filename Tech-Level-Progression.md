@@ -9,4 +9,4 @@
 
 ## Usage
 
-![The tech level progression info panel when opened in game.](https://media.discordapp.net/attachments/1213322882675900426/1348861226343596062/image.png?ex=67dcdde8&is=67db8c68&hm=f81fe8874e43ac8d9e7dc8f128a8d8fdb78896ce74b93de432ef5429b4a1a506&=&format=webp&quality=lossless)
+![](https://media.discordapp.net/attachments/1212542262794522635/1352273512475394190/image.png?ex=67dd6a59&is=67dc18d9&hm=17981b17f374eabb1ec588b70d9503ce01425828296574bfca691cb7ff1a8908&=&format=webp&quality=lossless)
