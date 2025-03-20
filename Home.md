@@ -30,6 +30,7 @@
     * [Ideo Role Settings](Ideo-Role-Settings)
     * [Additional Situation Labels](Additional-Situation-Labels)
     * [Colored Social Tab](Colored-Social-Tab)
+    * [Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
       * [Rats Carry Plague](Rats-Carry-Plague)
