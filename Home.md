@@ -27,6 +27,7 @@
     * [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
     * [Better Biodiversity](Better-Biodiversity)
     * [Edit Allowed Disease Events](Edit-Allowed-Disease-Events)
+    * [Ideo Role Settings](Ideo-Role-Settings)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
       * [Rats Carry Plague](Rats-Carry-Plague)
