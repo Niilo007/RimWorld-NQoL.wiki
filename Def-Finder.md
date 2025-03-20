@@ -99,6 +99,11 @@ The label of 'Meat_Yak' contains the search term.
 
 ## Xpath Search
 
+![Xpath search no variables demo.](https://media.discordapp.net/attachments/215496692047413249/1342145126247436360/image.png?ex=67dcd2cd&is=67db814d&hm=76c07b3866e5a5cf5426f0f9c026844dede02c8951e15d9bae2db6acb0a019dc&=&format=webp&quality=lossless)
+
+![Xpath search and variable input window.](https://media.discordapp.net/attachments/215496692047413249/1342145894681809007/image.png?ex=67dcd385&is=67db8205&hm=687263c306f95f7971cf562fb4c36a28e630594ef4bfbaa38e4404f809e61459&=&format=webp&quality=lossless)
+
+
 ### Usage
 
 The xpath search supports [NQoL xml variables](NQualityOfLife.XML.Vars).
@@ -151,5 +156,7 @@ Designator_Forbid
 
 ## File View
 The right half of the def finder UI displays the full parent file of the found def.    
+
+![Full def search tab.](https://media.discordapp.net/attachments/215496692047413249/1342144329052852274/image.png?ex=67dcd20f&is=67db808f&hm=f629b362741b34c4a3a8a92943fb1bd94e594002f5dc542c27bddccfccca6403&=&format=webp&quality=lossless&width=2091&height=1176)
 
 ### File Search
