@@ -26,6 +26,7 @@
     * [Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
     * [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
     * [Better Biodiversity](Better-Biodiversity)
+    * [Edit Allowed Disease Events](Edit-Allowed-Disease-Events)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
       * [Rats Carry Plague](Rats-Carry-Plague)
