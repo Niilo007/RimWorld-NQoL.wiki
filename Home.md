@@ -24,6 +24,8 @@
     * [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
     * [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
     * [Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
+    * [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
+    * [Better Biodiversity](Better-Biodiversity)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
       * [Rats Carry Plague](Rats-Carry-Plague)
