@@ -30,6 +30,11 @@ Some cave dwellers can dig into rock to create or expand their dwellings.
 
 ![Animal family sleeping in their dwelling.](https://media.discordapp.net/attachments/632790371256238120/1325214626933379102/image.png?ex=67dc88cc&is=67db374c&hm=a5cc0e7b3909246a9eb91b5d83b0e2161cac8909c6b29e74e15581bcf41a2163&=&format=webp&quality=lossless)
 
+![More cute animal family stuff.](https://media.discordapp.net/attachments/632790371256238120/1301166944069615666/image.png?ex=67dcb865&is=67db66e5&hm=2f5a02efe0d1a76177bcabe74f4865c93e2bea77a85ee6e79733e8120c9bff57&=&format=webp&quality=lossless)
+
 ![Alpha Animals animal dweller with digging ability.](https://media.discordapp.net/attachments/1213322882675900426/1301558627060158484/image.png?ex=67dcd3ae&is=67db822e&hm=018be9bf9a68d4cf50f2a5e18b75d8da4db09947892d172e7540eeaa5bf1e378&=&format=webp&quality=lossless)
 
+![Spider dwelling.](https://media.discordapp.net/attachments/632790371256238120/1301162308294148117/image.png?ex=67dcb414&is=67db6294&hm=ba2da62116402873f11bf418efb9d566d3110aded87ca14557550b496615100f&=&format=webp&quality=lossless)
+
 ![The spooder from Alpha Animals in its dwelling](https://media.discordapp.net/attachments/1213322882675900426/1301558582923366421/image.png?ex=67dcd3a3&is=67db8223&hm=208559bf56e178478f38ba6f70fb40f621c0ed86844fce2ece80becb84346579&=&format=webp&quality=lossless)
+
