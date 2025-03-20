@@ -31,6 +31,7 @@
     * [Better Biodiversity](Better-Biodiversity)
     * [Edit Allowed Disease Events](Edit-Allowed-Disease-Events)
     * [Ideo Role Settings](Ideo-Role-Settings)
+    * [Split Tree Chopping Job](Split-Tree-Chopping-Job)
     * [Additional Situation Labels](Additional-Situation-Labels)
     * [Colored Social Tab](Colored-Social-Tab)
     * [Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
