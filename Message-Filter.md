@@ -7,6 +7,7 @@
 
 ## Usage
 
+![Letter and message filter settings.](https://media.discordapp.net/attachments/1213322882675900426/1301558800192376914/image.png?ex=67dcd3d7&is=67db8257&hm=0680a0658cd7710ef58d4ebd353382e2f47243371c3831bf6ee7d8ffa931127f&=&format=webp&quality=lossless)
 
 ### By Def
 
