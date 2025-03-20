@@ -28,6 +28,8 @@ Some cave dwellers can dig into rock to create or expand their dwellings.
 
 ![Alpha Animals ground runner digging a dwelling.](https://media.discordapp.net/attachments/632790371256238120/1300700798652518400/image.png?ex=67dd0084&is=67dbaf04&hm=1dbe350bfee9e1afa450974d3df8e43847c64868fabe3701cc72940819d44463&=&format=webp&quality=lossless)
 
+![Dwellers sleeping in their new home.](https://media.discordapp.net/attachments/632790371256238120/1300701405291610122/image.png?ex=67dd0114&is=67dbaf94&hm=9b9ebee20df976fb6bed7b9886208226b9f207e6cee039dc6c349c924af023e4&=&format=webp&quality=lossless)
+
 ![Animal family sleeping in their dwelling.](https://media.discordapp.net/attachments/632790371256238120/1325214626933379102/image.png?ex=67dc88cc&is=67db374c&hm=a5cc0e7b3909246a9eb91b5d83b0e2161cac8909c6b29e74e15581bcf41a2163&=&format=webp&quality=lossless)
 
 ![More cute animal family stuff.](https://media.discordapp.net/attachments/632790371256238120/1301166944069615666/image.png?ex=67dcb865&is=67db66e5&hm=2f5a02efe0d1a76177bcabe74f4865c93e2bea77a85ee6e79733e8120c9bff57&=&format=webp&quality=lossless)
