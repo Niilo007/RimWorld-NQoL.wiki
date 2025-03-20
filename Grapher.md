@@ -20,6 +20,8 @@
 
 ![Grapher demo 3](https://media.discordapp.net/attachments/632790371256238120/1348888445006647296/image.png?ex=67dcf742&is=67dba5c2&hm=e37dfe60bdb0f24f6702d9abc5a4f5151815aa63d4c070adc7a54b0f15f27e32&=&format=webp&quality=lossless)
 
+![Early version of the grapher tool.](https://media.discordapp.net/attachments/270668468045479936/1340868543352406139/image.png?ex=67dccb24&is=67db79a4&hm=8b475e2ef04a832e31cc203bc902ffe1951670f9e29792d3fefcc20024fb120c&=&format=webp&quality=lossless)
+
 ### Errors
 
 ### Examples
