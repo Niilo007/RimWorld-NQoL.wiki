@@ -28,6 +28,8 @@
     * [Better Biodiversity](Better-Biodiversity)
     * [Edit Allowed Disease Events](Edit-Allowed-Disease-Events)
     * [Ideo Role Settings](Ideo-Role-Settings)
+    * [Additional Situation Labels](Additional-Situation-Labels)
+    * [Colored Social Tab](Colored-Social-Tab)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
       * [Rats Carry Plague](Rats-Carry-Plague)
