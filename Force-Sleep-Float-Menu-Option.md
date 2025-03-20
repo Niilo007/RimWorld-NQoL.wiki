@@ -1,0 +1,11 @@
+# Force Sleep Float Menu Option
+* [Home](.)
+
+#### Related:
+* [Contextual Next Thing](Contextual-Next-Thing)
+
+## Usage
+
+![Option in settings.](https://media.discordapp.net/attachments/1213322882675900426/1298392038911381605/image.png?ex=67dd2c11&is=67dbda91&hm=ca3721d9f2b504036067b103f587a3ccebba03101a654dc57f0a9ba5e48c4946&=&format=webp&quality=lossless)
+
+![In game demo.](https://media.discordapp.net/attachments/1213322882675900426/1298392038516985887/image.png?ex=67dd2c10&is=67dbda90&hm=3e59684ca9ae0929306e5663e89202665835ddce5b297866dd05179ccc1d20ca&=&format=webp&quality=lossless)
