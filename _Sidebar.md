@@ -1,5 +1,8 @@
 * [](.)<details><summary>NQoL</summary> 
   * [](.)<details><summary>QoL Features</summary>  
+    * [Organize Main Tabs](Organize-Main-Tabs)
+      * [With Sliders](Organize-Main-Tabs#With-Sliders)
+      * [In Game](Organize-Main-Tabs#In-Game)
     * [Override Forced Slowdown](Override-Forced-Slowdown)
     * [Research Queue](Research-Queue)
     * [Research Tab Colors](Research-Tab-Colors)
