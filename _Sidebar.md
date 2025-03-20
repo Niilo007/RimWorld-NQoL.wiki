@@ -42,7 +42,7 @@
     * [Change Royalty Intro Quest Timing](Change-Royalty-Intro-Quest-Timing)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
-      * [Rats Carry Plague](Rats-Carry-Plague)
+      * [Rats Carry Plague](Disease-Spread#rats-carry-plague)
     * [Bed Cramming](Bed-Cramming)
     * [Animal Behaviours](Animal-Behaviours)
     * [CPR](CPR)
