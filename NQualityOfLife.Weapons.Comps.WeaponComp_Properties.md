@@ -22,17 +22,7 @@
 </comps>
 ```
 
-## Usage
-
-Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbClass>` along with the comp!    
-
-Using `<verbClass>Verb_Shoot</verbClass>` will work too.    
-The class will be changed over to `<verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>` during startup if the comp is present.
-
-If you add the comp to your own def with the `MayRequire="Niilo007.NiilosQoL"` as shown here, NQoL can be a soft dependency.   
-No patching or load folders needed!
-
-If you want to use NQoL for the weapon comp as a soft dependency, you must set `verbClass` to: `<verbClass>Verb_Shoot</verbClass>`.    
+## Features
 
 ### Back Blast
 
@@ -46,7 +36,27 @@ If you want to use NQoL for the weapon comp as a soft dependency, you must set `
 
 ![Reload demo.](https://media.discordapp.net/attachments/632790371256238120/1306167692511805461/image.png?ex=67dd1d75&is=67dbcbf5&hm=c6e8deca3462fcffbcaa4f04489a6541d753d547d506d9ff459f60406ddf770d&=&format=webp&quality=lossless)
 
+
+## Usage
+
+Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbClass>` along with the comp!    
+
+Using `<verbClass>Verb_Shoot</verbClass>` will work too.    
+The class will be changed over to `<verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>` during startup if the comp is present.
+
+If you add the comp to your own def with the `MayRequire="Niilo007.NiilosQoL"` as shown here, NQoL can be a soft dependency.   
+No patching or load folders needed!
+
+If you want to use NQoL for the weapon comp as a soft dependency, you must set `verbClass` to: `<verbClass>Verb_Shoot</verbClass>`.    
+
+### weaponType
+
+Weapons can have multiple types at the same time, such as: `<weaponType>SemiAuto, FullAuto</weaponType>`
+
 ### Errors
+
+A missing `weaponType` value will give the following config error:
+> Config error in NMS_Gun_M1_Garand: 'NQualityOfLife.Weapons.Comps.WeaponComp_Properties' - 'NMS_Gun_M1_Garand' - Invalid 'weaponType'! -> 'Invalid' - Weapon types: 'Invalid | BoltOrPumpAction | SemiAuto | FullAuto | BreechOrMuzzleLoading'
 
 ### Examples
 
@@ -116,6 +126,7 @@ If you want to use NQoL for the weapon comp as a soft dependency, you must set `
 ```
 
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
+* Verse.Verb_Shoot
 
 ```xml
 <ThingDef ParentName="Base_NMS_SMG">
