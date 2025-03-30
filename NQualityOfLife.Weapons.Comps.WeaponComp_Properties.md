@@ -10,6 +10,7 @@
     <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
         <magazineSize>ushort</magazineSize>
         <reloadTicks>ushort</reloadTicks>
+        <weaponType>BoltOrPumpAction | SemiAuto | FullAuto | BreechOrMuzzleLoading</weaponType>
         <reloadStartSound>SoundDef</reloadStartSound> <!-- Interact_AssaultRifle -->
         <reloadDoneSound>SoundDef</reloadDoneSound> <!-- Interact_Rifle -->
         <postShotSmokeSize>float</postShotSmokeSize> <!-- -1 -->
@@ -82,6 +83,7 @@ If you want to use NQoL for the weapon comp as a soft dependency, you must set `
         <postShotSmokeSize>0.5</postShotSmokeSize>
         <backBlast>true</backBlast>
         <durabilityPerShot>1</durabilityPerShot>
+        <weaponType>BreechOrMuzzleLoading</weaponType>
     </li>
 </comps>
 ```
@@ -108,6 +110,7 @@ If you want to use NQoL for the weapon comp as a soft dependency, you must set `
         <magazineSize>8</magazineSize>
         <reloadStartSound>NMS_Gun_M1_Garand_Ping</reloadStartSound>
         <reloadTicks>180</reloadTicks>
+        <weaponType>SemiAuto</weaponType>
     </li>
 </comps>
 ```
@@ -138,6 +141,7 @@ If you want to use NQoL for the weapon comp as a soft dependency, you must set `
             <reloadStartSound>NMS_Gun_MP40_Reload_Start</reloadStartSound>
             <reloadDoneSound>NMS_Gun_MP40_Reload_Done</reloadDoneSound>
             <debug>False</debug>
+            <weaponType>FullAuto</weaponType>
         </li>
     </comps>
 </ThingDef>
