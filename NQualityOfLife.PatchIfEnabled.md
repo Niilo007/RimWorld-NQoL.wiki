@@ -8,7 +8,7 @@
 * [NQualityOfLife.XML.PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
 * [NQualityOfLife.XML.PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 * [NQualityOfLife.XML.PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
-
+--------------------------------------------
 ## C#
 ```csharp
 public PatchIfEnabled(string settingKey, bool alwaysEnabled = false)
@@ -22,12 +22,15 @@ public PatchIfEnabled(bool alwaysEnabled, string settingKey = "debug always enab
 
 }
 ```
-
+--------------------------------------------
 ## Usage
 The `PatchIfEnabled` attribute can be used to conditionally apply the harmony patch that it is on.  
 
+--------------------------------------------
+
 ### Errors  
 
+--------------------------------------------
 ### Examples
 
 #### Used In Example:
@@ -40,3 +43,4 @@ internal class NQoL_FixRimAtomicsLogSpam : HarmonyPatch
 
 }
 ```
+--------------------------------------------
