@@ -3,6 +3,8 @@
 #### Related:
 * [Contextual Next Thing](Contextual-Next-Thing)
 
+------------------------------------------------------
+
 ## Usage
 
 * Selecting a building or item will show the 'Select similar' gizmo.
@@ -22,3 +24,6 @@
   * Holding 'Control' will include all minified things.
 
 ![Minified walls demo.](https://media.discordapp.net/attachments/1213322882675900426/1322343986261655694/image.png?ex=67dca34e&is=67db51ce&hm=01f063072313929723996d8995843dff52729f2c9b75982df3935ab3a114cf86&=&format=webp&quality=lossless)
+
+
+------------------------------------------------------
