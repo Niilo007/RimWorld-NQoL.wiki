@@ -3,6 +3,7 @@
 #### Related:
 * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
+* [WeaponComp](NQualityOfLife.Weapons.Comps.WeaponComp)
 
 ## XML
 
