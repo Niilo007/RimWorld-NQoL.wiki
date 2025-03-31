@@ -5,7 +5,7 @@
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 * [Add](NQualityOfLife.XML.Add)
-
+------------------------------------------------------
 ## XML
 ```xml
 <Operation Class="NQualityOfLife.XML.AddDeep">
@@ -25,13 +25,13 @@
     </error>
 </Operation>
 ```
-
+------------------------------------------------------
 ## Usage
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
-
+------------------------------------------------------
 ### Errors  
-
+------------------------------------------------------
 ### Examples
 
 #### Used In Example:
@@ -77,7 +77,7 @@ Converting the above to:
     </deepValue>
 </Operation>
 ```
-
+------------------------------------------------------
 #### Used In Example:
 * [AddDeep](NQualityOfLife.XML.AddDeep)
 * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
@@ -108,3 +108,5 @@ Converting the above to:
     <name>{TrapsXpath}</name>
 </Operation>
 ```
+
+------------------------------------------------------
