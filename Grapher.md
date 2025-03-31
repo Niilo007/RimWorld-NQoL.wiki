@@ -6,6 +6,8 @@
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
 * [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
 
+--------------------------------------------
+
 ## Usage
 
 ![Grapher input fields.](https://media.discordapp.net/attachments/632790371256238120/1348446797894254704/image.png?ex=67dcad71&is=67db5bf1&hm=c4c1388e646682a47f3d3d4b10be4c666cd909f513814f83e0fff8171d3164ea&=&format=webp&quality=lossless)
@@ -22,10 +24,13 @@
 
 ![Early version of the grapher tool.](https://media.discordapp.net/attachments/270668468045479936/1340868543352406139/image.png?ex=67dccb24&is=67db79a4&hm=8b475e2ef04a832e31cc203bc902ffe1951670f9e29792d3fefcc20024fb120c&=&format=webp&quality=lossless)
 
+--------------------------------------------
+
 ### Errors
 
-### Examples
+--------------------------------------------
 
+### Examples
 
 
 | **First invoke**                          | **Second invoke**                         | **Third invoke**                          |
@@ -36,3 +41,5 @@
 | `Verse.Find=>CurrentMap`                  | `Verse.Map_wildAnimalSpawner`             | `RimWorld.WildAnimalSpawner=>DesiredTotalAnimalWeight`
 | `Verse.Find=>CurrentMap`                  | `Verse.Map_wildAnimalSpawner`             | `RimWorld.WildAnimalSpawner=>DesiredAnimalDensity`
 | `Verse.Find=>CurrentMap`                  | `Verse.Map_mapPawns`                      | `Verse.MapPawns=>AllPawnsSpawnedCount`
+
+--------------------------------------------
