@@ -5,7 +5,7 @@
 * [AddDeep](NQualityOfLife.XML.AddDeep)
 * [Add](NQualityOfLife.XML.Add)
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
-
+------------------------------------------------------
 ## XML
 
 ```xml
@@ -23,14 +23,14 @@
     </error>
 </Operation>
 ```
-
+------------------------------------------------------
 ## Usage
 
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
-
+------------------------------------------------------
 ### Errors  
-
+------------------------------------------------------
 ### Examples
 
 #### Used In Example:
@@ -52,7 +52,7 @@
     </done>
 </Operation>
 ```
-
+------------------------------------------------------
 #### Used In Example:
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
 * [Add](NQualityOfLife.XML.Add)
@@ -78,3 +78,5 @@
     <name>{myXpath}</name>
 </Operation>
 ```
+
+------------------------------------------------------
