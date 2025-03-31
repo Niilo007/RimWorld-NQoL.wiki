@@ -41,7 +41,7 @@ Weapons that have the [weapon comp](NQualityOfLife.Weapons.Comps.WeaponComp_Prop
         <muzzleFlashScale>9</muzzleFlashScale>
     </li>
 </verbs>
-<comps Inherit="True" MayRequire="Niilo007.NiilosQoL">
+<comps Inherit="True" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
     <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
         <magazineSize>8</magazineSize>
         <reloadStartSound>NMS_Gun_M1_Garand_Ping</reloadStartSound>
@@ -66,7 +66,7 @@ Weapons that have the [weapon comp](NQualityOfLife.Weapons.Comps.WeaponComp_Prop
         <muzzleFlashScale>9</muzzleFlashScale>
     </li>
 </verbs>
-<comps Inherit="True" MayRequire="Niilo007.NiilosQoL">
+<comps Inherit="True" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
     <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties">
         <magazineSize>8</magazineSize>
         <reloadStartSound>NMS_Gun_M1_Garand_Ping</reloadStartSound>
