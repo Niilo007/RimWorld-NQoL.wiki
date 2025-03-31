@@ -6,6 +6,8 @@
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
 * [PrintVariables](NQualityOfLife.XML.PrintVariables)
 
+--------------------------------------------------------------------
+
 ## XML
 
 ```xml
@@ -22,6 +24,8 @@
     </error>
 </Operation>
 ```
+
+--------------------------------------------------------------------
 
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
@@ -44,6 +48,8 @@ Does not currently support using settings from other mods, but this is a planned
 ### `<toVar>`
 * The variable name formatted as "{MyVariableName}".
 
+--------------------------------------------------------------------
+
 ### Errors 
 Trying to add a variable with an incorrectly formatted name results in the following errors:    
 
@@ -54,6 +60,8 @@ Trying to add a variable with an incorrectly formatted name results in the follo
 > NQoL [E] - Incorrect usage of: 'NQualityOfLife.XML.AddTextVariable' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\BugFixes\Fix_Masks.xml'! - 'toVar' is invalid: 'myVariable' - Must start with '{' and end with '}'!   
 
 > NQoL [E] - Tried to write an invalid variable: 'myVariable' with value: 'A heavy table for butchering dead creatures into pieces of raw meat. Rotting or dessicated corpses cannot be butchered.'  
+
+--------------------------------------------------------------------
 
 ### Examples
 
@@ -79,6 +87,8 @@ The below XML patches result in the following log message:
     <name>{myVariable}</name>
 </Operation>
 ```
+
+--------------------------------------------------------------------
 
 #### Used In Example:
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
@@ -154,6 +164,8 @@ The below XML patches result in the following log message:
 </Operation>
 ```
 
+--------------------------------------------------------------------
+
 #### Used In Example:
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
 * [StringConcat](NQualityOfLife.XML.StringConcat)
@@ -212,6 +224,8 @@ The below XML patches result in the following log message:
     <name>{myXpath}</name>
 </Operation>
 ```
+
+--------------------------------------------------------------------
 
 #### Used In Example:
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
@@ -342,6 +356,7 @@ The below XML patches result in the following log message:
 </li>
 ```
 
+--------------------------------------------------------------------
 
 #### Used In Example:
 * [AddTextVariable](NQualityOfLife.XML.AddTextVariable)
@@ -447,3 +462,5 @@ The below XML patches result in the following log message:
     </value>
 </li>
 ```
+
+--------------------------------------------------------------------
