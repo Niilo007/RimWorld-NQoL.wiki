@@ -6,6 +6,7 @@
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
 * [PrintVariables](NQualityOfLife.XML.PrintVariables)
 
+--------------------------------------------------------------------
 
 ## XML
 
@@ -17,11 +18,17 @@
 </Operation>
 ```
 
+--------------------------------------------------------------------
+
 ## Usage
 
 Concatenates the given strings, or the text contained in the given variables.
 
+--------------------------------------------------------------------
+
 ### Errors
+
+--------------------------------------------------------------------
 
 ### Examples
 
@@ -83,3 +90,5 @@ Concatenates the given strings, or the text contained in the given variables.
     <name>{myXpath}</name>
 </Operation>
 ```
+
+--------------------------------------------------------------------
