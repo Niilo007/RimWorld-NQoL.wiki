@@ -1,3 +1,13 @@
+# Replace
+
+#### Related:
+* [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
+* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
+* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
+* [AddDeep](NQualityOfLife.XML.AddDeep)
+
+--------------------------------------------------------------------
+
 ## XML
 
 ```xml
@@ -17,15 +27,15 @@
 </Operation>
 ```
 
-#### Related:
-* [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
-* [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
-* [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
-* [AddDeep](NQualityOfLife.XML.AddDeep)
+--------------------------------------------------------------------
 
 ## Usage
 
+--------------------------------------------------------------------
+
 ### Errors  
+
+--------------------------------------------------------------------
 
 ### Examples
 
@@ -50,3 +60,5 @@
     </doesNotExist>
 </Operation>
 ```
+
+--------------------------------------------------------------------
