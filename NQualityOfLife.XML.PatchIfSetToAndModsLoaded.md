@@ -7,6 +7,8 @@
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 
+--------------------------------------------
+
 ## XML
 
 ```xml
@@ -29,10 +31,16 @@
 </Operation>
 ```
 
+--------------------------------------------
+
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
 
+--------------------------------------------
+
 ### Errors  
+
+--------------------------------------------
 
 ### Examples
 
@@ -65,3 +73,5 @@ Does not currently support using settings from other mods, but this is a planned
     </enabled>
 </Operation>
 ```
+
+--------------------------------------------
