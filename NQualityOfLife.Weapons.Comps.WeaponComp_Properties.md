@@ -17,6 +17,9 @@
         <backBlast>bool</backBlast> <!-- false -->
         <durabilityPerShot>byte</durabilityPerShot> <!-- 0 -->
         <hasBipod>bool</hasBipod> <!-- false -->
+        <bipodGraphic> <!-- null -->
+
+        </bipodGraphic>
         <debug>bool</debug> <!-- false -->
     </li>
 </comps>
@@ -53,10 +56,39 @@ If you want to use NQoL for the weapon comp as a soft dependency, you must set `
 
 Weapons can have multiple types at the same time, such as: `<weaponType>SemiAuto, FullAuto</weaponType>`
 
+### bipodGraphic
+
+The `bipodGraphic` is an optional `Verse.GraphicData` that allows for having a separate texture for the weapon when the bipod is deployed.
+
+The `bipodGraphic` requires a `texPath` and for the weapon def to use the `NQualityOfLife.Weapons.GunGraphic` `graphicClass`.
+
+```xml
+<ThingDef>
+    <!-- ... -->
+    <graphicData>
+        <graphicClass>NQualityOfLife.Weapons.GunGraphic</graphicClass>
+    </graphicData>
+    <!-- ... -->
+    <comps Inherit="True">
+        <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
+            <hasBipod>true</hasBipod>
+            <bipodGraphic>
+                <texPath>Weapons/MG 34 BB</texPath>
+            </bipodGraphic>
+        </li>
+    </comps>
+    <!-- ... -->
+</ThingDef>
+```
+
 ### Errors
 
 A missing `weaponType` value will give the following config error:
 > Config error in NMS_Gun_M1_Garand: 'NQualityOfLife.Weapons.Comps.WeaponComp_Properties' - 'NMS_Gun_M1_Garand' - Invalid 'weaponType'! -> 'Invalid' - Weapon types: 'Invalid | BoltOrPumpAction | SemiAuto | FullAuto | BreechOrMuzzleLoading'
+
+The below error is given if the `bipodGraphic` is given, but the weapon def doesn't have the `NQualityOfLife.Weapons.GunGraphic` `graphicClass`.
+> Config error in NMS_Gun_MG34_B: 'NQualityOfLife.Weapons.Comps.WeaponComp_Properties' - 'NMS_Gun_MG34_B' - 'bipodGraphic' requires the weapon to use: 'NQualityOfLife.Weapons.GunGraphic' currently has: 'Verse.Graphic_Single'
+
 
 ### Examples
 
