@@ -119,7 +119,7 @@ The below error is given if the `bipodGraphic` is given, but the weapon def does
     </li>
 </verbs>
 <comps Inherit="True">
-    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
+    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
         <magazineSize>1</magazineSize>
         <reloadTicks>300</reloadTicks>
         <reloadStartSound>Machining_Stop</reloadStartSound>
@@ -150,7 +150,7 @@ The below error is given if the `bipodGraphic` is given, but the weapon def does
     </li>
 </verbs>
 <comps Inherit="True">
-    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
+    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
         <magazineSize>8</magazineSize>
         <reloadStartSound>NMS_Gun_M1_Garand_Ping</reloadStartSound>
         <reloadTicks>180</reloadTicks>
@@ -180,7 +180,7 @@ The below error is given if the `bipodGraphic` is given, but the weapon def does
         </li>
     </verbs>
     <comps Inherit="True">
-        <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
+        <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
             <magazineSize>32</magazineSize>
             <reloadTicks>120</reloadTicks>
             <reloadStartSound>NMS_Gun_MP40_Reload_Start</reloadStartSound>
