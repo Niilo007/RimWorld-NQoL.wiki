@@ -2,6 +2,7 @@
 * [Home](.)
 #### Related:
 * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
+* [GunGraphic](NQualityOfLife.Weapons.GunGraphic)
 
 ## XML
 
