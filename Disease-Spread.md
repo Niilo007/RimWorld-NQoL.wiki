@@ -5,6 +5,8 @@
 #### Related:
 * [Edit Allowed Disease Events](Edit-Allowed-Disease-Events)
 
+--------------------------------------------
+
 ## Usage
 
 ![Disease spread letter on stack.](https://media.discordapp.net/attachments/1213322882675900426/1245548324279287890/image.png?ex=67dcbfc5&is=67db6e45&hm=94bcbf561cf0162217e86d949edb3d85d3240e0b0806dddc5515925aa44183c4&=&format=webp&quality=lossless)
@@ -26,3 +28,5 @@
 Sick animals can be designated to a separate pen from healthy animals.
 
 ![Animal disease filter.](https://media.discordapp.net/attachments/1213322882675900426/1319871680742428724/image.png?ex=67dcdf4a&is=67db8dca&hm=20f14ca4e301b7ca597be0839812fcedfebd8eb44aab1ce049ec45e2699df82a&=&format=webp&quality=lossless)
+
+--------------------------------------------
