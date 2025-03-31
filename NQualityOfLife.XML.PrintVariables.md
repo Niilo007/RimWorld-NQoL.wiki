@@ -6,16 +6,24 @@
 * [StringConcat](NQualityOfLife.XML.StringConcat)
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
 
+--------------------------------------------------------------------
+
 ## XML
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PrintVariables"/>
 ```
 
+--------------------------------------------------------------------
+
 ## Usage
 Used for debugging only. Prints all the saved variables at the time of this operation.
 
+--------------------------------------------------------------------
+
 ### Errors
+
+--------------------------------------------------------------------
 
 ### Examples
 
@@ -25,3 +33,5 @@ Used for debugging only. Prints all the saved variables at the time of this oper
 ```xml
 <Operation Class="NQualityOfLife.XML.PrintVariables"/>
 ```
+
+--------------------------------------------------------------------
