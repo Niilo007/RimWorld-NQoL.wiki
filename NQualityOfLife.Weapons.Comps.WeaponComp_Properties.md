@@ -54,6 +54,7 @@ Requires the use of:
 <verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>
 ```
 along with the comp!  
+
 Using:
 ```xml
 <verbClass>Verb_Shoot</verbClass>
