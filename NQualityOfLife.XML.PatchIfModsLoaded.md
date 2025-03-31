@@ -8,6 +8,8 @@
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 * [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
 
+--------------------------------------------
+
 ## XML
 
 ```xml
@@ -28,9 +30,15 @@
 </Operation>
 ```
 
+--------------------------------------------
+
 ## Usage
 
+--------------------------------------------
+
 ### Errors  
+
+--------------------------------------------
 
 ### Examples
 
@@ -108,3 +116,5 @@
     </notLoaded>
 </Operation>
 ```
+
+--------------------------------------------
