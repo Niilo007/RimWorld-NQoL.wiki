@@ -7,6 +7,8 @@
 #### Related:
 * [XML.Invoke](NQualityOfLife.XML.Invoke)
 
+--------------------------------------------
+
 ## C#
 
 ```c#
@@ -29,9 +31,15 @@ public static object Invoke_Method(string nameSpaceDotTypeColonMethod, params ob
 
 ```
 
+--------------------------------------------
+
 ## Usage
 
+--------------------------------------------
+
 ### Errors
+
+--------------------------------------------
 
 ### Examples
 
@@ -41,3 +49,5 @@ public static object Invoke_Method(string nameSpaceDotTypeColonMethod, params ob
 ```
 
 ```
+
+--------------------------------------------
