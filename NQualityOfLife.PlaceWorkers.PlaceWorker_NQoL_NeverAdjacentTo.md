@@ -1,3 +1,5 @@
+# PlaceWorker_NQoL_NeverAdjacentTo
+
 * [Home](.)
 #### Related:
 
