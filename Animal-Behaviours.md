@@ -4,6 +4,8 @@
 
 #### Related:
 
+--------------------------------------------------------------------
+
 ## Predator Packs
 
 ![Pack of wolves hunting a horse as a pack.](https://media.discordapp.net/attachments/632790371256238120/1293460316503539734/image.png?ex=67dd074a&is=67dbb5ca&hm=788a82c9a8f4a7c2270d27ae346a43712ab88fbf21d16c43ad6b5c72ed5d373a&=&format=webp&quality=lossless)
@@ -40,3 +42,4 @@ Some cave dwellers can dig into rock to create or expand their dwellings.
 
 ![The spooder from Alpha Animals in its dwelling](https://media.discordapp.net/attachments/1213322882675900426/1301558582923366421/image.png?ex=67dcd3a3&is=67db8223&hm=208559bf56e178478f38ba6f70fb40f621c0ed86844fce2ece80becb84346579&=&format=webp&quality=lossless)
 
+--------------------------------------------------------------------
