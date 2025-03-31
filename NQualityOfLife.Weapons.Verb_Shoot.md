@@ -5,6 +5,8 @@
 * [WeaponComp](NQualityOfLife.Weapons.Comps.WeaponComp)
 * [GunGraphic](NQualityOfLife.Weapons.GunGraphic)
 
+------------------------------------------------------
+
 ## XML
 
 ```xml
@@ -16,11 +18,17 @@
 </verbs>
 ```
 
+------------------------------------------------------
+
 ## Usage
 
 Weapons that have the [weapon comp](NQualityOfLife.Weapons.Comps.WeaponComp_Properties) will convert from `Verb_Shoot` to `NQualityOfLife.Weapons.Verb_Shoot` automatically.
 
+------------------------------------------------------
+
 ### Errors
+
+------------------------------------------------------
 
 ### Examples
 
@@ -49,6 +57,7 @@ Weapons that have the [weapon comp](NQualityOfLife.Weapons.Comps.WeaponComp_Prop
     </li>
 </comps>
 ```
+------------------------------------------------------
 
 #### Used In Example:
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
@@ -74,3 +83,5 @@ Weapons that have the [weapon comp](NQualityOfLife.Weapons.Comps.WeaponComp_Prop
     </li>
 </comps>
 ```
+
+------------------------------------------------------
