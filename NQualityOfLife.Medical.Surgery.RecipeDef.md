@@ -1,6 +1,8 @@
 # RecipeDef
-
+* [Home](.)
 #### Related:
+
+---------------------------------------
 
 ## XML
 
@@ -16,11 +18,17 @@
 </NQualityOfLife.Medical.Surgery.RecipeDef>
 ```
 
+---------------------------------------
+
 ## Usage
 
 Requires the use of: `<workerClass>` `NQualityOfLife.Medical.Surgery.Recipe_InstallArtificialBodyPart` `</workerClass>` along with the def!
 
+---------------------------------------
+
 ### Errors
+
+---------------------------------------
 
 ### Examples
 
@@ -30,3 +38,5 @@ Requires the use of: `<workerClass>` `NQualityOfLife.Medical.Surgery.Recipe_Inst
 ```xml
 
 ```
+
+---------------------------------------
