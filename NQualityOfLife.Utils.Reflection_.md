@@ -12,6 +12,8 @@
 * [Invoker](NQualityOfLife.Utils.Reflection_.Invoker)
 * [ComparisonHelper](NQualityOfLife.Utils.Reflection_.ComparisonHelper)
 
+--------------------------------------------
+
 ## C#
 
 ```c#
@@ -22,15 +24,23 @@ public static class Reflection_
 
 ```
 
+--------------------------------------------
+
 ## XML
 
 ```xml
 
 ```
 
+--------------------------------------------
+
 ## Usage
 
+--------------------------------------------
+
 ### Errors
+
+--------------------------------------------
 
 ### Examples
 
@@ -40,3 +50,5 @@ public static class Reflection_
 ```
 
 ```
+
+--------------------------------------------
