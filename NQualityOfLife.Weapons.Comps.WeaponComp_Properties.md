@@ -58,11 +58,7 @@ Using:
 ```xml
 <verbClass>Verb_Shoot</verbClass>
 ```
-will work too.   The class will be changed over to:
-```xml
-<verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>
-```
-during startup if the comp is present.
+will work too.   The class will be changed over to the **NQoL** `Verb_Shoot` at startup if the comp is present.
 
 ------------------------------------------------
 
@@ -70,13 +66,14 @@ If you add the comp to your own def with the `MayRequireAnyOf`:
 ```xml
 <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
 ```
-as shown here, NQoL can be a **soft dependency**.   
+as shown here, **NQoL** can be a **soft dependency**.   
 No patching or load folders needed!
 
-If you want to use NQoL for the [weapon comp](NQualityOfLife.Weapons.Comps.WeaponComp) as a **soft dependency**, you must set `verbClass` to: 
+You must also set `verbClass` to:
 ```xml
 <verbClass>Verb_Shoot</verbClass>
 ```    
+If you want to use **NQoL** as a **soft dependency**.
 
 ------------------------------------------------
 
