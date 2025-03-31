@@ -8,6 +8,8 @@
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 
+--------------------------------------------
+
 ## XML
 
 ```xml
@@ -39,8 +41,12 @@
 </Operation>
 ```
 
+--------------------------------------------
+
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
+
+--------------------------------------------
 
 ### Errors  
 
@@ -49,6 +55,8 @@ If the `<mods>` list is missing or empty, the following error will be printed:
 
 Not providing the `<mode>` will result in the following error:
 > Config error in Niilo's QoL patch NQualityOfLife.XML.PatchIfEnabledAndModsLoaded(Vanilla Factions Expanded - Vikings)(Vanilla Factions Expanded - Vikings): Incorrect usage of: 'NQualityOfLife.XML.PatchIfEnabledAndModsLoaded(Vanilla Factions Expanded - Vikings)(Vanilla Factions Expanded - Vikings)' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\Misc\Misc_Patches_Sound.xml'! - 'mode' is 'Invalid'!
+
+--------------------------------------------
 
 ### Examples
 
@@ -97,3 +105,5 @@ Not providing the `<mode>` will result in the following error:
     </loaded>
 </Operation>
 ```
+
+--------------------------------------------
