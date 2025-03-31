@@ -4,6 +4,8 @@
 
 #### Related:
 
+--------------------------------------------
+
 ## Standard Search
 The standard search uses search words to find the best matching def.
 
@@ -160,3 +162,5 @@ The right half of the def finder UI displays the full parent file of the found d
 ![Full def search tab.](https://media.discordapp.net/attachments/215496692047413249/1342144329052852274/image.png?ex=67dcd20f&is=67db808f&hm=f629b362741b34c4a3a8a92943fb1bd94e594002f5dc542c27bddccfccca6403&=&format=webp&quality=lossless&width=2091&height=1176)
 
 ### File Search
+
+--------------------------------------------
