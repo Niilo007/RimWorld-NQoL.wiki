@@ -2,7 +2,7 @@
 * [Home](.)
 #### Related:
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
-
+* [GunGraphic](NQualityOfLife.Weapons.GunGraphic)
 
 ## XML
 
