@@ -35,15 +35,15 @@
 
 ### Back Blast
 
-![Back blast smoke demo.](https://media.discordapp.net/attachments/632790371256238120/1306168050831200296/image.png?ex=67dd1dca&is=67dbcc4a&hm=6604943f609e21c70e06422362d07fb46fae331572ad5f0f1ff731b4f0a05dbb&=&format=webp&quality=lossless)
+<!-- ![Back blast smoke demo.](https://media.discordapp.net/attachments/632790371256238120/1306168050831200296/image.png?ex=67dd1dca&is=67dbcc4a&hm=6604943f609e21c70e06422362d07fb46fae331572ad5f0f1ff731b4f0a05dbb&=&format=webp&quality=lossless)
 
 ![Back blast demo in game.](https://media.discordapp.net/attachments/632790371256238120/1306167207524438036/image.png?ex=67dd1d01&is=67dbcb81&hm=c78ac8fef5270e460d776febfcd0574cf212519358802a43f2383dc183be9a7b&=&format=webp&quality=lossless)
 
-![Back blast and smoke.](https://media.discordapp.net/attachments/632790371256238120/1306167415348133908/image.png?ex=67dd1d33&is=67dbcbb3&hm=f8f30522cb53b1253328ef2bf1b453e65e40f2bc5c5bbff443d687d6cbd0c2bb&=&format=webp&quality=lossless)
+![Back blast and smoke.](https://media.discordapp.net/attachments/632790371256238120/1306167415348133908/image.png?ex=67dd1d33&is=67dbcbb3&hm=f8f30522cb53b1253328ef2bf1b453e65e40f2bc5c5bbff443d687d6cbd0c2bb&=&format=webp&quality=lossless) -->
 
 ### Reloading
 
-![Reload demo.](https://media.discordapp.net/attachments/632790371256238120/1306167692511805461/image.png?ex=67dd1d75&is=67dbcbf5&hm=c6e8deca3462fcffbcaa4f04489a6541d753d547d506d9ff459f60406ddf770d&=&format=webp&quality=lossless)
+<!-- ![Reload demo.](https://media.discordapp.net/attachments/632790371256238120/1306167692511805461/image.png?ex=67dd1d75&is=67dbcbf5&hm=c6e8deca3462fcffbcaa4f04489a6541d753d547d506d9ff459f60406ddf770d&=&format=webp&quality=lossless) -->
 
 ------------------------------------------------
 
