@@ -9,6 +9,8 @@
 * [Utils.Reflection_.ComparisonHelper](NQualityOfLife.Utils.Reflection_.ComparisonHelper)
 * [Vars](NQualityOfLife.XML.Vars)
 
+--------------------------------------------
+
 ## XML
 
 ```xml
@@ -29,12 +31,16 @@
 </Operation>
 ```
 
+--------------------------------------------
+
 ## Usage
 
 Currently allows invoking methods or property getters that do not take any input parameters.   
 If the invoked method or property has a return type other than void, and `toVar` is given; the result will be converted to string and stored in `toVar`
 
 If namespace is not specified, will default to `Verse.`
+
+--------------------------------------------
 
 ### Parameter Formatting
 
@@ -50,6 +56,7 @@ The parameter must end with `f` or `F` or contain `.` to be parsed as a `float`.
     <li>500.0</li> 
 </parameters>
 ```
+--------------------------------------------
 #### Int
 The parameter must not contain decimals to be parsed as an `int`.
 ```xml
@@ -58,6 +65,8 @@ The parameter must not contain decimals to be parsed as an `int`.
     <li>500</li> 
 </parameters>
 ```
+--------------------------------------------
+
 #### Double
 The parameter must end with `d` or `D` to be parsed as a `double`.
 ```xml
@@ -68,6 +77,7 @@ The parameter must end with `d` or `D` to be parsed as a `double`.
     <li>5000d</li> 
 </parameters>
 ```
+--------------------------------------------
 #### String
 The parameter must begin and end with `"` to be parsed as a `string`.
 ```xml
@@ -80,6 +90,7 @@ The parameter must begin and end with `"` to be parsed as a `string`.
     <li>"false"</li>
 </parameters>
 ```
+--------------------------------------------
 #### Char
 The parameter must begin and end with `'` to be parsed as a `char`.
 ```xml
@@ -92,6 +103,7 @@ The parameter must begin and end with `'` to be parsed as a `char`.
     <li>'.'</li> 
 </parameters>
 ```
+--------------------------------------------
 #### Bool
 ```xml
 <parameters>
@@ -101,6 +113,14 @@ The parameter must begin and end with `'` to be parsed as a `char`.
     <li>False</li>
 </parameters>
 ```
+
+--------------------------------------------
+
+### Errors
+
+--------------------------------------------
+
+### Examples
 
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
@@ -118,9 +138,7 @@ The below code will print the following message to the log -> '`Hello World!`'
 </Operation>
 ```
 
-### Errors
-
-### Examples
+--------------------------------------------
 
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
@@ -159,6 +177,8 @@ The below code will print the following message to the log -> '`NQoL - 0.6445323
 </Operation>
 ```
 
+--------------------------------------------
+
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
 * [Log](NQualityOfLife.XML.Log)
@@ -179,6 +199,8 @@ The below code will print the following message to the log -> '`NQoL - 0.4204605
     </done>
 </Operation>
 ```
+
+--------------------------------------------
 
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
@@ -204,6 +226,8 @@ The below code will print one of the following message to the log -> '`NQoL - Tr
     </done>
 </Operation>
 ```
+
+--------------------------------------------
 
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
@@ -232,6 +256,8 @@ The below code will print the following message to the log -> '`NQoL - .Testing.
 </Operation>
 ```
 
+--------------------------------------------
+
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
 * [Log](NQualityOfLife.XML.Log)
@@ -258,6 +284,8 @@ The below code will print the following message to the log -> '`NQoL - Testing`'
     </done>
 </Operation>
 ```
+
+--------------------------------------------
 
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
@@ -301,6 +329,8 @@ The below code will print the following messages to the log -> '`NQoL - Testing`
 </Operation>
 ```
 
+--------------------------------------------
+
 #### Used In Example:
 * [Invoke](NQualityOfLife.XML.Invoke)
 * [Log](NQualityOfLife.XML.Log)
@@ -341,3 +371,5 @@ The below code will print the following message to the log -> '`NQoL - XML Patch
     <name>{now}</name>
 </Operation>
 ```
+
+--------------------------------------------
