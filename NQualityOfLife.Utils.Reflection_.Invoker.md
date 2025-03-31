@@ -10,6 +10,8 @@
 * [Invoke_Method](NQualityOfLife.Utils.Reflection_.Invoker.Invoke_Method)
 * [Grapher](Grapher)
 
+--------------------------------------------
+
 ## C#
 
 ```c#
@@ -29,13 +31,19 @@ public static class Reflection_
 
 ```
 
+--------------------------------------------
+
 ## Usage
 
 * Getter: "`=>`"
 * Method call: "`:`"
 * Get field value: "`_`"
 
+--------------------------------------------
+
 ### Errors
+
+--------------------------------------------
 
 ### Examples
 
@@ -45,3 +53,5 @@ public static class Reflection_
 ```
 
 ```
+
+--------------------------------------------
