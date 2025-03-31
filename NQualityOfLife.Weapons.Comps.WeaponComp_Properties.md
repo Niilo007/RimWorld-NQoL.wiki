@@ -1,6 +1,7 @@
 # WeaponComp_Properties
 * [Home](.)
 #### Related:
+* [WeaponComp](NQualityOfLife.Weapons.Comps.WeaponComp)
 * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
 * [GunGraphic](NQualityOfLife.Weapons.GunGraphic)
 
