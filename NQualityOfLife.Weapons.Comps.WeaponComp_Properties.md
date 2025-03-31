@@ -9,7 +9,7 @@
 
 ```xml
 <comps Inherit="True">
-    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequire="Niilo007.NiilosQoL">
+    <li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
         <magazineSize>ushort</magazineSize>
         <reloadTicks>ushort</reloadTicks>
         <weaponType>BoltOrPumpAction | SemiAuto | FullAuto | BreechOrMuzzleLoading</weaponType>
