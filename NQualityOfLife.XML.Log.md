@@ -3,6 +3,8 @@
 #### Related:
 * [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
 
+--------------------------------------------
+
 ## XML
 ```xml
 <Operation Class="NQualityOfLife.XML.Log">
@@ -19,13 +21,16 @@
 </Operation>
 ```
 
+--------------------------------------------
+
 ## Usage
 Currently only intended to be used to log NQoL related messages, and does not support other mods using it.
 
 The string nodes support the variable system as long as the input is only and exactly the variable name.
 
-### Formatting
+--------------------------------------------
 
+### Formatting
 #### Special Formatting Rules
 The first instance of `"NQoL"` is always colorized and or added if it was not in the input text.     
 All instances of the string `"Niilo's QoL"` are colored with the specified NQoL identifier color.   
@@ -38,7 +43,11 @@ The first instance of this: `"###"` string is turned to -> `<color={Utils.Log.Co
 Any subsequent instances of: `"###"` are then turned to -> `<color={Utils.Log.Colors.ModWarning_OtherMod_Color_Value}>`  
 All instanced of: `"##"` are turned to -> `</color>`  
 
+--------------------------------------------
+
 ### Errors  
+
+--------------------------------------------
 
 ### Examples
 
@@ -65,6 +74,8 @@ All instanced of: `"##"` are turned to -> `</color>`
 </Operation>
 ```
 
+--------------------------------------------
+
 #### Used In Example:
 * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
 * [Verse.PatchOperationRemove](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationRemove)
@@ -81,3 +92,5 @@ All instanced of: `"##"` are turned to -> `</color>`
     </doesNotExist>
 </Operation>
 ```
+
+--------------------------------------------
