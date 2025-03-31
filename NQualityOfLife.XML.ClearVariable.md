@@ -6,6 +6,8 @@
 * [StringConcat](NQualityOfLife.XML.StringConcat)
 * [PrintVariables](NQualityOfLife.XML.PrintVariables)
 
+--------------------------------------------------------------------
+
 ## XML
 
 ```xml
@@ -24,12 +26,17 @@
 </Operation>
 ```
 
+--------------------------------------------------------------------
+
 ## Usage
+
 Used to clear a variable when it is no longer needed.
 
 ### Errors
 Trying to clear a variable that does not exist will result in the following error:   
 > NQoL [E] - Tried to clear variable: '{myVariable}' but no such variable exists!  
+
+--------------------------------------------------------------------
 
 ### Examples
 
@@ -56,6 +63,8 @@ Trying to clear a variable that does not exist will result in the following erro
     <name>{targetXpathSunLampTimer}</name>
 </Operation>
 ```
+
+--------------------------------------------------------------------
 
 #### Used In Example:
 * [ClearVariable](NQualityOfLife.XML.ClearVariable)
@@ -85,3 +94,5 @@ Trying to clear a variable that does not exist will result in the following erro
     <name>{ThingsToPatchWithSparks}</name>
 </Operation>
 ```
+
+--------------------------------------------------------------------
