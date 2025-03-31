@@ -1,5 +1,5 @@
 # Replace
-
+* [Home](.)
 #### Related:
 * [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
