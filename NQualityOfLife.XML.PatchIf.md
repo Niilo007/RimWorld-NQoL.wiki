@@ -7,6 +7,8 @@
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 
+--------------------------------------------
+
 ## XML
 
 ```xml
@@ -29,6 +31,8 @@
 </Operation>
 ```
 
+--------------------------------------------
+
 ## Usage
 
 Currently supports expressions in the formats:    
@@ -41,7 +45,11 @@ The expression variables follow the same convention as [Invoke](NQualityOfLife.X
 
 The evaluation result gets stored in `toVar` as 'True', 'False' or 'null'
 
+--------------------------------------------
+
 ### Errors
+
+--------------------------------------------
 
 ### Examples
 
@@ -51,3 +59,5 @@ The evaluation result gets stored in `toVar` as 'True', 'False' or 'null'
 ```xml
 
 ```
+
+--------------------------------------------
