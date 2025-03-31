@@ -5,6 +5,8 @@
 * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
 * [GunGraphic](NQualityOfLife.Weapons.GunGraphic)
 
+------------------------------------------------
+
 ## XML
 
 ```xml
@@ -27,6 +29,8 @@
 </comps>
 ```
 
+------------------------------------------------
+
 ## Features
 
 ### Back Blast
@@ -41,26 +45,60 @@
 
 ![Reload demo.](https://media.discordapp.net/attachments/632790371256238120/1306167692511805461/image.png?ex=67dd1d75&is=67dbcbf5&hm=c6e8deca3462fcffbcaa4f04489a6541d753d547d506d9ff459f60406ddf770d&=&format=webp&quality=lossless)
 
+------------------------------------------------
 
 ## Usage
 
-Requires the use of: `<verbClass>` `NQualityOfLife.Weapons.Verb_Shoot` `</verbClass>` along with the comp!    
+Requires the use of:
+```xml
+<verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>
+```
+along with the comp!  
+Using:
+```xml
+<verbClass>Verb_Shoot</verbClass>
+```
+will work too.   The class will be changed over to:
+```xml
+<verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>
+```
+during startup if the comp is present.
 
-Using `<verbClass>Verb_Shoot</verbClass>` will work too.    
-The class will be changed over to `<verbClass>NQualityOfLife.Weapons.Verb_Shoot</verbClass>` during startup if the comp is present.
+------------------------------------------------
 
-If you add the comp to your own def with the `MayRequire="Niilo007.NiilosQoL"` as shown here, NQoL can be a soft dependency.   
+If you add the comp to your own def with the `MayRequireAnyOf`:
+```xml
+<li Class="NQualityOfLife.Weapons.Comps.WeaponComp_Properties" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
+```
+as shown here, NQoL can be a **soft dependency**.   
 No patching or load folders needed!
 
-If you want to use NQoL for the weapon comp as a soft dependency, you must set `verbClass` to: `<verbClass>Verb_Shoot</verbClass>`.    
+If you want to use NQoL for the [weapon comp](NQualityOfLife.Weapons.Comps.WeaponComp) as a **soft dependency**, you must set `verbClass` to: 
+```xml
+<verbClass>Verb_Shoot</verbClass>
+```    
+
+------------------------------------------------
 
 ### weaponType
 
-Weapons can have multiple types at the same time, such as: `<weaponType>SemiAuto, FullAuto</weaponType>`
+Weapons can have multiple types at the same time, such as:
+```xml
+<weaponType>SemiAuto, FullAuto</weaponType>
+```
+
+------------------------------------------------
+
+### hasBipod
+
+Set to `true` to allow pawns to go prone and deploy a bipod.
+Having the bipod deployed increases accuracy and makes the shooter a smaller target.
+
+------------------------------------------------
 
 ### bipodGraphic
 
-The `bipodGraphic` is an optional `Verse.GraphicData` that allows for having a separate texture for the weapon when the bipod is deployed.
+The `bipodGraphic` is an **optional** `Verse.GraphicData` that allows for having a separate texture for the weapon when the bipod is deployed.
 
 The `bipodGraphic` requires a `texPath` and for the weapon def to use the `NQualityOfLife.Weapons.GunGraphic` `graphicClass`.
 
@@ -83,6 +121,8 @@ The `bipodGraphic` requires a `texPath` and for the weapon def to use the `NQual
 </ThingDef>
 ```
 
+------------------------------------------------
+
 ### Errors
 
 A missing `weaponType` value will give the following config error:
@@ -91,6 +131,7 @@ A missing `weaponType` value will give the following config error:
 The below error is given if the `bipodGraphic` is given, but the weapon def doesn't have the `NQualityOfLife.Weapons.GunGraphic` `graphicClass`.
 > Config error in NMS_Gun_MG34_B: 'NQualityOfLife.Weapons.Comps.WeaponComp_Properties' - 'NMS_Gun_MG34_B' - 'bipodGraphic' requires the weapon to use: 'NQualityOfLife.Weapons.GunGraphic' currently has: 'Verse.Graphic_Single'
 
+------------------------------------------------
 
 ### Examples
 
@@ -132,6 +173,8 @@ The below error is given if the `bipodGraphic` is given, but the weapon def does
 </comps>
 ```
 
+------------------------------------------------
+
 #### Used In Example:
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
 * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
@@ -159,6 +202,9 @@ The below error is given if the `bipodGraphic` is given, but the weapon def does
 </comps>
 ```
 
+------------------------------------------------
+
+#### Used In Example:
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
 * Verse.Verb_Shoot
 
@@ -191,3 +237,5 @@ The below error is given if the `bipodGraphic` is given, but the weapon def does
     </comps>
 </ThingDef>
 ```
+
+------------------------------------------------
