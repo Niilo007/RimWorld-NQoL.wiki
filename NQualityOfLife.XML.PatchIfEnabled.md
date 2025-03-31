@@ -7,6 +7,8 @@
 * [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 
+--------------------------------------------
+
 ## XML
 
 ```xml
@@ -32,10 +34,16 @@
 </Operation>
 ```
 
+--------------------------------------------
+
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
 
+--------------------------------------------
+
 ### Errors
+
+--------------------------------------------
 
 ### Examples
 
@@ -72,6 +80,8 @@ Does not currently support using settings from other mods, but this is a planned
 </Operation>
 ```
 
+--------------------------------------------
+
 #### Used In Example:
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 * [Verse.PatchOperationSequence](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationSequence)
@@ -101,3 +111,5 @@ Does not currently support using settings from other mods, but this is a planned
     </enabled>
 </Operation>
 ```
+
+--------------------------------------------
