@@ -8,6 +8,8 @@
 * [StringConcat](NQualityOfLife.XML.StringConcat)
 * [PrintVariables](NQualityOfLife.XML.PrintVariables)
 
+--------------------------------------------------------------------
+
 ## C#
 
 ```c#
@@ -23,6 +25,8 @@ internal static class Vars
 
 ```
 
+--------------------------------------------------------------------
+
 ## Usage
 The `Vars` class handles the XML patch variables.
 
@@ -33,7 +37,11 @@ Best practice is to clear a variable as soon as it is no longer needed, such as 
 
 Variables can also be used across multiple patch files. In that case its best to clear it after all other patches in a separate file that is know to run last.  
 
+--------------------------------------------------------------------
+
 ### Errors
+
+--------------------------------------------------------------------
 
 ### Examples
 
@@ -95,3 +103,5 @@ Variables can also be used across multiple patch files. In that case its best to
     <name>{myXpath}</name>
 </Operation>
 ```
+
+--------------------------------------------------------------------
