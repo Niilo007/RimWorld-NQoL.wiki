@@ -5,6 +5,8 @@
 * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 
+--------------------------------------------
+
 ## XML
 
 ```xml
@@ -27,12 +29,15 @@
     </error>
 </Operation>
 ```
+--------------------------------------------
 
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
 
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
+
+--------------------------------------------
 
 ### Errors
 Setting `debugAlwaysEnabled` to `true` results in the following errors:   
@@ -49,6 +54,8 @@ A missing `settingKey` results in the following errors:
 > Config error in Niilo's QoL patch NQualityOfLife.XML.PatchIfEnabledAndExists: Incorrect usage of: 'NQualityOfLife.XML.PatchIfEnabledAndExists' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\BugFixes\Fix_HediffGiver_RandomDrugEffect.xml'! - 'settingKey' is '∅'!   
 
 > NQoL [E] - Incorrect usage of: 'NQualityOfLife.XML.PatchIfEnabledAndExists' In: 'D:\SteamLibrary\steamapps\common\RimWorld\Mods\Niilo's QoL\1.5\Patches\BugFixes\Fix_HediffGiver_RandomDrugEffect.xml'! - 'settingKey' is '∅'!
+
+--------------------------------------------
 
 ### Examples
 
@@ -78,6 +85,8 @@ A missing `settingKey` results in the following errors:
 </Operation>
 ```
 
+--------------------------------------------
+
 #### Used In Example:
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
 * [Remove](NQualityOfLife.XML.Remove)
@@ -101,6 +110,8 @@ A missing `settingKey` results in the following errors:
     <name>{targetXpathSunLampTimer}</name>
 </Operation>
 ```
+
+--------------------------------------------
 
 #### Used In Example:
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
@@ -130,3 +141,5 @@ A missing `settingKey` results in the following errors:
     <name>{ThingsToPatchWithSparks}</name>
 </Operation>
 ```
+
+--------------------------------------------
