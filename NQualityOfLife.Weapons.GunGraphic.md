@@ -5,6 +5,8 @@
 * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
 * [WeaponComp](NQualityOfLife.Weapons.Comps.WeaponComp)
 
+------------------------------------------------------
+
 ## XML
 
 ```xml
@@ -15,12 +17,18 @@
 </ThingDef>
 ```
 
+------------------------------------------------------
+
 ## Usage
+
+------------------------------------------------------
 
 ### Errors
 
 The below error is given if the `bipodGraphic` is given, but the weapon def doesn't have the `NQualityOfLife.Weapons.GunGraphic` `graphicClass`.
 > Config error in NMS_Gun_MG34_B: 'NQualityOfLife.Weapons.Comps.WeaponComp_Properties' - 'NMS_Gun_MG34_B' - 'bipodGraphic' requires the weapon to use: 'NQualityOfLife.Weapons.GunGraphic' currently has: 'Verse.Graphic_Single'
+
+------------------------------------------------------
 
 ### Examples
 
@@ -44,3 +52,5 @@ The below error is given if the `bipodGraphic` is given, but the weapon def does
     </weaponTags>
 </ThingDef>
 ```
+
+------------------------------------------------------
