@@ -7,6 +7,10 @@
 * [Research Tab Colors](Research-Tab-Colors)
 * [Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
 
+--------------------------------------------------------------------
+
 ## Usage
 
 ![](https://media.discordapp.net/attachments/1212542262794522635/1352273512475394190/image.png?ex=67dd6a59&is=67dc18d9&hm=17981b17f374eabb1ec588b70d9503ce01425828296574bfca691cb7ff1a8908&=&format=webp&quality=lossless)
+
+--------------------------------------------------------------------
