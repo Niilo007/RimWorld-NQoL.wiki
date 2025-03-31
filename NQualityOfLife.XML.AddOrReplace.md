@@ -7,6 +7,8 @@
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
 * [AddDeep](NQualityOfLife.XML.AddDeep)
 
+------------------------------------------------------
+
 ## XML
 
 ```xml
@@ -25,16 +27,16 @@
     </error>
 </Operation>
 ```
-
+------------------------------------------------------
 ## Usage
 
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
-
+------------------------------------------------------
 ### Errors
 Ending the xpath with the node you are trying to add will result in the following error:   
 > NQoL [E] - Incorrect usage of: 'NQualityOfLife.XML.AddOrReplace' In: '∅'! - 'xpath' (Defs/ThingDef[defName="Steel"]/stuffProps/statFactors/Flammability) should not end with the node we are adding or replacing (Flammability)!  
-
+------------------------------------------------------
 ### Examples
 
 #### Used In Example:
@@ -51,7 +53,7 @@ Ending the xpath with the node you are trying to add will result in the followin
     </value>
 </Operation>
 ```
-
+------------------------------------------------------
 #### Used In Example:
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 * [Add](NQualityOfLife.XML.Add)
@@ -180,3 +182,5 @@ Ending the xpath with the node you are trying to add will result in the followin
     </value>
 </li>
 ```
+
+------------------------------------------------------
