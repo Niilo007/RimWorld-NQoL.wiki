@@ -1,3 +1,9 @@
+# RecipeDef
+* [Home](.)
+#### Related:
+
+---------------------------------------
+
 ## C#
 
 ```c#
@@ -13,8 +19,12 @@ public static bool CanEverFail(this Recipe_Surgery surgery) =>
 public static bool CanEverFail(this RecipeDef surgery) =>
 ```
 
+---------------------------------------
+
 ## Usage
 
 ```c#
 
 ```
+
+---------------------------------------
