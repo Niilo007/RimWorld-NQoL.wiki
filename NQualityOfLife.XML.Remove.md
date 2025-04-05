@@ -1,18 +1,21 @@
 # Remove
-
+* [Home](.)
 #### Related:
 * [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
 * [AddDeep](NQualityOfLife.XML.AddDeep)
 
+----------------------
+
 ## XML
 
 ```xml
 <Operation Class="NQualityOfLife.XML.Remove">
     <xpath>string</xpath>
-    <success>Always</success> <!-- Optional -->
+    <applyVariables>bool</applyVariables> <!-- true -->
     <toVar>string</toVar> <!-- Optional -->
+    <count>string</count> <!-- Optional -->
     <done Class="PatchOperation"> <!-- Optional -->
 
     </done>
@@ -22,11 +25,49 @@
 </Operation>
 ```
 
+----------------------
+
 ## Usage
 
 Used the same way as `Verse.PatchOperationRemove` but supports NQoL xml variables.
 
+----------------------
+
+### xpath
+
+Used to select the matching nodes that you wish to remove.   
+Supports [variables](NQualityOfLife.XML.Vars).
+
+----------------------
+
+### applyVariables
+Apply [variables](NQualityOfLife.XML.Vars) to the `xpath`?
+
+----------------------
+
+### toVar
+The `xpath` gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
+
+----------------------
+
+### count
+The `count` of removed nodes gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
+
+----------------------
+
+### done
+The patch operation to perform when this one has completed successfully.
+
+----------------------
+
+### error
+The patch operation to perform if this one fails or errors.
+
+----------------------
+
 ### Errors
+
+----------------------
 
 ### Examples
 
@@ -48,3 +89,5 @@ Used the same way as `Verse.PatchOperationRemove` but supports NQoL xml variable
     </doesNotExist>
 </Operation>
 ```
+
+----------------------
