@@ -60,7 +60,7 @@ The patch operation to perform when this one has completed successfully.
 
 ----------------------
 
-### error>`
+### `<error>`
 The patch operation to perform if this one fails or errors.
 
 ----------------------
