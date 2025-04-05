@@ -33,34 +33,34 @@
 
 ----------------------
 
-### xpath
+### `<xpath>`
 
 Used to select the matching nodes that you wish to replace.
 Supports [variables](NQualityOfLife.XML.Vars).
 
 ----------------------
 
-### applyVariables
+### `<applyVariables>`
 Apply [variables](NQualityOfLife.XML.Vars) to the `xpath` and to the text contained in `value`?
 
 ----------------------
 
-### toVar
+### `<toVar>`
 The `xpath` gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
 
 ----------------------
 
-### count
+### `<count>`
 The `count` of nodes that matched the `xpath` gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
 
 ----------------------
 
-### done
+### `<done>`
 The patch operation to perform when this one has completed successfully.
 
 ----------------------
 
-### error
+### error>`
 The patch operation to perform if this one fails or errors.
 
 ----------------------
