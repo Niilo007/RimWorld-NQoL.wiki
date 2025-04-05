@@ -63,8 +63,11 @@ The patch operation to perform when this one has completed successfully.
 The patch operation to perform if this one fails or errors.
 
 ----------------------
+
 ### Errors  
+
 ------------------------------------------------------
+
 ### Examples
 
 #### Used In Example:
