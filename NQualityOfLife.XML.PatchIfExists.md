@@ -5,6 +5,8 @@
 * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
 * [PatchIf](NQualityOfLife.XML.PatchIf)
 
+----------------------
+
 ## XML
 
 ```xml
@@ -12,6 +14,7 @@
     <xpath>string</xpath>
     <probe>string</probe>
     <toVar>string</toVar> <!-- Optional -->
+    <count>string</count> <!-- Optional -->
     <exists Class="PatchOperation"/>
     <doesNotExist Class="PatchOperation"/>
     <bothExist Class="PatchOperation"/>
@@ -28,12 +31,18 @@
 </Operation>
 ```
 
+----------------------
+
 ## Usage
 
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
 
+----------------------
+
 ### Errors
+
+----------------------
 
 ### Examples
 
@@ -54,6 +63,8 @@
 </Operation>
 ```
 
+----------------------
+
 #### Used In Example:
 * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
 * [Verse.PatchOperationRemove](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationRemove)
@@ -67,6 +78,8 @@
     </onlyProbeExists>
 </Operation>
 ```
+
+----------------------
 
 #### Used In Example:
 * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
@@ -100,3 +113,5 @@
     </bothDoNotExist>
 </Operation>
 ```
+
+----------------------
