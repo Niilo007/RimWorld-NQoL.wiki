@@ -13,8 +13,8 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.Replace">
     <xpath>string</xpath>
-    <success>Always</success> <!-- Optional -->
     <toVar>string</toVar> <!-- Optional -->
+    <count>string</count> <!-- Optional -->
     <value>
 
     </value>
@@ -31,7 +31,39 @@
 
 ## Usage
 
---------------------------------------------------------------------
+----------------------
+
+### xpath
+
+Used to select the matching nodes that you wish to replace.
+Supports [variables](NQualityOfLife.XML.Vars).
+
+----------------------
+
+### applyVariables
+Apply [variables](NQualityOfLife.XML.Vars) to the `xpath` and to the text contained in `value`?
+
+----------------------
+
+### toVar
+The `xpath` gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
+
+----------------------
+
+### count
+The `count` of nodes that matched the `xpath` gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
+
+----------------------
+
+### done
+The patch operation to perform when this one has completed successfully.
+
+----------------------
+
+### error
+The patch operation to perform if this one fails or errors.
+
+----------------------
 
 ### Errors  
 
