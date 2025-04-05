@@ -9,8 +9,10 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.Log">
     <text>string<text>
+    <message>string<message>
     <warning>string<warning>
-    <error>string<error>
+    <errorMessage>string<errorMessage>
+    <xpath>string</xpath>
     <debug>bool<debug> <!-- false -->
     <done Class="PatchOperation"> <!-- Optional -->
 
@@ -28,7 +30,67 @@ Currently only intended to be used to log NQoL related messages, and does not su
 
 The string nodes support the variable system as long as the input is only and exactly the variable name.
 
---------------------------------------------
+----------------------
+
+### `<text>`
+
+Log a message with this text.     
+Supports [variables](NQualityOfLife.XML.Vars).
+
+----------------------
+
+### `<message>`
+
+Log a message with this text.     
+Supports [variables](NQualityOfLife.XML.Vars).
+
+----------------------
+
+### `<warning>`
+
+Log a warning with this text.     
+Supports [variables](NQualityOfLife.XML.Vars).
+
+
+----------------------
+
+### `<errorMessage>`
+
+Log an error with this text.     
+Supports [variables](NQualityOfLife.XML.Vars).
+
+----------------------
+
+### `<xpath>`
+
+Supports [variables](NQualityOfLife.XML.Vars).
+
+----------------------
+
+### `<applyVariables>`
+Apply [variables](NQualityOfLife.XML.Vars) to the log message?
+
+----------------------
+
+### `<toVar>`
+The `xpath` gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
+
+----------------------
+
+### `<count>`
+tba
+
+----------------------
+
+### `<done>`
+The patch operation to perform when this one has completed successfully.
+
+----------------------
+
+### `<error>`
+The patch operation to perform if this one fails or errors.
+
+----------------------
 
 ### Formatting
 #### Special Formatting Rules
