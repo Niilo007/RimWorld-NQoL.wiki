@@ -56,7 +56,17 @@ Does not currently support using settings from other mods, but this is a planned
 ### `<toVar>`
 * The variable name formatted as "{MyVariableName}".
 
---------------------------------------------------------------------
+----------------------
+
+### `<done>`
+The patch operation to perform when this one has completed successfully.
+
+----------------------
+
+### `<error>`
+The patch operation to perform if this one fails or errors.
+
+----------------------
 
 ### Errors 
 Trying to add a variable with an incorrectly formatted name results in the following errors:    
