@@ -33,9 +33,41 @@
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
 
-------------------------------------------------------
+----------------------
+
+### `<xpath>`
+
+Supports [variables](NQualityOfLife.XML.Vars).
+
+----------------------
+
+### `<applyVariables>`
+Apply [variables](NQualityOfLife.XML.Vars) to the `xpath` and to the text contained in `value`?
+
+----------------------
+
+### `<toVar>`
+The `xpath` gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
+
+----------------------
+
+### `<count>`
+tba
+
+----------------------
+
+### `<done>`
+The patch operation to perform when this one has completed successfully.
+
+----------------------
+
+### `<error>`
+The patch operation to perform if this one fails or errors.
+
+----------------------
 
 ### Errors  
+
 ------------------------------------------------------
 
 ### Examples
