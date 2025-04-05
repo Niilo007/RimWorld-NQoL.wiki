@@ -13,8 +13,8 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.Add">
     <xpath>string</xpath>
-    <success>Always</success> <!-- Optional -->
     <toVar>string</toVar> <!-- Optional -->
+    <count>string</count> <!-- Optional -->
     <value>
 
     </value>
@@ -36,7 +36,39 @@ Used the same way as `Verse.PatchOperationAdd` but supports NQoL xml variables.
 * If `<toVar>` is provided, the given `<xpath>` is saved to it.
   * Variable names must begin and end with '`{`' & '`}`'
 
-------------------------------------------------------
+----------------------
+
+### xpath
+
+Used to select the matching nodes that you wish to add the `value` to.
+Supports [variables](NQualityOfLife.XML.Vars).
+
+----------------------
+
+### applyVariables
+Apply [variables](NQualityOfLife.XML.Vars) to the `xpath` and to the text contained in `value`?
+
+----------------------
+
+### toVar
+The `xpath` gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
+
+----------------------
+
+### count
+The `count` of matching nodes gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
+
+----------------------
+
+### done
+The patch operation to perform when this one has completed successfully.
+
+----------------------
+
+### error
+The patch operation to perform if this one fails or errors.
+
+----------------------
 
 ### Errors  
 
