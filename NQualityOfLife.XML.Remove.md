@@ -33,34 +33,34 @@ Used the same way as `Verse.PatchOperationRemove` but supports NQoL xml variable
 
 ----------------------
 
-### xpath
+### `<xpath>`
 
 Used to select the matching nodes that you wish to remove.   
 Supports [variables](NQualityOfLife.XML.Vars).
 
 ----------------------
 
-### applyVariables
+### `<applyVariables>`
 Apply [variables](NQualityOfLife.XML.Vars) to the `xpath`?
 
 ----------------------
 
-### toVar
+### `<toVar>`
 The `xpath` gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
 
 ----------------------
 
-### count
+### `<count>`
 The `count` of removed nodes gets stored in this [variable](NQualityOfLife.XML.Vars) if provided.
 
 ----------------------
 
-### done
+### `<done>`
 The patch operation to perform when this one has completed successfully.
 
 ----------------------
 
-### error
+### `<error>`
 The patch operation to perform if this one fails or errors.
 
 ----------------------
