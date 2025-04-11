@@ -64,8 +64,8 @@ public static Factor LocalFertility(this int tile, WorldGrid? worldGrid = null, 
 ### 🌃 Urban Tile
 
 * Urban tiles increase the population capacity of the settlement.
-* Urban tiles provide [defense buffs in battle](World-Project#Battle-Simulation).
-* Urban tiles are less fertile than natural terrain or [farm land](World-Project#Farm-Land-Tile)
+* Urban tiles provide [defense buffs in battle](World-Project#-Battle-Simulation).
+* Urban tiles are less fertile than natural terrain or [farm land](World-Project#-Farm-Land-Tile)
 
 ```xml
 <li Class="NQualityOfLife.World.FactionExtensions" Inherit="False" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
