@@ -14,6 +14,105 @@
     <allowDiplomacy>true</allowDiplomacy>
 </li>
 ```
+```mermaid
+flowchart TB
+  SettlementCount --Decreases--> TruceDesire
+  SettlementCount --Decreases--> ExpansionDesire
+  LocalPopDensity --Increases--> LocalExpansionDesire
+```
+
+```csharp
+ private void UpdateLocalExpansionDesire()
+ {
+     if (localTilePopulationCapCached <= 0f)
+     {
+         Utils.Log.Error($"'{nameof(localTilePopulationCapCached)}' was: '{localTilePopulationCapCached.OrNull()}'! - Should have been set by now! Setting it now... - '{this.parent.OrNull()}'");
+         localTilePopulationCapCached = GetPopulationCapForTile(myTileId, populationSoftCap, populationHardCap, myTile);
+     }
+     if (population <= 0f || localTilePopulationCapCached <= 0f) { localExpansionDesireCached = 0f; populationDensityRatio = 0f; return; }
+     if (population > localTilePopulationCapCached)
+     {
+         populationDensityRatio = 1;
+     }
+     else
+     {
+         populationDensityRatio = population / localTilePopulationCapCached;
+     }
+     localExpansionDesireCached = populationDensityRatio;
+ }
+```
+
+```csharp
+ /// <summary>Calculate a faction's desire to expand it's settlement count</summary>
+ /// <param name="faction">The faction who's expansion desire we are calculating</param>
+ /// <param name="strongest">Strongest faction on the map</param>
+ /// <param name="weakest">weakest faction on the map</param>
+ /// <returns>float in a range of 0f-1f</returns>
+ public static Ratio CalculateFactionExpansionDesire(this Faction faction, Faction strongest, Faction weakest)
+ {
+     if (faction == null || strongest == null || weakest == null)
+     {
+         Utils.Log.Error_Null(nameof(faction), nameof(strongest), nameof(weakest), $"({faction.AsParam(nameof(faction))}, {strongest.AsParam(nameof(strongest))}, {weakest.AsParam(nameof(weakest))})");
+         return 0;
+     }
+
+     (int bases, int population, int popCap) = faction.GetSettlementCountAndTotalPopulation();
+     float desire = (float)((float)population / popCap);
+
+     if (faction == strongest) { desire *= 0.5f; }
+     else if (faction == weakest) { desire *= 1.5f; }
+
+     desire -= bases * 0.01f;
+
+     return desire.ClampRatio();
+ }
+```
+
+```csharp
+/// <summary>Calculate a faction's general desire to make peace with other factions</summary>
+/// <param name="faction">The faction who's truce desire we are calculating</param>
+/// <param name="strongest">Strongest faction on the map</param>
+/// <param name="weakest">weakest faction on the map</param>
+/// <returns>float in a range of 0f-1f</returns>
+public static Ratio CalculateTruceDesire(this Faction faction, Faction strongest, Faction weakest)
+{
+    if (faction == null || strongest == null || weakest == null)
+    {
+        Utils.Log.Error_Null(nameof(faction), nameof(strongest), nameof(weakest), $"({faction.AsParam(nameof(faction))}, {strongest.AsParam(nameof(strongest))}, {weakest.AsParam(nameof(weakest))})");
+        return 0;
+    }
+
+    if (faction.def.GetModExtension<FactionExtensions>()?.allowDiplomacy != true)
+    {
+        Utils.Log.ErrorOnce($"'{faction.OrNull()}' does not allow diplomacy but: '{nameof(CalculateTruceDesire)}' was called -> will always return '{Ratio.Zero}'!");
+        return Ratio.Zero;
+    }
+
+    ushort ourSettlementCount = faction.SettlementCount();
+    float desire = World.NQoL_WorldComp.AllSettlementsCount / (float)(ourSettlementCount * ourSettlementCount);
+
+    if (faction == weakest) { desire *= 2f; }
+    else if (faction == strongest) { desire *= 0.25f; }
+    if (faction != strongest && faction.RelationWith(strongest).kind == FactionRelationKind.Hostile) { desire *= 2f; }
+    desire *= 0.01f;
+
+    return desire.ClampRatio();
+}
+```
+
+--------------------------------------------------------------------
+
+### ☮ Peace Deals
+
+#### 🤝 Truce
+Truce can happen if both factions have a desire for a truce and are hostile to each other.
+A successful truce makes the 2 factions unconditionally neutral to each other.
+
+--------------------------------------------------------------------
+
+#### 🏳 Surrender
+
+If a faction is desperate enough for peace, they may surrender to a hostile faction.
 
 --------------------------------------------------------------------
 
