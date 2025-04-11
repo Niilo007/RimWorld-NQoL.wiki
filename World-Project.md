@@ -7,6 +7,13 @@
 
 ## 🤝 Faction Relations System
 
+
+```xml
+<li Class="NQualityOfLife.World.FactionExtensions" Inherit="False" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
+    <allowDiplomacy>true</allowDiplomacy>
+</li>
+```
+
 --------------------------------------------------------------------
 
 ## 🧑‍🌾 Population System
