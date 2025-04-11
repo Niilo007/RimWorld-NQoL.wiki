@@ -121,6 +121,7 @@
         * [RestorePartAndSpawnAllPreviousParts](NQualityOfLife.Medical.Surgery.RestorePartAndSpawnAllPreviousParts)
   * [](.)<details><summary>NQualityOfLife.World</summary>  
     * [FactionExtensions](NQualityOfLife.World.FactionExtensions)
+    * [FactionRelationUtility](NQualityOfLife.World.FactionRelationUtility)
   * [](.)<details><summary>NQualityOfLife.Progression</summary>  
   * [](.)<details><summary>NQualityOfLife.UI_</summary>  
     * [](NQualityOfLife.UI_.HyperLinks)<details><summary>HyperLinks</summary>  
