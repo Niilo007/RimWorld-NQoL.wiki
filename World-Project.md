@@ -16,6 +16,9 @@
 ```
 ```mermaid
 flowchart TB
+  LocalExpansionDesire --Increases--> AttackDesire
+  ExpansionDesire--Increases--> AttackDesire
+  LocalPopDensity --Increases--> AttackDesire
   SettlementCount --Decreases--> TruceDesire
   SettlementCount --Decreases--> ExpansionDesire
   LocalPopDensity --Increases--> LocalExpansionDesire
