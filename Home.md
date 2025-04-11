@@ -50,6 +50,7 @@
     * [Start With No Research](Start-With-No-Research)
     * [Tech Level Progression](Tech-Level-Progression)
     * [Infestation Food Attraction](Infestation-Food-Attraction)
+    * [World Project](World-Project)
   * [](.)<details><summary>Optimizations</summary>  
     * [Holding Platform Target Comp](Holding-Platform-Target-Comp)
     * [Egg Layer Comp](Egg-Layer-Comp)
