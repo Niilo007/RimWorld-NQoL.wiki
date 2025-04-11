@@ -17,7 +17,7 @@ public static float GetCurrentPopulationGrowthRatePerDay(float localStaticGrowth
 }
 ```
 
----
+---------------------------------------------------------------------------------
 
 ## 🌾 Food Resource System
 
@@ -25,7 +25,9 @@ public static float GetCurrentPopulationGrowthRatePerDay(float localStaticGrowth
 * Food is produced by Farm files and consumed by the Population. Lack of food causes population stagnation or loss.
 * Foo resources can be transferred with [roads](World-Project#-Roads).
 
-## 🌱 Fertility
+------------------------------------------------------------------------------
+
+### 🌱 Fertility
 ```csharp
 private Factor UpdateCachedFertility()
 {
@@ -50,18 +52,67 @@ public static Factor LocalFertility(this int tile, WorldGrid? worldGrid = null, 
 }
 ```
 
-## 🏹 Battle Simulation
+```csharp
+public static Factor TileFertilityFactor(this int tile, WorldGrid? worldGrid = null)
+{
+    if (tile < 0) { Utils.Log.Error_InvalidInput_WithReason(tile.AsParam(nameof(tile)), $"({tile.AsParam(nameof(tile))}, {worldGrid.AsParam(nameof(worldGrid))})", "has an invalid tile id!"); return Factor.Invalid; }
+    else { if (Session.Instance?.World == null || TileCount <= -1) { Session.NewSession.World = Find.World; } }
+    return Session.Instance!.World!.grid.tiles[tile].TileFertilityFactor(tile);
+}
+```
+
+------------------------------------------------------------------------------
+
+## 💥 War
+
+------------------------------------------------------------------------------
+
+### 🏹 Battle Simulation
+
+```csharp
+bool attackerVictory = DoBattleSim
+(
+    attackers: population * 0.5f,
+    attackerTechLevel: myFaction!.def.techLevel,
+    attackerCasualties: out float attackerCasualties,
+    battleGoal: out battleGoal,
+    defenders: theirComp!.population,
+    defenderTechLevel: theirFaction.def.techLevel,
+    defenderCasualties: out float defenderCasualties,
+    hilliness: battleFieldTile.hilliness,
+    attackSuccessChance: out _,
+    attackerFaction: myFaction,
+    defenderFaction: theirFaction,
+    biome: battleFieldTile.biome,
+    defenderComp: theirComp
+);
+```
+
+------------------------------------------------------------------------------
 
 ## 🏭🦺 Development System
 
-## ⛺🌃 Tiles
+------------------------------------------------------------------------------
+
+### ⛺🌃 Tiles
+
+Tiles can become war torn when the settlement is attacked.
+
+```csharp
+public static bool MakeWarTornAround(this Tile tile, int tileId, WorldGrid? worldGrid = null)
+{
+}
+```
+
 * Implemented Tiles:
   * Urban
   * Farm land
 * Planned:
   * Mining tile / site
 
-### 🌃 Urban Tile
+---------------------------------------
+
+#### 🌃 Urban Tile
 
 * Urban tiles increase the population capacity of the settlement.
 * Urban tiles provide [defense buffs in battle](World-Project#-Battle-Simulation).
@@ -74,7 +125,9 @@ public static Factor LocalFertility(this int tile, WorldGrid? worldGrid = null, 
 </li>
 ```
 
-### ⛺ Farm Land Tile
+---------------------------------------
+
+#### ⛺ Farm Land Tile
 * Farm tiles have high [fertility]().
 
 ```xml
@@ -84,7 +137,9 @@ public static Factor LocalFertility(this int tile, WorldGrid? worldGrid = null, 
 </li>
 ```
 
-## 🚧 Roads
+---------------------------------------
+
+### 🚧 Roads
 * Settlements can transfer resources to connected settlements.
 * Planned:
   * The tier of the road affects transfer efficiency.
@@ -95,6 +150,8 @@ public static Factor LocalFertility(this int tile, WorldGrid? worldGrid = null, 
     <canBuildRoads>true</canBuildRoads>
 </li>
 ```
+
+---------------------------------------
 
 ### 🧭⛺ New Settlements
 
