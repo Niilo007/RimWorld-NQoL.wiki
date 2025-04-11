@@ -23,7 +23,7 @@ public static float GetCurrentPopulationGrowthRatePerDay(float localStaticGrowth
 
 ### Plan:
 * Food is produced by Farm files and consumed by the Population. Lack of food causes population stagnation or loss.
-* Foo resources can be transferred with [roads](World-Project#Roads).
+* Foo resources can be transferred with [roads](World-Project#-Roads).
 
 ## 🌱 Fertility
 ```csharp
