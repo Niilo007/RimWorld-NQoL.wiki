@@ -2,6 +2,7 @@
 * [Home](.)
 #### Related:
 * [World Project](World-Project)
+* [FactionRelationUtility](NQualityOfLife.World.FactionRelationUtility)
 
 ------------------------------------------------
 
