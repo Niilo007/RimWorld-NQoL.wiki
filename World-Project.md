@@ -2,6 +2,7 @@
 * [Home](.)
 #### Related:
 * [FactionExtensions](NQualityOfLife.World.FactionExtensions)
+* [FactionRelationUtility](NQualityOfLife.World.FactionRelationUtility)
 
 --------------------------------------------------------------------
 
