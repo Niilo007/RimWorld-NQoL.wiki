@@ -1,7 +1,7 @@
 # FactionExtensions
 * [Home](.)
 #### Related:
-* [World Project](NQualityOfLife.World-Project)
+* [World Project](World-Project)
 
 ------------------------------------------------
 
