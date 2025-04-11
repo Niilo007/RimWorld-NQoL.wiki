@@ -6,8 +6,13 @@
 
 ------------------------------------------------
 
-## XML
-
+## C#
+```csharp
+/// <summary>Utilities for adjusting faction relations</summary>
+public static class FactionRelationUtility
+{
+}
+```
 ------------------------------------------------
 
 ## Usage
