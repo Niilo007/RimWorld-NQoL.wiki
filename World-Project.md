@@ -4,6 +4,12 @@
 * [FactionExtensions](NQualityOfLife.World.FactionExtensions)
 * [FactionRelationUtility](NQualityOfLife.World.FactionRelationUtility)
 
+-------------------------------------------------------
+
+* [🤝 Faction Relations System](-faction-relations-system)
+* [☮ Peace Deals](-peace-deals)
+  * [🤝 Truce](-truce)
+
 --------------------------------------------------------------------
 
 ## 🤝 Faction Relations System
