@@ -9,6 +9,18 @@
 * [🤝 Faction Relations System](#-faction-relations-system)
   * [☮ Peace Deals](#-peace-deals)
     * [🤝 Truce](#-truce)
+    * [🏳 Surrender](#-surrender)
+* [🧑‍🌾 Population System](#-population-system)
+* [🌾 Food Resource System](#-food-resource-system)
+  * [🌱 Fertility](#-fertility)
+* [💥 War](#-war)
+  * [🏹 Battle Simulation](#-battle-simulation)
+* [🏭🦺 Development System](#-development-system)
+  * [⛺🌃 Tiles](#-tiles)
+    * [🌃 Urban Tile](#-urban-tile)
+    * [⛺ Farm Land Tile](#-farm-land-tile)
+  * [🚧 Roads](#-roads)
+  * [🧭⛺ New Settlements](#-new-settlements)
 
 --------------------------------------------------------------------
 
