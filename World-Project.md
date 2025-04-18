@@ -135,7 +135,36 @@ A successful truce makes the 2 factions unconditionally neutral to each other.
 #### 🏳 Surrender
 
 If a faction is desperate enough for peace, they may surrender to a hostile faction.
+```mermaid
+---
+title: Peace Deal
+---
+stateDiagram-v2
+    [*] --> TryToMakePeaceWithNextFaction
 
+    TryToMakePeaceWithNextFaction --> [*] : Iterated All
+
+    TryToMakePeaceWithNextFaction --> SurrenderOutcomePartialChange
+
+    SurrenderOutcomePartialChange --> PeaceWithFaction  : Accepted
+
+    SurrenderOutcomePartialChange--> SurrenderOutcomePartialConversion : Rejected
+
+    SurrenderOutcomePartialConversion --> PeaceWithFaction  : Accepted
+
+    SurrenderOutcomePartialConversion  --> SurrenderOutcomeMajorChange : Rejected
+
+    SurrenderOutcomeMajorChange --> PeaceWithFaction  : Accepted
+
+    SurrenderOutcomeMajorChange  --> SurrenderOutcomeTotalConversion : Rejected
+
+    SurrenderOutcomeTotalConversion --> TryToMakePeaceWithNextFaction : Rejected
+
+    SurrenderOutcomeTotalConversion --> PeaceWithFaction : Accepted
+
+    PeaceWithFaction --> TryToMakePeaceWithNextFaction
+
+```
 --------------------------------------------------------------------
 
 ## 🧑‍🌾 Population System
