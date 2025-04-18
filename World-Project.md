@@ -162,6 +162,12 @@ public static Ratio CalculateTruceDesire(this Faction faction, Faction strongest
 Truce can happen if both factions have a desire for a truce and are hostile to each other.
 A successful truce makes the 2 factions unconditionally neutral to each other.
 
+```mermaid
+flowchart TB
+  SharedCulture --Increases--> TruceWillingness
+  SharedIdeo --Increases--> TruceWillingness
+```
+
 --------------------------------------------------------------------
 
 #### 🏳 Surrender
