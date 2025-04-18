@@ -27,6 +27,38 @@
 
 ## 🤝 Faction Relations System
 
+```mermaid
+---
+title: Capture Relation Effects
+---
+stateDiagram-v2
+  [*] --> SettlementCaptured
+  SettlementCaptured --> [*] : Is Our Settlement
+  SettlementCaptured --> DecreaseRelationWithAttacker_1 : Settlement Of Ally
+  SettlementCaptured --> DecreaseRelationWithAttacker_1 : Settlement Of Neutral
+  SettlementCaptured --> IncreaseRelationWithAttacker_1 : Settlement Of Enemy
+  DecreaseRelationWithAttacker_1 --> SettlementIdeo 
+  SettlementIdeo --> DecreaseRelationWithAttacker_2 : Same As Our Ideo
+  SettlementIdeo --> DecreaseRelationWithAttacker_2 : Our Ideo Is Minor Ideo
+  DecreaseRelationWithAttacker_2 --> SettlementCulture 
+  IncreaseRelationWithAttacker_1 --> SettlementIdeo 
+  SettlementIdeo --> IncreaseRelationWithAttacker_2 : Incompatible With Ours
+  IncreaseRelationWithAttacker_2 --> SettlementCulture 
+  SettlementIdeo --> SettlementCulture : null
+  SettlementIdeo --> AttackerIdeo : Different From Ours
+  AttackerIdeo --> IncreaseRelationWithAttacker_3 : Same As Ours
+  IncreaseRelationWithAttacker_3 --> SettlementCulture 
+  SettlementCulture --> AttackerCulture_1 : Same As Ours
+  SettlementCulture --> AttackerCulture_2 : Different From Ours
+  AttackerCulture_1 --> DecreaseRelationWithAttacker_4  : Different From Ours
+  AttackerCulture_1 --> [*] : Same As Ours
+  AttackerCulture_2 --> IncreaseRelationWithAttacker_4 : Same As Ours
+  AttackerCulture_2 --> [*] : Different From Ours
+  IncreaseRelationWithAttacker_4  --> [*]
+  DecreaseRelationWithAttacker_4 --> [*]
+  SettlementCulture --> [*] : null
+```
+
 
 ```xml
 <li Class="NQualityOfLife.World.FactionExtensions" Inherit="False" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
@@ -36,7 +68,7 @@
 ```mermaid
 flowchart TB
   LocalExpansionDesire --Increases--> AttackDesire
-  ExpansionDesire--Increases--> AttackDesire
+  ExpansionDesire --Increases--> AttackDesire
   LocalPopDensity --Increases--> AttackDesire
   SettlementCount --Decreases--> TruceDesire
   SettlementCount --Decreases--> ExpansionDesire
@@ -141,29 +173,17 @@ title: Peace Deal
 ---
 stateDiagram-v2
     [*] --> TryToMakePeaceWithNextFaction
-
     TryToMakePeaceWithNextFaction --> [*] : Iterated All
-
     TryToMakePeaceWithNextFaction --> SurrenderOutcomePartialChange
-
     SurrenderOutcomePartialChange --> PeaceWithFaction  : Accepted
-
     SurrenderOutcomePartialChange--> SurrenderOutcomePartialConversion : Rejected
-
     SurrenderOutcomePartialConversion --> PeaceWithFaction  : Accepted
-
     SurrenderOutcomePartialConversion  --> SurrenderOutcomeMajorChange : Rejected
-
     SurrenderOutcomeMajorChange --> PeaceWithFaction  : Accepted
-
     SurrenderOutcomeMajorChange  --> SurrenderOutcomeTotalConversion : Rejected
-
     SurrenderOutcomeTotalConversion --> TryToMakePeaceWithNextFaction : Rejected
-
     SurrenderOutcomeTotalConversion --> PeaceWithFaction : Accepted
-
     PeaceWithFaction --> TryToMakePeaceWithNextFaction
-
 ```
 --------------------------------------------------------------------
 
