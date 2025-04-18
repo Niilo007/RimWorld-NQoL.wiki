@@ -11,6 +11,7 @@
     * [🤝 Truce](#-truce)
     * [🏳 Surrender](#-surrender)
 * [🧑‍🌾 Population System](#-population-system)
+  * [📈 Population Growth Logic](#-population-growth-logic)
 * [🌾 Food Resource System](#-food-resource-system)
   * [🌱 Fertility](#-fertility)
 * [💥 War](#-war)
@@ -139,7 +140,7 @@ If a faction is desperate enough for peace, they may surrender to a hostile fact
 
 ## 🧑‍🌾 Population System
 
-### Population Growth Logic
+### 📈 Population Growth Logic
 
 ```csharp
 public static float GetCurrentPopulationGrowthRatePerDay(float localStaticGrowthRate, float biomePopulationCap, float currentPopulation, Factor localFertility, Ratio populationDensityRatio)
