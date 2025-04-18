@@ -229,8 +229,11 @@ public static bool MakeWarTornAround(this Tile tile, int tileId, WorldGrid? worl
 #### 🌃 Urban Tile
 
 * Urban tiles increase the population capacity of the settlement.
+  *  See: `NQualityOfLife.World.NQoL_World_Object_Comp.GetPopulationCapForTile()`
 * Urban tiles provide [defense buffs in battle](World-Project#-Battle-Simulation).
+  * See: `NQualityOfLife.World.NQoL_World_Object_Comp.DoBattleSim()`
 * Urban tiles are less fertile than natural terrain or [farm land](World-Project#-Farm-Land-Tile)
+  * See: `NQualityOfLife.World.Utils_.Tile_.TileFertilityFactor()`
 
 ```xml
 <li Class="NQualityOfLife.World.FactionExtensions" Inherit="False" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
@@ -254,7 +257,8 @@ public static bool MakeWarTornAround(this Tile tile, int tileId, WorldGrid? worl
 ---------------------------------------
 
 ### 🚧 Roads
-* Settlements can transfer resources to connected settlements.
+* Settlements can transfer resources and population to connected settlements.
+* Settlements can build new roads to connect to nearby settlements, and upgrade existing roads.
 * Planned:
   * The tier of the road affects transfer efficiency.
 
@@ -268,7 +272,7 @@ public static bool MakeWarTornAround(this Tile tile, int tileId, WorldGrid? worl
 ---------------------------------------
 
 ### 🧭⛺ New Settlements
-
+* Existing settlements can establish new settlements if they have the resources and population to do so.
 ```xml
 <li Class="NQualityOfLife.World.FactionExtensions" Inherit="False" MayRequireAnyOf="Niilo007.NiilosQoL,Niilo007.NiilosQoL.Dev">
     <canDevelop>true</canDevelop>
