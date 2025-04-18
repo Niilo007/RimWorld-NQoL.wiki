@@ -7,8 +7,8 @@
 -------------------------------------------------------
 
 * [🤝 Faction Relations System](#-faction-relations-system)
-* [☮ Peace Deals](#-peace-deals)
-  * [🤝 Truce](#-truce)
+  * [☮ Peace Deals](#-peace-deals)
+    * [🤝 Truce](#-truce)
 
 --------------------------------------------------------------------
 
