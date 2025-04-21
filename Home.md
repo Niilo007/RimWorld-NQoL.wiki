@@ -47,6 +47,7 @@
       * [Rats Carry Plague](Disease-Spread#rats-carry-plague)
     * [Bed Cramming](Bed-Cramming)
     * [Animal Behaviours](Animal-Behaviours)
+    * [Wild Animal Reproduction](Wild-Animal-Reproduction)
     * [CPR](CPR)
     * [Research Changes](Research-Changes)
     * [Start With No Research](Start-With-No-Research)
