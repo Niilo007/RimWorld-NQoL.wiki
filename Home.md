@@ -40,6 +40,7 @@
     * [Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
     * [Allow Prisoner Bed Assignment](Allow-Prisoner-Bed-Assignment)
     * [Change Royalty Intro Quest Timing](Change-Royalty-Intro-Quest-Timing)
+    * [Value/Mass](Value-Mass)
   * [](.)<details><summary>Non-QoL Features</summary>  
     * [Disease Spread](Disease-Spread)
       * [Rats Carry Plague](Disease-Spread#rats-carry-plague)
