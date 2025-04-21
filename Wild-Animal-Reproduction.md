@@ -24,4 +24,6 @@
 
 > NQoL Notice - FrozenSnowFox Tweaks | Niilo's QoL - Have overlapping functionality! - Wild animal reproduction, Fix wild egg deterioration.
 
+> NQoL Notice - Wild Reproduction | Niilo's QoL - Have overlapping functionality! - Wild animal reproduction.
+
 --------------------------------------------
