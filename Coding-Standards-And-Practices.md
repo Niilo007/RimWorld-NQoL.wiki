@@ -25,3 +25,19 @@ namespace NQualityOfLife
 ```
 
 --------------------------------------------
+
+## QA Tests
+
+```csharp
+[DevTool("QA", true)]
+private static bool ToListTests()
+{
+    int t = 0, s = 0, f = 0;
+    Stopwatch stopwatch = Stopwatch.StartNew();
+    //...
+    stopwatch.Stop();
+    return QA.Utils_.PrintTestResults("ToListTests", t, s, f, stopwatch);
+}
+```
+
+--------------------------------------------
