@@ -41,3 +41,15 @@ private static bool ToListTests()
 ```
 
 --------------------------------------------
+
+## Definitions
+
+### Shallow Copy
+
+A shallow copy creates a new object with the same values as the original, but it does not create copies of the objects referenced by the original. Instead, both the original and the copy share references to the same instances of any reference-type fields. This means changes to shared referenced objects will affect both the original and the copy.
+
+### Deep Copy
+
+A deep copy is a type of copy where all objects and their references within a class are duplicated, creating an entirely new instance with its own distinct copies of the referenced objects. This ensures that changes made to the copy do not affect the original, and vice versa, as they are completely independent instances.
+
+--------------------------------------------
