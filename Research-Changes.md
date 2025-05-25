@@ -18,5 +18,6 @@ Must be enabled in settings.
 Here is a list of mods that are explicitly supported and integrated into the research changes.
 * Dubs Rimatomics
 * Dubs Bad Hygiene
+* Vanilla Helixien Gas Expanded
 
 --------------------------------------------
