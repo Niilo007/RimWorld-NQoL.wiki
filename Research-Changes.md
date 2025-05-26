@@ -20,5 +20,6 @@ Here is a list of mods that are explicitly supported and integrated into the res
 * Dubs Bad Hygiene
 * Vanilla Helixien Gas Expanded
 * Fire Extinguisher (Continued)
+* A Dog Said... Animal Prosthetics 2
 
 --------------------------------------------
