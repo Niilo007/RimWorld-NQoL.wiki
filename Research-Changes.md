@@ -19,5 +19,6 @@ Here is a list of mods that are explicitly supported and integrated into the res
 * Dubs Rimatomics
 * Dubs Bad Hygiene
 * Vanilla Helixien Gas Expanded
+* Fire Extinguisher (Continued)
 
 --------------------------------------------
