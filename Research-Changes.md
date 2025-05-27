@@ -21,5 +21,6 @@ Here is a list of mods that are explicitly supported and integrated into the res
 * Vanilla Helixien Gas Expanded
 * Fire Extinguisher (Continued)
 * A Dog Said... Animal Prosthetics 2
+* Life Support Continued [1.1+]
 
 --------------------------------------------
