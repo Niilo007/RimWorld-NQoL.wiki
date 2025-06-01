@@ -77,3 +77,49 @@ int GetRandomValue() => new Random().Next();
 ```
 
 --------------------------------------------
+
+### Eager
+An urgent/eager operation is executed immediately, regardless of whether its result is needed right away. It eagerly computes values or triggers side effects as soon as it is called. This is typical for methods that interact with game state, perform logging, I/O, or update systems in real time.
+
+#### Example:
+Calling `.ToList()` on an `IEnumerable<T>` forces immediate [evaluation](#Evaluation).
+
+### Lazy
+A lazy operation is deferred—it does not execute until its result is actually needed. This allows for performance optimizations by avoiding unnecessary work, especially in scenarios involving expensive computations, chained transformations, or conditional logic. Lazy [evaluation](#Evaluation) is commonly used in things like IEnumerable<T>, Lazy<T>, and deferred LINQ queries.
+
+#### Example:
+`IEnumerable<T>` sequences are not evaluated until [iterated](#Iteration).
+
+--------------------------------------------
+
+### Evaluation
+
+Evaluation is the process of executing an expression or function to produce a result. In programming, this means resolving the value of variables, computing expressions, or performing operations that yield output. Evaluation can be [eager (immediate)](#Eager) or [lazy (deferred)](#Lazy), and may or may not involve side effects depending on whether the logic is [pure](#Pure) or [impure](#Impure).
+
+#### Example:
+2 + 2 evaluates to 4; calling a function evaluates its body.
+
+--------------------------------------------
+
+### Iteration
+
+Iteration refers to the process of repeatedly executing a block of code—typically over elements in a collection (like a list or array). Each repetition is called an iteration, and the term iterated describes something that has been processed during one of those repetitions.
+
+In programming, iteration is most commonly done using constructs like for, foreach, while, or with LINQ in C#.
+
+#### Example:
+In foreach (var item in list), each item is one iterated element during an iteration over list.
+
+--------------------------------------------
+
+### Mutation 
+
+Mutation refers to the act of changing the state or contents of an existing object or data structure after it has been created. This can involve modifying values in a collection, updating the fields of an object, or changing the contents of a variable that holds a reference to mutable data.
+
+In contrast to immutable operations (which produce new values), mutation has side effects, meaning it changes something that exists outside the local scope of the function or method.
+
+#### Example:
+list.Add(5); is a mutation because it modifies the original list by adding an element.  
+x = x + 1; is not a mutation if x is a primitive type, but it is a mutation if x is a field in an object being changed.
+
+--------------------------------------------
