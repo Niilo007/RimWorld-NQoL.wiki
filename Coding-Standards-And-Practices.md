@@ -123,3 +123,25 @@ list.Add(5); is a mutation because it modifies the original list by adding an el
 x = x + 1; is not a mutation if x is a primitive type, but it is a mutation if x is a field in an object being changed.
 
 --------------------------------------------
+
+### Recursion
+Recursion is a programming technique in which a function calls itself in order to solve a problem by breaking it down into smaller or simpler subproblems of the same type.
+
+A [recursive](#Recursive) function typically includes:
+* A base case, which ends the recursion.
+* A recursive case, where the function calls itself with modified arguments.
+
+#### Example:
+Calculating factorial:
+factorial(n) = n * factorial(n - 1) with the base case factorial(0) = 1.
+
+--------------------------------------------
+
+### Recursive
+Recursive describes a function, process, or definition that involves or uses [recursion](#Recursion).
+It refers to the self-referential nature of the structure or behavior.
+
+#### Example:
+A directory search algorithm that looks inside subdirectories is recursive.
+
+--------------------------------------------
