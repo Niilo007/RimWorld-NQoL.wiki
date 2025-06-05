@@ -42,6 +42,38 @@ private static bool ToListTests()
 
 --------------------------------------------
 
+## Harmony
+
+### Patches
+* If the patch is applied with a `ApplyPatchesIfEnabled` method then the patch class must inherit from `HarmonyLib.HarmonyPatch` due to the way `ApplyPatchesIfEnabled` is implemented.
+* All the input parameters that can be null should be marked [nullable](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/nullable-reference-types).
+* Non static patch classes should be [sealed](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/sealed).
+```csharp
+[PatchIfEnabled(alwaysEnabled: true, message: "debug always enabled")]
+[HarmonyPatch(typeof(Verse.ThingDef), nameof(Verse.ThingDef.HasComp), typeof(Type))]
+internal sealed class GetCompValidator_Patch : HarmonyPatch
+{
+    [HarmonyPrefix]
+    internal static void Prefix(Type? compType, Verse.ThingDef? __instance)
+    {
+    }
+}
+```
+* Patch classes can be static if they are applied conditionally with the [PatchIfEnabled](NQualityOfLife.PatchIfEnabled) attribute
+```csharp
+[PatchIfEnabled(alwaysEnabled: true, message: "debug always enabled")]
+[HarmonyPatch(typeof(Verse.ThingDef), nameof(Verse.ThingDef.HasComp), typeof(Type))]
+internal static class GetCompValidator_Patch
+{
+    [HarmonyPrefix]
+    internal static void Prefix(Type? compType, Verse.ThingDef? __instance)
+    {
+    }
+}
+```
+
+--------------------------------------------
+
 ## Definitions
 
 Here will be important definitions for general coding and for NQoL
