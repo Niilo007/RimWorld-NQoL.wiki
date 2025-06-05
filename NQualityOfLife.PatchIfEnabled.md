@@ -11,13 +11,31 @@
 --------------------------------------------
 ## C#
 ```csharp
-public PatchIfEnabled(string settingKey, bool alwaysEnabled = false)
+public PatchIfEnabledAttribute(string settingKey, bool alwaysEnabled = false)
 {
 
 }
 ```
 ```csharp
-public PatchIfEnabled(bool alwaysEnabled, string settingKey = "debug always enabled")
+public PatchIfEnabledAttribute(string settingKey, string orSettingKey, bool alwaysEnabled = false)
+{
+
+}
+```
+```csharp
+public PatchIfEnabledAttribute(string settingKey, string orSettingKey, string setTo, bool alwaysEnabled = false)
+{
+
+}
+```
+```csharp
+public PatchIfEnabledAttribute(params string[] anySettingKey)
+{
+
+}
+```
+```csharp
+public PatchIfEnabledAttribute(bool alwaysEnabled, string message = "debug always enabled")
 {
 
 }
@@ -38,7 +56,7 @@ The `PatchIfEnabled` attribute can be used to conditionally apply the harmony pa
 ```csharp
 [PatchIfEnabled("NiilosQoL_Settings_Ancient_Radiation")]
 [HarmonyPatch(typeof(Rimatomics.DubUtils), nameof(Rimatomics.DubUtils.applyRads), MethodType.Normal)]
-internal class NQoL_FixRimAtomicsLogSpam : HarmonyPatch
+internal sealed class NQoL_FixRimAtomicsLogSpam : HarmonyPatch
 {
 
 }
