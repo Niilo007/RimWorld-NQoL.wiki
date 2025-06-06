@@ -11,6 +11,7 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfSetTo">
     <settingKey>string</settingKey>
+    <fromVar>string</fromVar>
     <mode>string</mode>
     <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <inverse>bool</inverse> <!-- false -->
