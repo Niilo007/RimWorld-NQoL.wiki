@@ -5,6 +5,7 @@
 #### Related:
 * ⏭[Research Queue](Research-Queue)
 * 🟩[Research Tab Colors](Research-Tab-Colors)
+* 🔬[Research Changes](Research-Changes)
 
 --------------------------------------------------------------------
 
