@@ -7,6 +7,7 @@
 * 🟩[Research Tab Colors](Research-Tab-Colors)
 * 🔀[Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
 * 🔬[Research Changes](Research-Changes)
+* ❔[Start With No Research](Start-With-No-Research)
 
 --------------------------------------------------------------------
 
