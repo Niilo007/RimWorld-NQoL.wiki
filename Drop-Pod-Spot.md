@@ -3,8 +3,8 @@
 * [Home](.)
 
 #### Related:
-* [Trader Spot](Trader-Spot)
-* [Spots Tab](Spots-Tab)
+* 📍[Trader Spot](Trader-Spot)
+* 📦[Spots Tab](Spots-Tab)
 
 --------------------------------------------
 
