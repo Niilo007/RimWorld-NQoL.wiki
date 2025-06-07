@@ -3,8 +3,8 @@
 * [Home](.)
 
 #### Related:
-* [Reversed Letter Stack](Reversed-Letter-Stack)
-* [Letter Filter](Letter-Filter)
+* 📩[Reversed Letter Stack](Reversed-Letter-Stack)
+* 💌[Letter Filter](Letter-Filter)
 
 --------------------------------------------
 
