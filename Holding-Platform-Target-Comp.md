@@ -3,8 +3,8 @@
 * [Home](.)
 
 #### Related:
-* [Egg Layer Comp](Egg-Layer-Comp)
-* [Pregnancy Hediff](Pregnancy-Hediff)
+* 🥚[Egg Layer Comp](Egg-Layer-Comp)
+* 🤰[Pregnancy Hediff](Pregnancy-Hediff)
 
 --------------------------------------------
 
