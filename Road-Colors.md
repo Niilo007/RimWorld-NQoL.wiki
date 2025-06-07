@@ -5,6 +5,7 @@
 #### Related:
 * 🟩[Research Tab Colors](Research-Tab-Colors)
 * 💚[Colored Social Tab](Colored-Social-Tab)
+* 💞[Improved Romance Menu](Improved-Romance-Menu)
 
 --------------------------------------------
 
