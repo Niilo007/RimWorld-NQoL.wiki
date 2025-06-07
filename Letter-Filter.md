@@ -6,6 +6,7 @@
 * 💬[Message Filter](Message-Filter)
 * 📩[Reversed Letter Stack](Reversed-Letter-Stack)
 * ✉[Close All Letters](Close-All-Letters)
+* ℹ[Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
 
 --------------------------------------------------------------------
 
