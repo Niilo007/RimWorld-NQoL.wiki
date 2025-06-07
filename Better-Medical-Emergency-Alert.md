@@ -27,4 +27,10 @@ Here you can see (Severity vs Immunity / Deadly Severity)
 And here you can see (Severity / Deadly Severity)   
 ![](https://imgur.com/TWiZt8V.png)
 
---------------------------------------------------------------------
+------------------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* N/A
+
+--------------------------------------------
