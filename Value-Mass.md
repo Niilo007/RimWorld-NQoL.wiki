@@ -12,7 +12,7 @@
 
 ## Known Overlapping Mods
 > Please note that overlapping mods are not necessarily incompatible.
-* Weight price
+* 🔗[Weight price](https://steamcommunity.com/sharedfiles/filedetails/?id=2363887111)
 
 --------------------------------------------
 
