@@ -3,10 +3,10 @@
 * [Home](.)
 
 #### Related:
-* [Storage Tab](Storage-Tab)
-* [Spots Tab](Spots-Tab)
-* [Medical Tab](Medical-Tab)
-* [Organize Main Tabs](Organize-Main-Tabs)
+* 📦[Storage Tab](Storage-Tab)
+* 🚩[Spots Tab](Spots-Tab)
+* 🩺[Medical Tab](Medical-Tab)
+* 🔀[Organize Main Tabs](Organize-Main-Tabs)
 
 --------------------------------------------
 
