@@ -9,6 +9,12 @@
 
 ## Usage
 
+After enabling it in the settings and restarting the game, the spot will be found in the misc section, or the [spots tab](Spots-Tab) if that is enabled.    
+The spot designates the location where trader caravans and or visitors should gather.   
+Can be placed down like any other spot, but requires a small amount of work to build.     
+Only one can be placed on a map at a time. When placing a new one on the same map, the old one will be deleted.  
+Caravans may choose to ignore the spot if they feel that the spot location is not currently safe, such as if there are enemies nearby.   
+
 ![](https://imgur.com/okhhujh.png)
 ![](https://imgur.com/y5ev1nc.png)
 
