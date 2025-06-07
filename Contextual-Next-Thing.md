@@ -2,7 +2,7 @@
 * [Home](.)
 #### Related:
 * 🔣[Select Similar](Select-Similar)
-* [Force Sleep Float Menu Option](Force-Sleep-Float-Menu-Option)
+* 💤[Force Sleep Float Menu Option](Force-Sleep-Float-Menu-Option)
 
 ------------------------------------------------------
 
