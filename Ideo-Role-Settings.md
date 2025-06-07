@@ -4,7 +4,7 @@
 
 #### Related:
 
-* [Starting Pawn Helper](Starting-Pawn-Helper)
+* 🎲[Starting Pawn Helper](Starting-Pawn-Helper)
 
 ## Usage
 
