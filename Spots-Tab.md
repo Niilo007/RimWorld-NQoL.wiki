@@ -3,9 +3,9 @@
 * [Home](.)
 
 #### Related:
-* [Storage Tab](Storage-Tab)
+* 📦[Storage Tab](Storage-Tab)
 * 🩺[Medical Tab](Medical-Tab)
-* [Trader Spot](Trader-Spot)
+* 📍[Trader Spot](Trader-Spot)
 * 🪂[Drop Pod Spot](Drop-Pod-Spot)
 
 --------------------------------------------
