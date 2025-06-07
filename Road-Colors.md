@@ -26,3 +26,9 @@ Neon - Colorful and vibrant
 ![](https://imgur.com/sZaY5fC.png)
 
 --------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Better Roads](https://steamcommunity.com/sharedfiles/filedetails/?id=1489564822)
+
+--------------------------------------------
