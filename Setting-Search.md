@@ -23,4 +23,10 @@ The text on the search window will show how many settings matched the search, if
 
 ![](https://imgur.com/4kyzsmH.png)
 
---------------------------------------------------------------------
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* N/A
+
+--------------------------------------------
