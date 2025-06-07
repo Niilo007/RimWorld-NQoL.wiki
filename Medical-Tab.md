@@ -36,4 +36,10 @@ All [drop-down groups](Drop‐Down-Groups) enabled:
 
 ![Groups on](https://imgur.com/QqhtZzU.png)
 
+------------------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* N/A
+
 --------------------------------------------
