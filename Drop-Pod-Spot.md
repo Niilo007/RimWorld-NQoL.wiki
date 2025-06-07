@@ -27,4 +27,10 @@ And it even allows you to use it as a landing pad!
 
 ![](https://imgur.com/zvHRiLY.png)
 
+------------------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Trade Ships Drop Spot](https://steamcommunity.com/sharedfiles/filedetails/?id=1969732297)
+
 --------------------------------------------
