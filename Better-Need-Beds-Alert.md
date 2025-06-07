@@ -3,9 +3,9 @@
 * [Home](.)
 
 #### Related:
-* [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
-* [Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
-* [Allow Prisoner Bed Assignment](Allow-Prisoner-Bed-Assignment)
+* ❗[Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
+* 💕[Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
+* 🛏[Allow Prisoner Bed Assignment](Allow-Prisoner-Bed-Assignment)
 
 --------------------------------------------
 
