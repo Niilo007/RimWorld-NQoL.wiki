@@ -9,12 +9,13 @@
 
 * Must be enabled in settings.
 
-------------------------------------------------------
+--------------------------------------------
 
 ## Known Overlapping Mods
-* Wild Reproduction
-* Tweaks Galore
-* [FSF] FrozenSnowFox Tweaks
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Wild Reproduction](https://steamcommunity.com/sharedfiles/filedetails/?id=2236146674)
+* 🔗[Tweaks Galore](https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414)
+* 🔗[[FSF] FrozenSnowFox Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492)
 
 --------------------------------------------
 
