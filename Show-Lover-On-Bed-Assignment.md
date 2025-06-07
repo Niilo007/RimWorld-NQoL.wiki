@@ -4,6 +4,7 @@
 
 #### Related:
 * ℹ[Better Need Beds Alert](Better-Need-Beds-Alert)
+* 💞[Improved Romance Menu](Improved-Romance-Menu)
 * 🛄[Additional Situation Labels](Additional-Situation-Labels)
 * 💚[Colored Social Tab](Colored-Social-Tab)
 * 🛏[Allow Prisoner Bed Assignment](Allow-Prisoner-Bed-Assignment)
