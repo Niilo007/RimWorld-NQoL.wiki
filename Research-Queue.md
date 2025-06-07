@@ -7,6 +7,7 @@
 * 🔀[Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
 * 🔬[Research Changes](Research-Changes)
 * 💡[Tech Level Progression](Tech-Level-Progression)
+* ❔[Start With No Research](Start-With-No-Research)
 
 --------------------------------------------------------------------
 
