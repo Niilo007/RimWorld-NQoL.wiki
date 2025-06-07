@@ -1,6 +1,7 @@
 # No Default Storage Filters
 * [Home](.)
 #### Related:
+* 📦[Storage Tab](Storage-Tab)
 
 ------------------------------------------------------
 
@@ -11,7 +12,8 @@
 ------------------------------------------------------
 
 ## Known Overlapping Mods
-* [FSF] No Default Shelf Storage
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[[FSF] No Default Shelf Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=945085502)
 
 --------------------------------------------
 
