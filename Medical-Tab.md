@@ -19,10 +19,10 @@ Below is an image of the medical tab with just the base game and DLC.
 
 The medical tab will also work with modded items and this is when it becomes more relevant.   
 Here is the medical tab with the following mods added:
-* [More Linkables](https://steamcommunity.com/sharedfiles/filedetails/?id=1103809207)
-* [Medical Supplements (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195037369)
-* [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
-* [Vanilla Furniture Expanded - Medical Module](https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613)
+* 🔗[More Linkables](https://steamcommunity.com/sharedfiles/filedetails/?id=1103809207)
+* 🔗[Medical Supplements (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195037369)
+* 🔗[Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
+* 🔗[Vanilla Furniture Expanded - Medical Module](https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613)
 
 All [drop-down groups](Drop‐Down-Groups) disabled:
 
