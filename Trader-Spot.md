@@ -22,4 +22,11 @@ Caravans may choose to ignore the spot if they feel that the spot location is no
 
 ![The trader spot gizmos in game. 2/2](https://media.discordapp.net/attachments/1213322882675900426/1342291256084004938/image.png?ex=67dcb226&is=67db60a6&hm=f94fcd7217b29bd069b7c9e4d8a3f56a186252705fd3213435a416294d8a843b&=&format=webp&quality=lossless) -->
 
+------------------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[[GMT] Trading Spot](https://steamcommunity.com/sharedfiles/filedetails/?id=2874517333)
+* 🔗[[KV] Trading Spot](https://steamcommunity.com/sharedfiles/filedetails/?id=1180719658)
+
 --------------------------------------------
