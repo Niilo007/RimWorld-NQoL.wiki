@@ -4,7 +4,7 @@
 
 #### Related:
 * [Storage Tab](Storage-Tab)
-* [Medical Tab](Medical-Tab)
+* 🩺[Medical Tab](Medical-Tab)
 * [Trader Spot](Trader-Spot)
 * [Drop Pod Spot](Drop-Pod-Spot)
 
@@ -19,7 +19,7 @@ All spots from the base game and mods will be moved there, as seen below.
 
 In the image you can also see these features:
 * [Storage Tab](Storage-Tab)
-* [Medical Tab](Medical-Tab)
+* 🩺[Medical Tab](Medical-Tab)
 * [Trader Spot](Trader-Spot)
 * [Drop Pod Spot](Drop-Pod-Spot)
 * [Research Spot From 'Research Changes'](research-changes)
