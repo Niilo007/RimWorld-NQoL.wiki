@@ -1,9 +1,9 @@
 # Extra Map Size Settings
 * [Home](.)
 #### Related:
-* [Starting Pawn Helper](Starting-Pawn-Helper)
-* [Extended Threat Response Range](Extended-Threat-Response-Range)
-* [Better Biodiversity](Better-Biodiversity)
+* 🎲[Starting Pawn Helper](Starting-Pawn-Helper)
+* 💢[Extended Threat Response Range](Extended-Threat-Response-Range)
+* 🐼[Better Biodiversity](Better-Biodiversity)
 
 --------------------------------------------------------------------
 
@@ -17,4 +17,11 @@
 
 <!-- ![Tiny map with custom shape demo.](https://media.discordapp.net/attachments/1213322882675900426/1296939422734090270/image.png?ex=67dd2936&is=67dbd7b6&hm=f43da3751cd1d25d3df3596d3acdcf38cb1ff51f5e8db1442caf8c6f3e977fb1&=&format=webp&quality=lossless) -->
 
---------------------------------------------------------------------
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Better Map Sizes](https://steamcommunity.com/sharedfiles/filedetails/?id=2099101052)
+* 🔗[More Map Sizes](https://steamcommunity.com/sharedfiles/filedetails/?id=1665837909)
+
+--------------------------------------------
