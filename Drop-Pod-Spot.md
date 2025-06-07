@@ -4,7 +4,7 @@
 
 #### Related:
 * 📍[Trader Spot](Trader-Spot)
-* 📦[Spots Tab](Spots-Tab)
+* 🚩[Spots Tab](Spots-Tab)
 
 --------------------------------------------
 
