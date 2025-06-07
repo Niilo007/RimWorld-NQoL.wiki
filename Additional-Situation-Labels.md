@@ -5,7 +5,7 @@
 #### Related:
 * 💚[Colored Social Tab](Colored-Social-Tab)
 * 💕[Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
-* [Improved Romance Menu](Improved-Romance-Menu)
+* 💞[Improved Romance Menu](Improved-Romance-Menu)
 
 --------------------------------------------
 
