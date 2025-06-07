@@ -40,4 +40,10 @@ The following options are available:
     ![](https://imgur.com/8bd0wRJ.png) </details>
 
 
---------------------------------------------------------------------
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[RandomPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=1434137894)
+
+--------------------------------------------
