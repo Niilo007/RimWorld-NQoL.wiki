@@ -6,6 +6,7 @@
 * ⏭[Research Queue](Research-Queue)
 * 🟩[Research Tab Colors](Research-Tab-Colors)
 * 🔀[Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
+* 💡[Tech Level Progression](Tech-Level-Progression)
 
 --------------------------------------------
 
