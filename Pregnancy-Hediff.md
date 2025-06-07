@@ -13,3 +13,9 @@
 * Enabled by default.
 
 --------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* N/A
+
+--------------------------------------------
