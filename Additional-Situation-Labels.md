@@ -3,8 +3,8 @@
 * [Home](.)
 
 #### Related:
-* [Colored Social Tab](Colored-Social-Tab)
-* [Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
+* 💚[Colored Social Tab](Colored-Social-Tab)
+* 💕[Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
 
 --------------------------------------------
 
