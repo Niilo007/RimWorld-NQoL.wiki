@@ -37,4 +37,10 @@ Clicking the customize button under 'filter by text' will open the customization
 
 <!-- ![Letter and message filters by text.](https://media.discordapp.net/attachments/632790371256238120/1341017123346190356/image.png?ex=67dcacc5&is=67db5b45&hm=ede030e5c90e15b857083fa8e823a77bd04f80c3b2165931e4f2aa87fcfdb5e8&=&format=webp&quality=lossless) -->
 
---------------------------------------------------------------------
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Post Office: The Letter Filter](https://steamcommunity.com/sharedfiles/filedetails/?id=3006753600)
+
+--------------------------------------------
