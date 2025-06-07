@@ -3,8 +3,8 @@
 * [Home](.)
 
 #### Related:
-* [Holding Platform Target Comp](Holding-Platform-Target-Comp)
-* [Pregnancy Hediff](Pregnancy-Hediff)
+* 🔲[Holding Platform Target Comp](Holding-Platform-Target-Comp)
+* 🤰[Pregnancy Hediff](Pregnancy-Hediff)
 
 --------------------------------------------
 
