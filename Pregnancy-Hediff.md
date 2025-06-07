@@ -3,8 +3,8 @@
 * [Home](.)
 
 #### Related:
-* [Holding Platform Target Comp](Holding-Platform-Target-Comp)
-* [Egg Layer Comp](Egg-Layer-Comp)
+* 🔲[Holding Platform Target Comp](Holding-Platform-Target-Comp)
+* 🥚[Egg Layer Comp](Egg-Layer-Comp)
 
 --------------------------------------------
 
