@@ -37,6 +37,7 @@
     * ℹ[Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
     * ℹ[Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
     * 🐼[Better Biodiversity](Better-Biodiversity)
+    * 🥩[Improved Prey Selection](Improved-Prey-Selection)
     * 💉[Edit Allowed Disease Events](Edit-Allowed-Disease-Events)
     * ☯[Ideo Role Settings](Ideo-Role-Settings)
     * 🪓[Split Tree Chopping Job](Split-Tree-Chopping-Job)
