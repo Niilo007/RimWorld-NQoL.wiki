@@ -12,4 +12,10 @@
 
 ## Usage
 
+------------------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[LWM's Deep Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=1617282896)
+
 --------------------------------------------
