@@ -8,6 +8,10 @@
 
 ----------------------------------------------------------------------------------------
 
+|![](https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/40px-IdeologyIcon.png "This feature requires DLC to work.")|
+|:---:|
+|**Ideology<br>Required**|
+
 ## Usage
 
 There are three modes for this setting.   
