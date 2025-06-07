@@ -9,6 +9,10 @@
 
 --------------------------------------------
 
+|![](https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/100px-BiotechIcon.png "This feature requires DLC to work.")|
+|:---:|
+|**Biotech<br>Required**|
+
 ## Usage
 
 When enabled in the settings, color codes and adds tooltips to the romance attempt menu. 
