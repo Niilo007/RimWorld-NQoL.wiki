@@ -43,3 +43,9 @@
 | `Verse.Find=>CurrentMap`                  | `Verse.Map_mapPawns`                      | `Verse.MapPawns=>AllPawnsSpawnedCount`
 
 --------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* N/A
+
+--------------------------------------------
