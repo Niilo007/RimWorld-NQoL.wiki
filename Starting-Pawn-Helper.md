@@ -2,6 +2,7 @@
 * [Home](.)
 #### Related:
 * [Extra Map Size Settings](Extra-Map-Size-Settings)
+* [Ideo Role Settings](Ideo-Role-Settings)
 
 --------------------------------------------------------------------
 
