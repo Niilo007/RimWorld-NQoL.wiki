@@ -164,3 +164,9 @@ The right half of the def finder UI displays the full parent file of the found d
 ### File Search
 
 --------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Xml Patch Helper](https://steamcommunity.com/sharedfiles/filedetails/?id=2810681278)
+
+--------------------------------------------
