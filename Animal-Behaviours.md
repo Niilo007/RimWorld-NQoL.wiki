@@ -44,4 +44,10 @@ Some cave dwellers can dig into rock to create or expand their dwellings.
 
 ![The spooder from Alpha Animals in its dwelling](https://media.discordapp.net/attachments/1213322882675900426/1301558582923366421/image.png?ex=67dcd3a3&is=67db8223&hm=208559bf56e178478f38ba6f70fb40f621c0ed86844fce2ece80becb84346579&=&format=webp&quality=lossless)
 
---------------------------------------------------------------------
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* N/A
+
+--------------------------------------------
