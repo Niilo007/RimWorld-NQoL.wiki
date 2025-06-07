@@ -39,4 +39,6 @@ All groups off:
 
 All groups on:
 
+![](https://imgur.com/jOGVvA0.png)
+
 --------------------------------------------
