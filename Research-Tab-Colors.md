@@ -21,4 +21,10 @@ Will color code the research projects based on tech level when enabled.
 
 ![Demo of the colors 2.](https://media.discordapp.net/attachments/1213322882675900426/1299887316403486820/image.png?ex=67dcade6&is=67db5c66&hm=ed0903e0b0f261cd829186967bb084876d78d82a48c42468f25e59a1718fd3ac&=&format=webp&quality=lossless) -->
 
---------------------------------------------------------------------
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Research Tab Colors](https://steamcommunity.com/sharedfiles/filedetails/?id=3108740804)
+
+--------------------------------------------
