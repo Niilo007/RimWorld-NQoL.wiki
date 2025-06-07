@@ -3,8 +3,8 @@
 * [Home](.)
 
 #### Related:
-* [Storage Tab](Storage-Tab)
-* [Spots Tab](Spots-Tab)
+* 📦[Storage Tab](Storage-Tab)
+* 🚩[Spots Tab](Spots-Tab)
 
 --------------------------------------------
 
