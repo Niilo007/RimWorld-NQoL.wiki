@@ -7,6 +7,7 @@
 * 🟩[Research Tab Colors](Research-Tab-Colors)
 * 🔀[Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
 * 💡[Tech Level Progression](Tech-Level-Progression)
+* ❔[Start With No Research](Start-With-No-Research)
 
 --------------------------------------------
 
