@@ -1,6 +1,7 @@
 # No Default Storage Filters
 * [Home](.)
 #### Related:
+* 🔢[Default Storage Priority](Default-Storage-Priority)
 * 📦[Storage Tab](Storage-Tab)
 
 ------------------------------------------------------
