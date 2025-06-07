@@ -2,7 +2,7 @@
 
 # NQoL
   * [](.)<details><summary>QoL Features</summary>  
-    * 🔍[Setting Search](Setting-Search)
+    * 🔍[Setting Search](Setting-Search "Search for settings by text in the settings menu.")
     * 🔀[Organize Main Tabs](Organize-Main-Tabs)
       * 🔀[With Sliders](Organize-Main-Tabs#With-Sliders)
       * 🔀[In Game](Organize-Main-Tabs#In-Game)
@@ -24,7 +24,7 @@
       * 💬[By Def](Message-Filter#by-def)
       * 💬[By Text](Message-Filter#by-text)
     * 📩[Reversed Letter Stack](Reversed-Letter-Stack)
-    * ✉[Close All Letters](Close-All-Letters)
+    * ✉[Close All Letters](Close-All-Letters "Close all letters with middle click.")
     * 🔣[Select Similar](Select-Similar)
     * 🔂[Contextual Next Thing](Contextual-Next-Thing)
     * 🎲[Starting Pawn Helper](Starting-Pawn-Helper)
