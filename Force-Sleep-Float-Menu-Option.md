@@ -16,4 +16,10 @@ When enabled, allows right clicking a bed with a colonist selected, and forcing 
 
 ![In game demo.](https://media.discordapp.net/attachments/1213322882675900426/1298392038516985887/image.png?ex=67dd2c10&is=67dbda90&hm=3e59684ca9ae0929306e5663e89202665835ddce5b297866dd05179ccc1d20ca&=&format=webp&quality=lossless) -->
 
----------------------------
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Go the Fork to Sleep](https://steamcommunity.com/sharedfiles/filedetails/?id=2880337287)
+
+--------------------------------------------
