@@ -18,9 +18,9 @@ All spots from the base game and mods will be moved there, as seen below.
 ![The spots tab in game.](https://imgur.com/Dm3ptg3.png)
 
 In the image you can also see these features:
-* [Storage Tab](Storage-Tab)
+* 📦[Storage Tab](Storage-Tab)
 * 🩺[Medical Tab](Medical-Tab)
-* [Trader Spot](Trader-Spot)
+* 📍[Trader Spot](Trader-Spot)
 * 🪂[Drop Pod Spot](Drop-Pod-Spot)
 * [Research Spot From 'Research Changes'](research-changes)
 
