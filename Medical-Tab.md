@@ -5,6 +5,10 @@
 #### Related:
 * 📦[Storage Tab](Storage-Tab)
 * 🚩[Spots Tab](Spots-Tab)
+* ❗[Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
+* ℹ[Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
+* ℹ[Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
+* 🦠[Disease Spread](Disease-Spread)
 
 --------------------------------------------
 
