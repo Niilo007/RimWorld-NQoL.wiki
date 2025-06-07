@@ -13,7 +13,7 @@
 
 Must be enabled in settings.
 
-## Explicitly Supported Mods
+### Explicitly Supported Mods
 
 Here is a list of mods that are explicitly supported and integrated into the research changes.
 * Dubs Rimatomics
@@ -22,5 +22,12 @@ Here is a list of mods that are explicitly supported and integrated into the res
 * Fire Extinguisher (Continued)
 * A Dog Said... Animal Prosthetics 2
 * Life Support Continued [1.1+]
+
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Research Reinvented](https://steamcommunity.com/sharedfiles/filedetails/?id=2868392160)
+* 🔗[Research Reinvented: Stepping Stones](https://steamcommunity.com/sharedfiles/filedetails/?id=2868389782)
 
 --------------------------------------------
