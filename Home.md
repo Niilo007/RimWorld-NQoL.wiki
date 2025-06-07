@@ -12,6 +12,7 @@
     * 🔀[Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
     * 🗺[Road Colors](Road-Colors)
     * 🚫[No Default Storage Filters](No-Default-Storage-Filters)
+    * 🔢[Default Storage Priority](Default-Storage-Priority)
     * 📦[Storage Tab](Storage-Tab)
     * 🩺[Medical Tab](Medical-Tab)
     * 🚩[Spots Tab](Spots-Tab)
