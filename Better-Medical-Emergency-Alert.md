@@ -3,9 +3,9 @@
 * [Home](.)
 
 #### Related:
-* [Better Need Beds Alert](Better-Need-Beds-Alert)
-* [Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
-* [Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
+* ℹ[Better Need Beds Alert](Better-Need-Beds-Alert)
+* ℹ[Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
+* ℹ[Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
 
 --------------------------------------------------------------------
 
