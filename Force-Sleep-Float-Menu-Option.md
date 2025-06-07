@@ -2,7 +2,9 @@
 * [Home](.)
 
 #### Related:
+* ℹ[Better Need Beds Alert](Better-Need-Beds-Alert)
 * 🔂[Contextual Next Thing](Contextual-Next-Thing)
+* 🛏[Allow Prisoner Bed Assignment](Allow-Prisoner-Bed-Assignment)
 
 ---------------------------
 
