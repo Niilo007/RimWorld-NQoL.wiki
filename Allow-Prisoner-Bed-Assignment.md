@@ -3,8 +3,8 @@
 * [Home](.)
 
 #### Related:
-* [Better Need Beds Alert](Better-Need-Beds-Alert)
-* [Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
+* ℹ[Better Need Beds Alert](Better-Need-Beds-Alert)
+* 💕[Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
 
 --------------------------------------------
 
