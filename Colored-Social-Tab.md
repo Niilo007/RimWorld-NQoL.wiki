@@ -3,9 +3,9 @@
 * [Home](.)
 
 #### Related:
-* [Additional Situation Labels](Additional-Situation-Labels)
-* [Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
-* [Research Tab Colors](Research-Tab-Colors)
+* 🛄[Additional Situation Labels](Additional-Situation-Labels)
+* 💕[Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
+* 🟩[Research Tab Colors](Research-Tab-Colors)
 
 --------------------------------------------
 
