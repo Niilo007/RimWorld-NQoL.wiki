@@ -4,6 +4,8 @@
 
 #### Related:
 
+* [Starting Pawn Helper](Starting-Pawn-Helper)
+
 ## Usage
 
 There are three modes for this setting.   
