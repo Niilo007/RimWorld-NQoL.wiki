@@ -8,6 +8,10 @@
 
 --------------------------------------------
 
+|![](https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/100px-AnomalyIcon.png "This feature requires DLC to work.")|
+|:---:|
+|**Anomaly<br>Required**|
+
 ## Usage
 
 * Enabled by default.
