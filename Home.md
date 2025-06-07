@@ -13,7 +13,7 @@
     * [Storage Tab](Storage-Tab)
     * [Medical Tab](Medical-Tab)
     * [Spots Tab](Spots-Tab)
-    * [Trader Spot](Trader-Spot)
+    * 📍[Trader Spot](Trader-Spot)
     * [Drop Pod Spot](Drop-Pod-Spot)
     * [Letter Filter](Letter-Filter)
       * [By Def](Letter-Filter#by-def)
