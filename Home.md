@@ -2,6 +2,7 @@
 
 # NQoL
   * [](.)<details><summary>QoL Features</summary>  
+    * 🔍[Setting Search](Setting-Search)
     * [Organize Main Tabs](Organize-Main-Tabs)
       * [With Sliders](Organize-Main-Tabs#With-Sliders)
       * [In Game](Organize-Main-Tabs#In-Game)
