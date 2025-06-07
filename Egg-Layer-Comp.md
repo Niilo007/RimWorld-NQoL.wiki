@@ -14,3 +14,9 @@
 
 
 --------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Red's Performance Fixes (aka. Comp EggLayer Fix)](https://steamcommunity.com/sharedfiles/filedetails/?id=3343465955)
+
+--------------------------------------------
