@@ -23,3 +23,9 @@ When enabled in the settings, color codes and adds tooltips to the romance attem
 ![](https://imgur.com/Hx58qln.png)
 
 --------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* N/A
+
+--------------------------------------------
