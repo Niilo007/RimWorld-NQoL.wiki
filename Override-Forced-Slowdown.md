@@ -4,6 +4,7 @@
 
 #### Related:
 * ✉[Close All Letters](Close-All-Letters)
+* 🔂[Contextual Next Thing](Contextual-Next-Thing)
 
 --------------------------------------------------------------------
 
