@@ -14,4 +14,10 @@
 When enabled in the settings, pressing any of the time speed buttons (2-4) will override (disable) forced slowdown for 20 in game seconds.   
 Holding down one of the buttons disables forced slowdown for as long as the button is held.   
 
---------------------------------------------------------------------
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[[1.5] No Forced Slowdown](https://steamcommunity.com/sharedfiles/filedetails/?id=1419593453)
+
+--------------------------------------------
