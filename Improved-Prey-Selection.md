@@ -11,7 +11,8 @@
 
 Must be enabled in settings.   
 Makes predators target prey in a smarter manner.   
-Stops predators from cannibalizing their own offspring unless starving.
+Stops predators from cannibalizing their own offspring unless starving.   
+Predators avoid attacking other predators unless starving.   
 
 --------------------------------------------
 
