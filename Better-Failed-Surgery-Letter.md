@@ -3,8 +3,8 @@
 * [Home](.)
 
 #### Related:
-* [Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
-* [Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
+* ❗[Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
+* ℹ[Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
 
 --------------------------------------------
 
