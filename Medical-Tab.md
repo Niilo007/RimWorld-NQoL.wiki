@@ -24,11 +24,11 @@ Here is the medical tab with the following mods added:
 * [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
 * [Vanilla Furniture Expanded - Medical Module](https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613)
 
-All [drod-down groups]() disabled:
+All [drop-down groups]() disabled:
 
 ![Groups off](https://imgur.com/eTBoe9r.png)
 
-All [drod-down groups]() enabled:
+All [drop-down groups]() enabled:
 
 ![Groups on](https://imgur.com/QqhtZzU.png)
 
