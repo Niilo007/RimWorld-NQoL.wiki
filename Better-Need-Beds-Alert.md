@@ -6,6 +6,7 @@
 * ❗[Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
 * 💕[Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
 * 🛏[Allow Prisoner Bed Assignment](Allow-Prisoner-Bed-Assignment)
+* 💤[Force Sleep Float Menu Option](Force-Sleep-Float-Menu-Option)
 
 --------------------------------------------
 
