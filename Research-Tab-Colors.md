@@ -5,6 +5,7 @@
 #### Related:
 * ⏭[Research Queue](Research-Queue)
 * 🔀[Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
+* 💚[Colored Social Tab](Colored-Social-Tab)
 * 🗺[Road Colors](Road-Colors)
 
 --------------------------------------------------------------------
