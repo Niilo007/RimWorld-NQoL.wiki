@@ -72,22 +72,24 @@
       * 🔍[Xpath Search](Def-Finder#xpath-search)
     * 📈[Grapher](Grapher)
 # NQualityOfLife
-  * [](.)<details><summary>Attributes</summary>  
+  * [](.)<details><summary>NQualityOfLife.Attributes</summary>  
     * [CustomAttribute](NQualityOfLife.CustomAttribute)
-    * [Experimental](NQualityOfLife.Experimental)
-    * [DevTool](NQualityOfLife.DevTool)
-    * [ToDo](NQualityOfLife.ToDo)
-    * [PatchIfEnabled](NQualityOfLife.PatchIfEnabled)
-    * [Unused](NQualityOfLife.Unused)
-    * [HasQATester](NQualityOfLife.HasQATester)
-    * [Recursive](NQualityOfLife.Recursive)
-    * [ExcludeFromAnalyzerXML](NQualityOfLife.ExcludeFromAnalyzerXML)
+    * [ExperimentalAttribute](NQualityOfLife.Experimental)
+    * [DevToolAttribute](NQualityOfLife.DevTool)
+    * [ToDoAttribute](NQualityOfLife.ToDo)
+    * [PatchIfEnabledAttribute](NQualityOfLife.PatchIfEnabled)
+    * [UnusedAttribute](NQualityOfLife.Unused)
+    * [HasQATesterAttribute](NQualityOfLife.HasQATester)
+    * [UsedInQATesterAttribute](NQualityOfLife.Attributes.UsedInQATesterAttribute)
+    * [RecursiveAttribute](NQualityOfLife.Recursive)
+    * [ExcludeFromAnalyzerXMLAttribute](NQualityOfLife.ExcludeFromAnalyzerXML)
   * [](.)<details><summary>NQualityOfLife.XML</summary>  
     * [](NQualityOfLife.XML.Vars)<details><summary>Vars</summary>  
       * [Class](NQualityOfLife.XML.Vars)
     * [Add](NQualityOfLife.XML.Add)
     * [Replace](NQualityOfLife.XML.Replace)
     * [Remove](NQualityOfLife.XML.Remove)
+    * [Insert](NQualityOfLife.XML.Insert)
     * [ReplaceMultiple](NQualityOfLife.XML.ReplaceMultiple)
     * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
     * [AddOrReplaceIfExists](NQualityOfLife.XML.AddOrReplaceIfExists)
