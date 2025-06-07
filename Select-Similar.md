@@ -31,4 +31,10 @@
 ![Minified walls demo.](https://imgur.com/5BBWtey.png)
 <!-- https://media.discordapp.net/attachments/1213322882675900426/1322343986261655694/image.png?ex=67dca34e&is=67db51ce&hm=01f063072313929723996d8995843dff52729f2c9b75982df3935ab3a114cf86&=&format=webp&quality=lossless -->
 
-------------------------------------------------------
+--------------------------------------------
+
+## Known Overlapping Mods
+> Please note that overlapping mods are not necessarily incompatible.
+* 🔗[Allow Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=761421485)
+
+--------------------------------------------
