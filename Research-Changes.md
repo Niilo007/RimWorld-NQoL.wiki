@@ -3,9 +3,9 @@
 * [Home](.)
 
 #### Related:
-* [Research Queue](Research-Queue)
-* [Research Tab Colors](Research-Tab-Colors)
-* [Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
+* ⏭[Research Queue](Research-Queue)
+* 🟩[Research Tab Colors](Research-Tab-Colors)
+* 🔀[Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
 
 --------------------------------------------
 
