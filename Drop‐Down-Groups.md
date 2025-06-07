@@ -18,10 +18,10 @@ There are many settings for each of the groups, so you can customize them by ena
 Below is an example of the groups in action in the [medical tab](Medical-Tab)
 
 The following mods were used:
-* [More Linkables](https://steamcommunity.com/sharedfiles/filedetails/?id=1103809207)
-* [Medical Supplements (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195037369)
-* [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
-* [Vanilla Furniture Expanded - Medical Module](https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613)
+* 🔗[More Linkables](https://steamcommunity.com/sharedfiles/filedetails/?id=1103809207)
+* 🔗[Medical Supplements (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2195037369)
+* 🔗[Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
+* 🔗[Vanilla Furniture Expanded - Medical Module](https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613)
 
 All groups off:
 
