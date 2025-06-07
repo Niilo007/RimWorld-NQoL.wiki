@@ -41,6 +41,7 @@
     * 🪓[Split Tree Chopping Job](Split-Tree-Chopping-Job)
     * 🛄[Additional Situation Labels](Additional-Situation-Labels)
     * 💚[Colored Social Tab](Colored-Social-Tab)
+    * 💞[Improved Romance Menu](Improved-Romance-Menu)
     * 💕[Show Lover On Bed Assignment](Show-Lover-On-Bed-Assignment)
     * 🛏[Allow Prisoner Bed Assignment](Allow-Prisoner-Bed-Assignment)
     * 📆[Change Royalty Intro Quest Timing](Change-Royalty-Intro-Quest-Timing)
