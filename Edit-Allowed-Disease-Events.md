@@ -3,7 +3,7 @@
 * [Home](.)
 
 #### Related:
-* [Disease Spread](Disease-Spread)
+* 🦠[Disease Spread](Disease-Spread)
 
 --------------------------------------------
 
