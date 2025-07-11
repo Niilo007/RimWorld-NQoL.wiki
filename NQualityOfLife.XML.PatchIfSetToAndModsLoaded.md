@@ -36,6 +36,8 @@
 ## Usage
 Does not currently support using settings from other mods, but this is a planned feature.
 
+Applies the patch at the `enabled` node if the given `settingKey` has a value that equals the given `mode` string and the given mods are loaded.
+
 --------------------------------------------
 
 ### Errors  
