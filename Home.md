@@ -97,6 +97,7 @@
     * [AddDeep](NQualityOfLife.XML.AddDeep)
     * [PatchIf](NQualityOfLife.XML.PatchIf)
     * [PatchIfEnabled](NQualityOfLife.XML.PatchIfEnabled)
+    * [PatchIfVersion](NQualityOfLife.XML.PatchIfVersion)
     * [PatchIfExists](NQualityOfLife.XML.PatchIfExists)
     * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
     * [PatchIfEnabledAndModsLoaded](NQualityOfLife.XML.PatchIfEnabledAndModsLoaded)
