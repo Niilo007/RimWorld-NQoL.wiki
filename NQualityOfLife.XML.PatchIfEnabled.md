@@ -6,6 +6,7 @@
 * [PatchIfSetToAndModsLoaded](NQualityOfLife.XML.PatchIfSetToAndModsLoaded)
 * [PatchIfSetTo](NQualityOfLife.XML.PatchIfSetTo)
 * [PatchIfEnabledAndExists](NQualityOfLife.XML.PatchIfEnabledAndExists)
+* [PatchIfVersion](NQualityOfLife.XML.PatchIfVersion)
 
 --------------------------------------------
 
