@@ -4,6 +4,8 @@
 
 #### Related:
 
+* [Color Definitions](Color-Definitions)
+
 --------------------------------------------
 
 ```csharp
