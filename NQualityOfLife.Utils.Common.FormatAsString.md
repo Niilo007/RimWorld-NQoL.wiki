@@ -1,5 +1,11 @@
 # FormatAsString
 
+* [Home](.)
+#### Related:
+* [AddCustomFormatterForType](NQualityOfLife.Utils.Common.AddCustomFormatterForType)
+
+------------------------------------------------------------------------------------
+
 ## C#
 
 ```c#
@@ -23,11 +29,18 @@ public static string FormatAsString<T>(this IEnumerable<T> list, FormatMode form
 }
 ```
 
+------------------------------------------------------------------------------------
+
 ## Usage
 
 Formats the given list into a string according to the provided parameters.
+If the output format for the given type `T` is not useful, you can add a custom formatter using [AddCustomFormatterForType](NQualityOfLife.Utils.Common.AddCustomFormatterForType)
+
+------------------------------------------------------------------------------------
 
 ### Errors
+
+------------------------------------------------------------------------------------
 
 ### Examples
 
@@ -84,3 +97,5 @@ Formats the given list into a string according to the provided parameters.
 //  }
 //}
 ```
+
+------------------------------------------------------------------------------------
