@@ -4,6 +4,9 @@
 #### Related:
 * [FormatAsString](NQualityOfLife.Utils.Common.FormatAsString)
 * [IFormatMode](NQualityOfLife.Utils.Common.IFormatMode)
+* [FormatMode](NQualityOfLife.Utils.Common.FormatMode)
+* [DisplayMode](NQualityOfLife.Utils.Common.DisplayMode)
+* [DisplayModeFlags](NQualityOfLife.Utils.Common.DisplayModeFlags)
 
 ------------------------------------------------------------------------------------
 
