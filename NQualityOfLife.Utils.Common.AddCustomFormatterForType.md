@@ -3,6 +3,7 @@
 * [Home](.)
 #### Related:
 * [FormatAsString](NQualityOfLife.Utils.Common.FormatAsString)
+* [IFormatMode](NQualityOfLife.Utils.Common.IFormatMode)
 
 ------------------------------------------------------------------------------------
 
@@ -13,6 +14,7 @@
 /// <typeparam name="T"></typeparam>
 /// <param name="formatter"><see cref="object"/> can be <see langword="null"/>, the <paramref name="formatter"/> must not return <see langword="null"/></param>
 /// <exception cref="ArgumentNullException"><paramref name="formatter"/> is <see langword="null"/></exception>
+/// <remarks>Note that if the <see cref="Type"/> (<typeparamref name="T"/>) implements <see cref="IFormatMode{T}"/>, That implementation supersedes the custom formatter</remarks>
 /// <inheritdoc cref="ListExtensions.AddOrSet{K, V}(IDictionary{K, V}, K, V)"/>
 [Authors("Niina", 22, 7, 2025)]
 public static byte AddCustomFormatterForType<T>(Func<object?, DisplayModeFlags, string> formatter)
