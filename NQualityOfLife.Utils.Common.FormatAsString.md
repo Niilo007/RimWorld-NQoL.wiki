@@ -3,6 +3,7 @@
 * [Home](.)
 #### Related:
 * [AddCustomFormatterForType](NQualityOfLife.Utils.Common.AddCustomFormatterForType)
+* [IFormatMode](NQualityOfLife.Utils.Common.IFormatMode)
 
 ------------------------------------------------------------------------------------
 
