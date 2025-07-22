@@ -7,6 +7,8 @@
 * [FormatMode](NQualityOfLife.Utils.Common.FormatMode)
 * [DisplayMode](NQualityOfLife.Utils.Common.DisplayMode)
 * [DisplayModeFlags](NQualityOfLife.Utils.Common.DisplayModeFlags)
+* [Utils.LogParamExtensions.OrNull](NQualityOfLife.Utils.LogParamExtensions.OrNull)
+* [Utils.LogParamExtensions.AsParam](NQualityOfLife.Utils.LogParamExtensions.AsParam)
 
 ------------------------------------------------------------------------------------
 
