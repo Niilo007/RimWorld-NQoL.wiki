@@ -9,21 +9,40 @@
 ## C#
 
 ```c#
-public static string FormatAsString<T>(this List<T> list, FormatMode formatMode, DisplayMode displayMode = DisplayMode.Default, Func<T, string> specialFormatter = null, Func<T, string> specialSuffixMaker = null)
+/// <summary>Format the <paramref name="list"/> as a <see cref="string"/> using the provided <see cref="FormatMode"/> and <see cref="DisplayModeFlags"/></summary>
+/// <typeparam name="T"></typeparam>
+/// <param name="list"></param>
+/// <param name="formatMode">Controls how the <paramref name="list"/> is formatted, such as vertical or horizontal</param>
+/// <param name="displayMode"></param>
+/// <param name="specialFormatter">Format the items (<typeparamref name="T"/>) in the <paramref name="list"/> using this <see cref="Func{T, TResult}"/> instead</param>
+/// <param name="specialSuffixMaker"></param>
+/// <returns>A <see cref="string"/> representation of the <paramref name="list"/> and the contained items (<typeparamref name="T"/>)</returns>
+/// <remarks>The <paramref name="specialFormatter"/> overrides default and custom formatters<para>Custom formatters for unsupported types (<typeparamref name="T"/>) can be added using <see cref="AddCustomFormatterForType{T}(Func{object?, DisplayModeFlags, string})"/></para></remarks>
+public static string FormatAsString<T>(this IList<T>? list, FormatMode formatMode, DisplayModeFlags displayMode = DisplayModeFlags.Default, Func<T?, string>? specialFormatter = null, Func<T?, string>? specialSuffixMaker = null)
 {
 
 }
 ```
 
 ```c#
-public static string FormatAsString<K, V>(this Dictionary<K, V> list, FormatMode formatMode, DisplayMode displayMode = DisplayMode.Default)
+/// <summary>Format the <paramref name="dictionary"/> as a <see cref="string"/> using the provided <see cref="FormatMode"/> and <see cref="DisplayModeFlags"/></summary>
+/// <typeparam name="K"></typeparam>
+/// <typeparam name="V"></typeparam>
+/// <param name="dictionary"></param>
+/// <param name="formatMode"></param>
+/// <param name="displayMode"></param>
+/// <returns></returns>
+/// <inheritdoc cref="FormatAsString{T}(IList{T}?, FormatMode, DisplayModeFlags, Func{T, string}?, Func{T, string}?)"/>
+public static string FormatAsString<K, V>(this IDictionary<K, V>? dictionary, FormatMode formatMode, DisplayModeFlags displayMode = DisplayModeFlags.Default)
 {
 
 }
 ```
 
 ```c#
-public static string FormatAsString<T>(this IEnumerable<T> list, FormatMode formatMode, DisplayMode displayMode = DisplayMode.Default, Func<T, string> specialFormatter = null, Func<T, string> specialSuffix = null)
+/// <inheritdoc cref="FormatAsString{T}(IList{T}?, FormatMode, DisplayModeFlags, Func{T, string}?, Func{T, string}?)"/>
+[Eager]
+public static string FormatAsString<T>(this IEnumerable<T>? values, FormatMode formatMode, DisplayModeFlags displayMode = DisplayModeFlags.Default, Func<T?, string>? specialFormatter = null, Func<T?, string>? specialSuffix = null)
 {
 
 }
@@ -33,7 +52,7 @@ public static string FormatAsString<T>(this IEnumerable<T> list, FormatMode form
 
 ## Usage
 
-Formats the given list into a string according to the provided parameters.
+Formats the given list into a string according to the provided parameters.    
 If the output format for the given type `T` is not useful, you can add a custom formatter using [AddCustomFormatterForType](NQualityOfLife.Utils.Common.AddCustomFormatterForType)
 
 ------------------------------------------------------------------------------------
