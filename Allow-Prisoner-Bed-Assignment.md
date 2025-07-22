@@ -21,5 +21,6 @@ When enabled, allows you to assign prisoners to specific beds.
 ## Known Overlapping Mods
 > Please note that overlapping mods are not necessarily incompatible.
 * 🔗[Set Owner for Prisoner Beds](https://steamcommunity.com/sharedfiles/filedetails/?id=2053931388)
+* 🔗[Prison Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310)
 
 --------------------------------------------
