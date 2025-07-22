@@ -140,6 +140,8 @@
   * [](.)<details><summary>NQualityOfLife.Utils</summary>  
     * [](NQualityOfLife.Utils.Common)<details><summary>Common</summary>  
       * [FormatAsString](NQualityOfLife.Utils.Common.FormatAsString)
+      * [AddCustomFormatterForType](NQualityOfLife.Utils.Common.AddCustomFormatterForType)
+      * [IFormatMode](NQualityOfLife.Utils.Common.IFormatMode)
     * [](NQualityOfLife.Utils.Reflection_)<details><summary>Reflection_</summary>  
       * [Class](NQualityOfLife.Utils.Reflection_)
       * [IsHarmonyPatchClass](NQualityOfLife.Utils.Reflection_.IsHarmonyPatchClass)
