@@ -42,6 +42,12 @@ This method is used to add custom formatters to be used in various helper method
 
 ### Examples
 
+#### Used In Example:
+* [DisplayModeFlags](NQualityOfLife.Utils.Common.DisplayModeFlags)
+* [NQualityOfLife.Types.UnOrderedList<T>](NQualityOfLife.Types.UnOrderedList)
+* [Utils.Math.RoundToInt](NQualityOfLife.Utils.Math.RoundToInt)
+* [Utils.LogParamExtensions.AsParam](NQualityOfLife.Utils.LogParamExtensions.AsParam)
+
 ```c#
 private UnOrderedList<Line> _drawnLines = [];
 
