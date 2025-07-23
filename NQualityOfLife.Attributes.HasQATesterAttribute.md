@@ -1,8 +1,8 @@
 # HasQATesterAttribute
 * [Home](.)
 #### Related:
-* [PatchIfEnabled](NQualityOfLife.Attributes.PatchIfEnabledAttribute)
-* [Recursive](NQualityOfLife.Attributes.RecursiveAttribute)
+* [PatchIfEnabledAttribute](NQualityOfLife.Attributes.PatchIfEnabledAttribute)
+* [RecursiveAttribute](NQualityOfLife.Attributes.RecursiveAttribute)
 --------------------------------------------
 ## C#
 ```csharp
