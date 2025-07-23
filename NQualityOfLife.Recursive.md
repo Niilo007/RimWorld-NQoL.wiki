@@ -1,3 +1,7 @@
+Page moved to: [NQualityOfLife.Attributes.RecursiveAttribute](NQualityOfLife.Attributes.RecursiveAttribute)
+
+<!--
+
 # Recursive
 * [Home](.)
 #### Related:
@@ -27,3 +31,5 @@ The `Recursive` attribute must be used on methods that are self recursive, or in
 
 ```
 --------------------------------------------
+
+-->
