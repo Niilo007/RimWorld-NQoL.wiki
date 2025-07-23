@@ -4,6 +4,8 @@
 #### Related:
 * [SetAttribute](NQualityOfLife.XML.SetAttribute)
 
+-------------------------------------------------------
+
 ## XML
 
 ```xml
@@ -21,11 +23,17 @@
 </Operation>
 ```
 
+-------------------------------------------------------
+
 ## Usage
 
 * If `<toVar>` is provided, the existing `<attribute>` at `<xpath>` is stored in it, else the given attribute in `<value>`.
 
+-------------------------------------------------------
+
 ### Errors
+
+-------------------------------------------------------
 
 ### Examples
 
@@ -46,3 +54,5 @@
     </done>
 </Operation>
 ```
+
+-------------------------------------------------------
