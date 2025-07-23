@@ -1,3 +1,10 @@
+# ContainsAll
+
+* [Home](.)
+#### Related:
+
+-------------------------------------------------------
+
 ## C#
 
 ```c#
@@ -44,6 +51,8 @@ public static bool ContainsAll<T>(this IEnumerable<T> list, List<T> ofThese)
 }
 ```
 
+-------------------------------------------------------
+
 ## Usage
 
 ```c#
@@ -58,3 +67,5 @@ if (last.ToString().ContainsAll("get_Current", "Verse.ResearchProjectDef"))
 
 }
 ```
+
+-------------------------------------------------------
