@@ -1,3 +1,7 @@
+Page moved to: [NQualityOfLife.Attributes.PatchIfEnabledAttribute](NQualityOfLife.Attributes.PatchIfEnabledAttribute)
+
+<!--
+
 # PatchIfEnabled
 * [Home](.)
 #### Related:
@@ -62,3 +66,5 @@ internal sealed class NQoL_FixRimAtomicsLogSpam : HarmonyPatch
 }
 ```
 --------------------------------------------
+
+-->
