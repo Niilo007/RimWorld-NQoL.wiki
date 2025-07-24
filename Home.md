@@ -71,7 +71,7 @@
     * 🥚[Egg Layer Comp](Egg-Layer-Comp)
     * 🤰[Pregnancy Hediff](Pregnancy-Hediff)
   * [](.)<details><summary>Fixes</summary>  
-    * [tba]()
+    * [Fix Broken Texture Masks](Fix-Broken-Texture-Masks)
   * [](.)<details><summary>Tools</summary>  
     * 🔍[Def Finder](Def-Finder)
       * 🔍[Standard Search](Def-Finder#standard-search)
