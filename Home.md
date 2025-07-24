@@ -41,6 +41,7 @@
     * 💉[Edit Allowed Disease Events](Edit-Allowed-Disease-Events)
     * ☯[Ideo Role Settings](Ideo-Role-Settings)
     * 🪓[Split Tree Chopping Job](Split-Tree-Chopping-Job)
+    * 🦉[Automatic Night Owl Timetable](Automatic-Night-Owl-Timetable)
     * 🛄[Additional Situation Labels](Additional-Situation-Labels)
     * 💚[Colored Social Tab](Colored-Social-Tab)
     * 💞[Improved Romance Menu](Improved-Romance-Menu)
