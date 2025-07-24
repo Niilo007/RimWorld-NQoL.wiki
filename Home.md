@@ -63,8 +63,8 @@
   * [](.)<details><summary>Misc Features</summary>  
     * [No Narrow Heads](No-Narrow-Heads)
     * [Show Hair With Hats](Show-Hair-With-Hats)
-    * [Larger Snow Particles](Larger-Snow-Particles)
-    * [No Terrain Scatter](No-Terrain-Scatter)
+    * ❄[Larger Snow Particles](Larger-Snow-Particles)
+    * 〰[No Terrain Scatter](No-Terrain-Scatter)
     * [Realistic Tree Rendering](Realistic-Tree-Rendering)
   * [](.)<details><summary>Optimizations</summary>  
     * 🔲[Holding Platform Target Comp](Holding-Platform-Target-Comp)
