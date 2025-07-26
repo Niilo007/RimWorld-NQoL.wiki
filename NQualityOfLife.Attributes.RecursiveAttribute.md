@@ -3,6 +3,7 @@
 #### Related:
 * [HasQATesterAttribute](NQualityOfLife.Attributes.HasQATesterAttribute)
 * [PatchIfEnabledAttribute](NQualityOfLife.Attributes.PatchIfEnabledAttribute)
+* [Recursion](Coding-Standards-And-Practices#recursion)
 --------------------------------------------
 ## C#
 ```csharp
@@ -11,7 +12,7 @@
 --------------------------------------------
 ## Usage
 
-The `Recursive` attribute must be used on methods that are self recursive, or indirectly self recursive.
+The `Recursive` attribute must be used on methods that are self [recursive](Coding-Standards-And-Practices#recursion), or indirectly self [recursive](Coding-Standards-And-Practices#recursion).
 
 --------------------------------------------
 ### Errors
