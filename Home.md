@@ -142,32 +142,25 @@
     * [Surround](NQualityOfLife.XML.Surround)
     * [Log](NQualityOfLife.XML.Log)
     * [WarnIfAnyLoaded](NQualityOfLife.XML.WarnIfAnyLoaded)
-  * [](.)<details><summary>NQualityOfLife.Weapons</summary>  
-    * [](NQualityOfLife.Weapons.Comps)<details><summary>Comps</summary>  
-      * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
-      * [WeaponComp](NQualityOfLife.Weapons.Comps.WeaponComp)
-    * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
-    * [GunGraphic](NQualityOfLife.Weapons.GunGraphic)
-  * [](.)<details><summary>NQualityOfLife.PlaceWorkers</summary>  
-      * [PlaceWorker_NQoL_NeverAdjacentTo](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo)
-      * [PlaceWorker_NQoL_NeverAdjacentTo_Bed](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo_Bed)
-  * [](.)<details><summary>NQualityOfLife.Medical</summary>  
-    * [](NQualityOfLife.Medical.Surgery)<details><summary>Surgery</summary>  
-      * [RecipeDef](NQualityOfLife.Medical.Surgery.RecipeDef)
-      * [](NQualityOfLife.Medical.Surgery.Utils_Surgery)<details><summary>Utils_Surgery</summary>  
-        * [CanEverFail](NQualityOfLife.Medical.Surgery.CanEverFail)
-        * [RestorePartAndSpawnAllPreviousParts](NQualityOfLife.Medical.Surgery.RestorePartAndSpawnAllPreviousParts)
-  * [](.)<details><summary>NQualityOfLife.World</summary>  
-    * [FactionExtensions](NQualityOfLife.World.FactionExtensions)
-    * [FactionRelationUtility](NQualityOfLife.World.FactionRelationUtility)
-  * [](.)<details><summary>NQualityOfLife.Progression</summary>  
-  * [](.)<details><summary>NQualityOfLife.UI_</summary>  
-    * [](NQualityOfLife.UI_.HyperLinks)<details><summary>HyperLinks</summary>  
   * [](.)<details><summary>NQualityOfLife.Utils</summary>  
     * [](NQualityOfLife.Utils.Common)<details><summary>Common</summary>  
       * [FormatAsString](NQualityOfLife.Utils.Common.FormatAsString)
       * [AddCustomFormatterForType](NQualityOfLife.Utils.Common.AddCustomFormatterForType)
       * [IFormatMode](NQualityOfLife.Utils.Common.IFormatMode)
+    * [](NQualityOfLife.Utils.StringExtensions)<details><summary>StringExtensions</summary>  
+    * [](NQualityOfLife.Utils.CharExtensions)<details><summary>CharExtensions</summary>  
+    * [](NQualityOfLife.Utils.Math)<details><summary>Math</summary>  
+    * [](NQualityOfLife.Utils.ListExtensions)<details><summary>ListExtensions</summary>  
+      * [GetTypeWithHighestValueInDictionary](NQualityOfLife.Utils.ListExtensions.GetTypeWithHighestValueInDictionary)
+      * [GetTypeWithMostDuplicates](NQualityOfLife.Utils.ListExtensions.GetTypeWithMostDuplicates)
+      * [CountDuplicatesInAList](NQualityOfLife.Utils.ListExtensions.CountDuplicatesInAList)
+      * [RemoveDuplicates_ToList](NQualityOfLife.Utils.ListExtensions.RemoveDuplicates_ToList)
+      * [RemoveDuplicates](NQualityOfLife.Utils.ListExtensions.RemoveDuplicates)
+      * [RemoveAllInstancesWithDuplicates](NQualityOfLife.Utils.ListExtensions.RemoveAllInstancesWithDuplicates)
+      * [RemoveAllInstancesWithDuplicates_ToList](NQualityOfLife.Utils.ListExtensions.RemoveAllInstancesWithDuplicates_ToList)
+      * [ContainsAny](NQualityOfLife.Utils.ListExtensions.ContainsAny)
+      * [ContainsAll](NQualityOfLife.Utils.ListExtensions.ContainsAll)
+      * [IsAny](NQualityOfLife.Utils.ListExtensions.IsAny)
     * [](NQualityOfLife.Utils.Reflection_)<details><summary>Reflection_</summary>  
       * [Class](NQualityOfLife.Utils.Reflection_)
       * [IsHarmonyPatchClass](NQualityOfLife.Utils.Reflection_.IsHarmonyPatchClass)
@@ -202,17 +195,6 @@
       * [IsThingOrFrameOrBlueprintOfType](NQualityOfLife.Utils.ThingExtensions.IsThingOrFrameOrBlueprintOfType)
       * [SameOrFriendlyFaction](NQualityOfLife.Utils.ThingExtensions.SameOrFriendlyFaction)
       * [AllPrerequisites](NQualityOfLife.Utils.ThingExtensions.AllPrerequisites)
-    * [](NQualityOfLife.Utils.ListExtensions)<details><summary>ListExtensions</summary>  
-      * [GetTypeWithHighestValueInDictionary](NQualityOfLife.Utils.ListExtensions.GetTypeWithHighestValueInDictionary)
-      * [GetTypeWithMostDuplicates](NQualityOfLife.Utils.ListExtensions.GetTypeWithMostDuplicates)
-      * [CountDuplicatesInAList](NQualityOfLife.Utils.ListExtensions.CountDuplicatesInAList)
-      * [RemoveDuplicates_ToList](NQualityOfLife.Utils.ListExtensions.RemoveDuplicates_ToList)
-      * [RemoveDuplicates](NQualityOfLife.Utils.ListExtensions.RemoveDuplicates)
-      * [RemoveAllInstancesWithDuplicates](NQualityOfLife.Utils.ListExtensions.RemoveAllInstancesWithDuplicates)
-      * [RemoveAllInstancesWithDuplicates_ToList](NQualityOfLife.Utils.ListExtensions.RemoveAllInstancesWithDuplicates_ToList)
-      * [ContainsAny](NQualityOfLife.Utils.ListExtensions.ContainsAny)
-      * [ContainsAll](NQualityOfLife.Utils.ListExtensions.ContainsAll)
-      * [IsAny](NQualityOfLife.Utils.ListExtensions.IsAny)
     * [](NQualityOfLife.Utils.PawnExtensions)<details><summary>PawnExtensions</summary>  
       * [CanEverBond](NQualityOfLife.Utils.PawnExtensions.CanEverBond)
       * [CanBond](NQualityOfLife.Utils.PawnExtensions.CanBond)
@@ -251,3 +233,40 @@
       * [DoorWays](NQualityOfLife.Utils.RoomExtensions.DoorWays)
       * [Doors](NQualityOfLife.Utils.RoomExtensions.Doors)
     * [](NQualityOfLife.Utils.XML)<details><summary>XML</summary>  
+  * [](.)<details><summary>NQualityOfLife.Types</summary>  
+    * [](NQualityOfLife.Types.Factor)<details><summary>Factor</summary>  
+    * [](NQualityOfLife.Types.IRatio)<details><summary>IRatio</summary>  
+    * [](NQualityOfLife.Types.Ratio)<details><summary>Ratio</summary>  
+  * [](.)<details><summary>NQualityOfLife.Geometry</summary>  
+    * [](NQualityOfLife.Geometry.IGeometry2D)<details><summary>IGeometry2D</summary>  
+    * [](NQualityOfLife.Geometry.ICircle)<details><summary>ICircle</summary>  
+    * [](NQualityOfLife.Geometry.Circle)<details><summary>Circle</summary>  
+    * [](NQualityOfLife.Geometry.IRectangle)<details><summary>IRectangle</summary>  
+    * [](NQualityOfLife.Geometry.Rectangle)<details><summary>Rectangle</summary>  
+    * [](NQualityOfLife.Geometry.ISquare)<details><summary>ISquare</summary>  
+    * [](NQualityOfLife.Geometry.Square)<details><summary>Square</summary>  
+    * [](NQualityOfLife.Geometry.IPoint2D)<details><summary>IPoint2D</summary>  
+    * [](NQualityOfLife.Geometry.Point2D)<details><summary>Point2D</summary>  
+    * [](NQualityOfLife.Geometry.ILine2D)<details><summary>ILine2D</summary>  
+    * [](NQualityOfLife.Geometry.Line2D)<details><summary>Line2D</summary>  
+  * [](.)<details><summary>NQualityOfLife.Weapons</summary>  
+    * [](NQualityOfLife.Weapons.Comps)<details><summary>Comps</summary>  
+      * [WeaponComp_Properties](NQualityOfLife.Weapons.Comps.WeaponComp_Properties)
+      * [WeaponComp](NQualityOfLife.Weapons.Comps.WeaponComp)
+    * [Verb_Shoot](NQualityOfLife.Weapons.Verb_Shoot)
+    * [GunGraphic](NQualityOfLife.Weapons.GunGraphic)
+  * [](.)<details><summary>NQualityOfLife.PlaceWorkers</summary>  
+      * [PlaceWorker_NQoL_NeverAdjacentTo](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo)
+      * [PlaceWorker_NQoL_NeverAdjacentTo_Bed](NQualityOfLife.PlaceWorkers.PlaceWorker_NQoL_NeverAdjacentTo_Bed)
+  * [](.)<details><summary>NQualityOfLife.Medical</summary>  
+    * [](NQualityOfLife.Medical.Surgery)<details><summary>Surgery</summary>  
+      * [RecipeDef](NQualityOfLife.Medical.Surgery.RecipeDef)
+      * [](NQualityOfLife.Medical.Surgery.Utils_Surgery)<details><summary>Utils_Surgery</summary>  
+        * [CanEverFail](NQualityOfLife.Medical.Surgery.CanEverFail)
+        * [RestorePartAndSpawnAllPreviousParts](NQualityOfLife.Medical.Surgery.RestorePartAndSpawnAllPreviousParts)
+  * [](.)<details><summary>NQualityOfLife.World</summary>  
+    * [FactionExtensions](NQualityOfLife.World.FactionExtensions)
+    * [FactionRelationUtility](NQualityOfLife.World.FactionRelationUtility)
+  * [](.)<details><summary>NQualityOfLife.Progression</summary>  
+  * [](.)<details><summary>NQualityOfLife.UI_</summary>  
+    * [](NQualityOfLife.UI_.HyperLinks)<details><summary>HyperLinks</summary>  
