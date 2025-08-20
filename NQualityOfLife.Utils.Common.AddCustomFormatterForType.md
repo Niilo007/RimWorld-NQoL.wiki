@@ -55,7 +55,11 @@ private UnOrderedList<Line> _drawnLines = [];
 
 //...
 
-NQualityOfLife.Utils.Common.AddCustomFormatterForType<System.Windows.Shapes.Line>(formatter: (object? o, NQualityOfLife.Utils.Common.DisplayModeFlags flags) => {
+NQualityOfLife.Utils.Common.AddCustomFormatterForType<System.Windows.Shapes.Line>(formatter: (o, flags) => {
+    if (o is null)
+    {
+        return NQualityOfLife.Utils.Common.Strings.nullSymbol;
+    }
     if (o is System.Windows.Shapes.Line l)
     {
         return $"{nameof(System.Windows.Shapes.Line)}{{({l.X1.RoundToInt()}, {l.Y1.RoundToInt()})<->({l.X2.RoundToInt()}, {l.Y2.RoundToInt()})}}";
