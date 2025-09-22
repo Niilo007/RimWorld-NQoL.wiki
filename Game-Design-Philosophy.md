@@ -28,6 +28,21 @@ I find this to not be a fun element of gameplay.
 
 This section will provide my general thoughts on game design, not limited to RimWorld or any other specific game.
 
+### Rules Of Game Design
+
+Here i will attempt to create a list of universal-ish rules that should be followed to make a game enjoyable.
+
+#### 1. No Hidden Mechanics
+
+A game should not have mechanics that are hidden from the player.    
+If the player never sees it and it doesn't improve the experience, it's probably bad.    
+examples where games break this rule and suffer for it: [Project Zomboid Nutrition System](#Project-Zomboid-Nutrition-System), [Project Zomboid Zombie Memory](#Project-Zomboid-Zombie-Memory)
+
+#### 2. No Unfair AI
+
+If a game has AI enemies, they should not be unfair, or at least they must not feel unfair.    
+examples where games break this rule and suffer for it: [Project Zomboid Zombie Memory](#Project-Zomboid-Zombie-Memory)
+
 ## Examples
 
 This section will provide examples of game design decisions that i have found to be either notably bad or good from the player's perspective.
