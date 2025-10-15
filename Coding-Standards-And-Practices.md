@@ -82,6 +82,10 @@ Here will be important definitions for general coding and for NQoL
 
 --------------------------------------------
 
+### Instance
+
+--------------------------------------------
+
 ### Shallow Copy
 
 A shallow copy creates a new object with the same values as the original, but it does not create copies of the objects referenced by the original. Instead, both the original and the copy share references to the same instances of any reference-type fields. This means changes to shared referenced objects will affect both the original and the copy.
