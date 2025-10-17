@@ -28,6 +28,42 @@ namespace NQualityOfLife
 
 --------------------------------------------
 
+## Class Structuring
+
+```csharp
+public class SomeClass
+{
+    #region Static Fields And Constants
+    private const float __someConstant = 5;
+    #endregion
+    #region Static Constructor
+    static SomeClass()
+    {
+
+    }
+    #endregion
+    #region Nested Types
+    #endregion
+    #region Fields
+    public bool publicField:
+    protected float _protectedField;
+    private float __privateField;
+    #endregion
+    #region Constructors
+    public SomeClass()
+    {
+
+    }
+    #endregion
+    #region Properties
+    #endregion
+    #region Methods
+    #endregion
+}
+```
+
+--------------------------------------------
+
 ## QA Tests
 
 ```csharp
