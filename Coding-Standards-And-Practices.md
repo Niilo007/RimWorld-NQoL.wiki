@@ -219,3 +219,9 @@ It refers to the self-referential nature of the structure or behavior.
 A directory search algorithm that looks inside subdirectories is recursive.
 
 --------------------------------------------
+
+### Scalar
+A non-vector number.   
+[wikipedia](https://en.wikipedia.org/wiki/Scalar_(mathematics))
+
+--------------------------------------------
