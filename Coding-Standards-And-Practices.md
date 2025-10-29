@@ -55,6 +55,8 @@ public class SomeClass
 
     }
     #endregion
+    #region Indexers
+    #endregion
     #region Properties
     #endregion
     #region Methods
