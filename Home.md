@@ -36,6 +36,7 @@
     * ❗[Better Medical Emergency Alert](Better-Medical-Emergency-Alert)
     * ℹ[Better Failed Surgery Letter](Better-Failed-Surgery-Letter)
     * ℹ[Additional Surgery Info Messages](Additional-Surgery-Info-Messages)
+    * 🐕‍🦺[Animal Training Fix](Animal-Training-Fix)
     * 🐼[Better Biodiversity](Better-Biodiversity)
     * 🥩[Improved Prey Selection](Improved-Prey-Selection)
     * 💉[Edit Allowed Disease Events](Edit-Allowed-Disease-Events)
