@@ -4,6 +4,7 @@
 * 🐺[Animal Behaviours](Animal-Behaviours)
 * 🐼[Better Biodiversity](Better-Biodiversity)
 * 🥩[Improved Prey Selection](Improved-Prey-Selection)
+* 🐕‍🦺[Animal Training Fix](Animal-Training-Fix)
 
 ------------------------------------------------------
 
