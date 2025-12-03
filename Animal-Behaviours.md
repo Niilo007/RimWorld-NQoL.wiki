@@ -6,6 +6,7 @@
 * 💕[Wild Animal Reproduction](Wild-Animal-Reproduction)
 * 🐼[Better Biodiversity](Better-Biodiversity)
 * 🥩[Improved Prey Selection](Improved-Prey-Selection)
+* 🐕‍🦺[Animal Training Fix](Animal-Training-Fix)
 
 --------------------------------------------------------------------
 
