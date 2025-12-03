@@ -4,6 +4,7 @@
 * 🐺[Animal Behaviours](Animal-Behaviours)
 * 🐼[Better Biodiversity](Better-Biodiversity)
 * 💕[Wild Animal Reproduction](Wild-Animal-Reproduction)
+* 🐕‍🦺[Animal Training Fix](Animal-Training-Fix)
 
 ------------------------------------------------------
 
