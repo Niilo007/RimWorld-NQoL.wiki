@@ -6,6 +6,7 @@
 * 🐺[Animal Behaviours](Animal-Behaviours)
 * 💕[Wild Animal Reproduction](Wild-Animal-Reproduction)
 * 🥩[Improved Prey Selection](Improved-Prey-Selection)
+* 🐕‍🦺[Animal Training Fix](Animal-Training-Fix)
 
 --------------------------------------------
 
