@@ -41,6 +41,7 @@
 | `Verse.Find=>CurrentMap`                  | `Verse.Map_wildAnimalSpawner`             | `RimWorld.WildAnimalSpawner=>DesiredTotalAnimalWeight`
 | `Verse.Find=>CurrentMap`                  | `Verse.Map_wildAnimalSpawner`             | `RimWorld.WildAnimalSpawner=>DesiredAnimalDensity`
 | `Verse.Find=>CurrentMap`                  | `Verse.Map_mapPawns`                      | `Verse.MapPawns=>AllPawnsSpawnedCount`
+| `RimWorld.Fire_fireCount`                 |                                           | 
 
 --------------------------------------------
 
