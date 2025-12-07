@@ -20,6 +20,6 @@ The below image is also using the [colored research levels](Research-Tab-Colors)
 
 ## Known Overlapping Mods
 > Please note that overlapping mods are not necessarily incompatible.
-* N/A
+* 🔗[Clean Research Sort](https://steamcommunity.com/sharedfiles/filedetails/?id=3566639513)
 
 --------------------------------------------
