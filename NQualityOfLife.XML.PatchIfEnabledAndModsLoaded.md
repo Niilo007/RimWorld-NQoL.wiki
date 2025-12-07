@@ -19,7 +19,7 @@
     <useId>bool</useId> <!-- false -->
     <mode>Any | All | Or | And</mode>
     <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
-    <applyVariables>bool</applyVariables> <!-- true -->
+    <applyVariables>bool</applyVariables> <!-- false -->
     <mods>
         <li>string</li>
     </mods>
