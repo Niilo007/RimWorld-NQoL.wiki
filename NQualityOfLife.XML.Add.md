@@ -5,6 +5,7 @@
 * [AddOrReplace](NQualityOfLife.XML.AddOrReplace)
 * [AddIfMissing](NQualityOfLife.XML.AddIfMissing)
 * [AddDeep](NQualityOfLife.XML.AddDeep)
+* [Remove](NQualityOfLife.XML.Remove)
 
 ------------------------------------------------------
 
