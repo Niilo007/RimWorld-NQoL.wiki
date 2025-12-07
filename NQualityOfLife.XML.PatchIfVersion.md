@@ -19,7 +19,7 @@
     <versions>
         <li>string</li>
     </versions>
-    <applyVariables>bool</applyVariables> <!-- true -->
+    <applyVariables>bool</applyVariables> <!-- false -->
     <enabled Class="PatchOperation">
 
     </enabled>
