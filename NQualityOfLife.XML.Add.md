@@ -7,6 +7,7 @@
 * [AddDeep](NQualityOfLife.XML.AddDeep)
 * [Remove](NQualityOfLife.XML.Remove)
 * [Replace](NQualityOfLife.XML.Replace)
+* [Insert](NQualityOfLife.XML.Insert)
 
 ------------------------------------------------------
 
