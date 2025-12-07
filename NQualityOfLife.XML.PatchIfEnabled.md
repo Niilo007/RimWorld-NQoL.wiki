@@ -18,7 +18,7 @@
     <anySetting>
         <li>string</li>
     </anySetting>
-    <applyVariables>bool</applyVariables> <!-- true -->
+    <applyVariables>bool</applyVariables> <!-- false -->
     <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <enabled Class="PatchOperation">
 
