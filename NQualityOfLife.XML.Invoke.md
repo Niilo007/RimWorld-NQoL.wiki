@@ -116,6 +116,18 @@ The parameter must begin and end with `'` to be parsed as a `char`.
 
 --------------------------------------------
 
+#### Degrees
+```xml
+<parameters>
+    <li>360°</li>
+    <li>0°</li>
+    <li>25.53°</li>
+    <li>-314°</li>
+</parameters>
+```
+
+--------------------------------------------
+
 ### Errors
 
 --------------------------------------------
@@ -369,6 +381,52 @@ The below code will print the following message to the log -> '`NQoL - XML Patch
 </Operation>
 <Operation Class="NQualityOfLife.XML.ClearVariable">
     <name>{now}</name>
+</Operation>
+```
+
+--------------------------------------------
+
+#### Used In Example:
+* [Utils.Rand](NQualityOfLife.Utils.Rand)
+* [Invoke](NQualityOfLife.XML.Invoke)
+* [Log](NQualityOfLife.XML.Log)
+* [ClearVariable](NQualityOfLife.XML.ClearVariable)
+* [Units.Degrees](NQualityOfLife.Units.Degrees)
+
+The below code will print the following message to the log -> '`NQoL - Results: RandDegrees: '31.73104°' / Value: '31.73104'`'
+
+```xml
+<Operation Class="NQualityOfLife.XML.Invoke">
+    <type>NQualityOfLife.Utils.Rand</type>
+    <method>RandDegrees</method>
+    <toVar>{deg}</toVar>
+    <done Class="NQualityOfLife.XML.Invoke">
+        <type>NQualityOfLife.Units.Degrees</type>
+        <propertyGet>Value</propertyGet>
+        <parameters>
+            <li>{deg}</li>
+        </parameters>
+        <toVar>{degVal}</toVar>
+        <done Class="NQualityOfLife.XML.Log">
+            <applyVariables>true</applyVariables>
+            <message>Results: RandDegrees: '{deg}' / Value: '{degVal}'</message>
+            <done Class="NQualityOfLife.XML.ClearVariable">
+                <names>
+                    <li>{deg}</li>
+                    <li>{degVal}</li>
+                </names>
+            </done>
+            <error Class="NQualityOfLife.XML.Log">
+                <warning>Error in invoke test!</warning>
+            </error>
+        </done>
+        <error Class="NQualityOfLife.XML.Log">
+            <warning>Error in invoke test!</warning>
+        </error>
+    </done>
+    <error Class="NQualityOfLife.XML.Log">
+        <warning>Failed to get: 'NQualityOfLife.Utils.Rand:RandDegrees'!</warning>
+    </error>
 </Operation>
 ```
 
