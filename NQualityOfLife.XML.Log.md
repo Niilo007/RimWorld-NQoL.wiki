@@ -82,6 +82,11 @@ tba
 
 ----------------------
 
+### `<debug>`
+When `true`, only print in NQoL debug mode.
+
+----------------------
+
 ### `<done>`
 The patch operation to perform when this one has completed successfully.
 
