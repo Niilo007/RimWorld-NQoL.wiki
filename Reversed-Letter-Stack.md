@@ -14,10 +14,10 @@
 * Must be enabled in settings.
 * New letters will appear at the top rather than the bottom of the letter stack.
 
-------------------------------------------------------
+--------------------------------------------
 
 ## Known Overlapping Mods
 > Please note that overlapping mods are not necessarily incompatible.
-* N/A
+* 🔗[Letter Reorderer](https://steamcommunity.com/sharedfiles/filedetails/?id=2289776157)
 
 --------------------------------------------
