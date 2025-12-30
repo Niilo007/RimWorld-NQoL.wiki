@@ -63,11 +63,11 @@
     * 🐛[Infestation Food Attraction](Infestation-Food-Attraction)
     * 🌍[World Project](World-Project)
   * [](.)<details><summary>Misc Features</summary>  
-    * [No Narrow Heads](No-Narrow-Heads)
-    * [Show Hair With Hats](Show-Hair-With-Hats)
+    * 🧑[No Narrow Heads](No-Narrow-Heads)
+    * 👒[Show Hair With Hats](Show-Hair-With-Hats)
     * ❄[Larger Snow Particles](Larger-Snow-Particles)
     * 〰[No Terrain Scatter](No-Terrain-Scatter)
-    * [Realistic Tree Rendering](Realistic-Tree-Rendering)
+    * 🌲[Realistic Tree Rendering](Realistic-Tree-Rendering)
     * 🔇[Silent Doors](Silent-Doors)
     * 🔔[Game Boot Sound](Game-Boot-Sound)
   * [](.)<details><summary>Optimizations</summary>  
@@ -75,7 +75,7 @@
     * 🥚[Egg Layer Comp](Egg-Layer-Comp)
     * 🤰[Pregnancy Hediff](Pregnancy-Hediff)
   * [](.)<details><summary>Fixes</summary>  
-    * [Fix Broken Texture Masks](Fix-Broken-Texture-Masks)
+    * ❌[Fix Broken Texture Masks](Fix-Broken-Texture-Masks)
   * [](.)<details><summary>Tools</summary>  
     * 🔍[Def Finder](Def-Finder)
       * 🔍[Standard Search](Def-Finder#standard-search)
