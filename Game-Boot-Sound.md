@@ -7,6 +7,7 @@
 --------------------------------------------------------------------
 
 ## Usage
+Play the selected notification sound when the game loads to the main menu.
 
 --------------------------------------------
 
