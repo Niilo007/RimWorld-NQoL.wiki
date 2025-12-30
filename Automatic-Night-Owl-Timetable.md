@@ -8,6 +8,7 @@
 --------------------------------------------------------------------
 
 ## Usage
+When enabled, newly recruited night owl pawns are automatically assigned to the optimal night owl sleep schedule.
 
 --------------------------------------------
 
