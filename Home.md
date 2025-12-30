@@ -68,6 +68,7 @@
     * ❄[Larger Snow Particles](Larger-Snow-Particles)
     * 〰[No Terrain Scatter](No-Terrain-Scatter)
     * [Realistic Tree Rendering](Realistic-Tree-Rendering)
+    * 🔇[Silent Doors](Silent-Doors)
   * [](.)<details><summary>Optimizations</summary>  
     * 🔲[Holding Platform Target Comp](Holding-Platform-Target-Comp)
     * 🥚[Egg Layer Comp](Egg-Layer-Comp)
