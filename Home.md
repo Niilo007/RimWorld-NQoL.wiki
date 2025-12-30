@@ -69,6 +69,7 @@
     * 〰[No Terrain Scatter](No-Terrain-Scatter)
     * [Realistic Tree Rendering](Realistic-Tree-Rendering)
     * 🔇[Silent Doors](Silent-Doors)
+    * 🔔[Game Boot Sound](Game-Boot-Sound)
   * [](.)<details><summary>Optimizations</summary>  
     * 🔲[Holding Platform Target Comp](Holding-Platform-Target-Comp)
     * 🥚[Egg Layer Comp](Egg-Layer-Comp)
