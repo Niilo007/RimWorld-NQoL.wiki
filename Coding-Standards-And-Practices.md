@@ -227,3 +227,25 @@ A non-vector number.
 [wikipedia](https://en.wikipedia.org/wiki/Scalar_(mathematics))
 
 --------------------------------------------
+
+### Big-Endian
+
+The first byte in the data is the most significant one.
+
+[wikipedia](https://en.wikipedia.org/wiki/Endianness)
+
+#### Example:
+The first `byte` in the array is the most significant bit for the `int`
+```csharp
+public static int ReadBigEndianInt32(byte[] bytes) => (bytes[0] << 24) + (bytes[1] << 16) + (bytes[2] << 8) + bytes[3];
+```
+```csharp
+public static void WriteBigEndianInt32(Stream stream, int value)
+{
+    stream.WriteByte((byte)(value >> 24));
+    stream.WriteByte((byte)(value >> 16));
+    stream.WriteByte((byte)(value >> 8));
+    stream.WriteByte((byte)value);
+}
+```
+--------------------------------------------
