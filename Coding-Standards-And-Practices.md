@@ -248,4 +248,36 @@ public static void WriteBigEndianInt32(Stream stream, int value)
     stream.WriteByte((byte)value);
 }
 ```
---------------------------------------------
+------------------------------------------------------------------------------------------------------------------------------------
+
+## Implicitly Pure Methods
+
+```csharp
+// Static method with inputs
+public static int StaticVoid(int someInt)
+{
+}
+```
+
+## Implicitly Impure Methods
+
+```csharp
+// Static void method with inputs
+public static void StaticVoid(int someInt)
+{
+}
+```
+```csharp
+// Static void method with no inputs
+public static void StaticVoid()
+{
+}
+```
+```csharp
+// Static method with no inputs
+public static int StaticVoid()
+{
+}
+```
+
+------------------------------------------------------------------------------------------------------------------------------------
