@@ -9,16 +9,20 @@
 --------------------------------------------
 
 ```csharp
+#define CONTRACTS_FULL
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+#if !NoUnity
+using UnityEngine;
+#endif
 using NQualityOfLife;
 using NQualityOfLife.MiscFixes;
+using Math = NQualityOfLife.Utils.Math;
 using NQualityOfLife.Settings;
 using NQualityOfLife.Utils;
-using UnityEngine;
 #nullable enable
 
 namespace NQualityOfLife
