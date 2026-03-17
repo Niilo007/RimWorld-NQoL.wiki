@@ -9,6 +9,7 @@
 ## Usage
 
 * Selecting a building or item will show the 'Select similar' gizmo.
+* Right clicking the gizmo will select all similar things on the map.
 
 ### Selecting a building
 * After activating the gizmo with a building selected.
