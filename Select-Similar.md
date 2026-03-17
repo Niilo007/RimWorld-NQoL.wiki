@@ -37,5 +37,6 @@
 ## Known Overlapping Mods
 > Please note that overlapping mods are not necessarily incompatible.
 * 🔗[Allow Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=761421485)
+* 🔗[Select Similar](https://steamcommunity.com/sharedfiles/filedetails/?id=3349675904)
 
 --------------------------------------------
