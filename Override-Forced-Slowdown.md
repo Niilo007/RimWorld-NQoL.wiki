@@ -14,6 +14,8 @@
 When enabled in the settings, pressing any of the time speed buttons (2-4) will override (disable) forced slowdown for 20 in game seconds.   
 Holding down one of the buttons disables forced slowdown for as long as the button is held.   
 
+You can disable the notification message by using the [message text filter](Message-Filter#by-text)
+
 --------------------------------------------
 
 ## Known Overlapping Mods
