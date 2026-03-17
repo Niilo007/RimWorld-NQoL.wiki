@@ -14,13 +14,19 @@
 
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfModsLoaded">
-    <useName>bool</useName>
-    <useId>bool</useId>
-    <mode>Any | All | Or | And</mode>
-    <applyVariables>bool</applyVariables> <!-- false -->
+    <useName>bool</useName> <!-- true -->
+    <useId>bool</useId> <!-- false -->
+    <mode>Any | All | Or | And</mode> <!-- Invalid -->
     <mods>
         <li>string</li>
     </mods>
+    <useName2>bool</useName2> <!-- false -->
+    <useId2>bool</useId2> <!-- false -->
+    <mode2>Any | All | Or | And</mode2> <!-- Invalid -->
+    <mods2>
+        <li>string</li>
+    </mods2>
+    <applyVariables>bool</applyVariables> <!-- false -->
     <loaded Class="PatchOperation">
 
     </loaded>
@@ -33,6 +39,8 @@
 --------------------------------------------
 
 ## Usage
+
+If `mods2` is used, the results from `mods2` and `mods` must both be true for `loaded` to be performed
 
 --------------------------------------------
 
