@@ -23,7 +23,7 @@
 
 ### Disease Must Be Visible For Germ Spread
 
-### Animal Pen Filers
+### Animal Pen Filters
 
 Sick animals can be designated to a separate pen from healthy animals.
 
