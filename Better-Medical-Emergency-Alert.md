@@ -12,6 +12,7 @@
 ## Usage
 
 * Enabling the option in settings will add more information to the medical emergency alert, and improve the conditions for when it is shown.
+* When ~~[Triage]()~~ is also enabled, makes the alert consider bleeding pawns better than in vanilla.
 
 ![What the better alert looks like in game.](https://images.steamusercontent.com/ugc/53577969694059261/417B4CBD286A68D91E66B5AE126BFC0121FBD19B/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
