@@ -63,4 +63,13 @@ In [project zomboid](https://store.steampowered.com/app/108600/Project_Zomboid/)
 
 ### Fun / Good
 
+--------------------------
+
+## Maps And Waypoints
+
+### Ideas
+
+* In addition to a waypoint/marker system, a map should also allow designating areas in addition to the usual point based waypoints.
+  * Would be good for many games, like minecraft, zomboid and others.
+
 --------------------------------------------
