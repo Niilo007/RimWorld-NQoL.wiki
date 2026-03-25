@@ -73,5 +73,7 @@ In [project zomboid](https://store.steampowered.com/app/108600/Project_Zomboid/)
   * Would be good for many games, like minecraft, zomboid and others.
 * Drawing lines on a map would also be useful, including lines with arrows to indicate directionality.
 * Moving existing waypoints via dragging may be a nice QoL feature, would need to hold some modifier key and then click and drag. Modifier key is to prevent accidental movement of waypoints
+* Waypoints should have some way of tagging/categorizing them, so with a lot of waypoints, the player could hide certain categories/tags
+  * Tags or categories could be stuff like 'Ore Deposits' or similar
 
 --------------------------------------------
