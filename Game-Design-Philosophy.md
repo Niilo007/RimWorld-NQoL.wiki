@@ -72,5 +72,6 @@ In [project zomboid](https://store.steampowered.com/app/108600/Project_Zomboid/)
 * In addition to a waypoint/marker system, a map should also allow designating areas in addition to the usual point based waypoints.
   * Would be good for many games, like minecraft, zomboid and others.
 * Drawing lines on a map would also be useful, including lines with arrows to indicate directionality.
+* Moving existing waypoints via dragging may be a nice QoL feature, would need to hold some modifier key and then click and drag. Modifier key is to prevent accidental movement of waypoints
 
 --------------------------------------------
