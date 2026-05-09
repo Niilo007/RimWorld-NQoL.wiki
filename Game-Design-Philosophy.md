@@ -75,5 +75,7 @@ In [project zomboid](https://store.steampowered.com/app/108600/Project_Zomboid/)
 * Moving existing waypoints via dragging may be a nice QoL feature, would need to hold some modifier key and then click and drag. Modifier key is to prevent accidental movement of waypoints
 * Waypoints should have some way of tagging/categorizing them, so with a lot of waypoints, the player could hide certain categories/tags
   * Tags or categories could be stuff like 'Ore Deposits' or similar
+* Having a description field for waypoints could be nice
+* Waypoints should ideally have 2 name fields, one short and one long, the short one can be used for map markers and in game rendering, where the long name and description is displayed on hover on the map, or when looking at the waypoint in game
 
 --------------------------------------------
