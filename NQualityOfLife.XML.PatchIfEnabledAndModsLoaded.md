@@ -15,14 +15,24 @@
 ```xml
 <Operation Class="NQualityOfLife.XML.PatchIfEnabledAndModsLoaded">
     <settingKey>string</settingKey>
-    <useName>bool</useName> <!-- true -->
-    <useId>bool</useId> <!-- false -->
-    <mode>Any | All | Or | And</mode>
     <debugAlwaysEnabled>bool</debugAlwaysEnabled> <!-- false -->
     <applyVariables>bool</applyVariables> <!-- false -->
+    <!-- Conditions: -->
+    <!-- Mods: -->
+    <useName>bool</useName> <!-- true -->
+    <useId>bool</useId> <!-- false -->
+    <mode>Any | All | Or | And</mode> <!-- Mode.Invalid -->
     <mods>
         <li>string</li>
     </mods>
+    <!-- Mods2: -->
+    <useName2>bool</useName2> <!-- false -->
+    <useId2>bool</useId2> <!-- false -->
+    <mode2>Any | All | Or | And</mode2> <!-- Mode.Invalid -->
+    <mods2> <!-- Optional -->
+        <li>string</li>
+    </mods2>
+    <!-- Branches: -->
     <loaded Class="PatchOperation">
 
     </loaded>
