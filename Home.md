@@ -11,6 +11,7 @@
     * 🟩[Research Tab Colors](Research-Tab-Colors)
     * 🔀[Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
     * 🗺[Road Colors](Road-Colors)
+    * 🌋[Geothermal Placement Overlay](Geothermal-Placement-Overlay)
     * 🚫[No Default Storage Filters](No-Default-Storage-Filters)
     * 🔢[Default Storage Priority](Default-Storage-Priority)
     * 📦[Storage Tab](Storage-Tab)
