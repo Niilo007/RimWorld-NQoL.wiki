@@ -252,6 +252,29 @@ public static void WriteBigEndianInt32(Stream stream, int value)
     stream.WriteByte((byte)value);
 }
 ```
+
+--------------------------------------------
+
+### Decorated Member
+
+A decorated member refers to a type with an attribute.
+
+#### Examples
+
+The `ClearData` method below has been 'decorated' with a `ImpureAttribute`.  
+Meaning that the `ClearData` method is the decorated member.
+
+```csharp
+/// <summary></summary>
+/// <remarks><see cref="ImpureAttribute.Impurity"/> -&gt; <see cref="ImpureAttribute.Impurity.WritesGlobalState">WritesGlobalState</see></remarks>
+[Impure(ImpureAttribute.Impurity.WritesGlobalState)]
+internal static void ClearData()
+{
+    hasData = false;
+    _geysers = null;
+}
+```
+
 ------------------------------------------------------------------------------------------------------------------------------------
 
 ## Implicitly Pure Methods
