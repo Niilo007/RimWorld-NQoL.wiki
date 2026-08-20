@@ -35,6 +35,8 @@ Pregnant pawns will generally avoid danger.
 
 ### Cave Dwellers
 
+Below is a picture of a pile of bones that is a result of dweller animals.
+
 ![Pile of bones outside some caves](https://imgur.com/2cQlyvy.png)
 
 #### Bears
