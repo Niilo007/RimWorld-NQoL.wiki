@@ -35,6 +35,8 @@ Pregnant pawns will generally avoid danger.
 
 ### Cave Dwellers
 
+![Pile of bones outside some caves](https://imgur.com/2cQlyvy)
+
 #### Bears
 
 Bears will occupy any free caves they find. They will stash corpses in their dwelling to eat later.
