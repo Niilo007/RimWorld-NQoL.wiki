@@ -21,6 +21,9 @@ Pregnant wolves in the late stages of pregnancy will break off from the pack and
 
 Pregnant pawns will generally avoid danger.
 
+Below is a picture of a wolf pack composed of a wolf mom and puppy.
+![Pack composed of a wolf mom and recently born puppy](https://imgur.com/3JOqsHq.png)
+
 <!-- ![Pack of wolves hunting a horse as a pack.](https://media.discordapp.net/attachments/632790371256238120/1293460316503539734/image.png?ex=67dd074a&is=67dbb5ca&hm=788a82c9a8f4a7c2270d27ae346a43712ab88fbf21d16c43ad6b5c72ed5d373a&=&format=webp&quality=lossless)-->
 
 ## Dwellers
@@ -36,7 +39,6 @@ Pregnant pawns will generally avoid danger.
 ### Cave Dwellers
 
 Below is a picture of a pile of bones that is a result of dweller animals.
-
 ![Pile of bones outside some caves](https://imgur.com/2cQlyvy.png)
 
 #### Bears
