@@ -60,6 +60,7 @@
     * ❣[CPR](CPR)
     * 🔬[Research Changes](Research-Changes)
     * ❔[Start With No Research](Start-With-No-Research)
+    * 🔥[No Forced Rain](No-Forced-Rain)
     * 💡[Tech Level Progression](Tech-Level-Progression)
     * 🐛[Infestation Food Attraction](Infestation-Food-Attraction)
     * 🌍[World Project](World-Project)
