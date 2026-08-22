@@ -16,6 +16,9 @@ Holding down one of the buttons disables forced slowdown for as long as the butt
 
 You can disable the notification message by using the [message text filter](Message-Filter#by-text)
 
+
+Optionally you can also disable the forced slowdown entirely by enabling the "Never Force Slowdown" option under the main toggle in the nested setting section.
+
 --------------------------------------------
 
 ## Known Overlapping Mods
