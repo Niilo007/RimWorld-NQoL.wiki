@@ -19,3 +19,9 @@ When enabled in settings, things like campfires and torches may cause nearby fla
 * N/A
 
 --------------------------------------------
+
+## Technical
+
+The behavior is applied to torches and campfires via the `FireSpreader_Properties` and `FireSpreader_Comp`.
+
+--------------------------------------------
