@@ -62,6 +62,7 @@
     * 🔬[Research Changes](Research-Changes)
     * ❔[Start With No Research](Start-With-No-Research)
     * 🔥[No Forced Rain](No-Forced-Rain)
+    * 🔥[Campfires Spread Fire](Campfires-Spread-Fire)
     * 💡[Tech Level Progression](Tech-Level-Progression)
     * 🐛[Infestation Food Attraction](Infestation-Food-Attraction)
     * 🌍[World Project](World-Project)
