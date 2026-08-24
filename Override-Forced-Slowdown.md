@@ -6,6 +6,7 @@
 * ✉[Close All Letters](Close-All-Letters)
 * 🔂[Contextual Next Thing](Contextual-Next-Thing)
 * 🔣[Select Similar](Select-Similar)
+* 🥁[Undraft After Rescue](Undraft-After-Rescue)
 
 --------------------------------------------------------------------
 
