@@ -8,6 +8,7 @@
       * 🔀[In Game](Organize-Main-Tabs#In-Game)
     * ⏩[Override Forced Slowdown](Override-Forced-Slowdown)
     * ⏭[Research Queue](Research-Queue)
+    * 🥁[Undraft After Rescue](Undraft-After-Rescue)
     * 🟩[Research Tab Colors](Research-Tab-Colors)
     * 🔀[Research Tab Procedural Organization](Research-Tab-Procedural-Organization)
     * 🗺[Road Colors](Road-Colors)
