@@ -5,6 +5,7 @@
 #### Related:
 
 * ❄[Larger Snow Particles](Larger-Snow-Particles)
+* 🔥[Campfires Spread Fire](Campfires-Spread-Fire)
 
 --------------------------------------------------------------------
 
