@@ -1,6 +1,142 @@
 ```mermaid
 classDiagram
 namespace NQoLUnits{
+class Joule
+}
+IEnergy ..> Joule : Dependency
+namespace NQoLUnits{
+        class IEnergy
+}
+IFloat ..> Joule : Dependency
+namespace Core{
+        class IFloat
+}
+IValue1 ..> Joule : Dependency
+namespace Core{
+        class IValue1
+}
+IInterface ..> Joule : Dependency
+namespace Core{
+        class IInterface
+}
+IExtendedEquality1 ..> Joule : Dependency
+namespace Core{
+        class IExtendedEquality1
+}
+IDimension ..> Joule : Dependency
+namespace NQoLBasicUnits{
+        class IDimension
+}
+IDimensionallyEquivalent2 ..> Joule : Dependency
+namespace Core{
+        class IDimensionallyEquivalent2
+}
+Torque -- Joule : Link
+namespace NQoLUnits{
+        class Torque
+}
+IMetricSystemFloats ..> Joule : Dependency
+namespace NQoLBasicUnits{
+        class IMetricSystemFloats
+}
+IMetricSystem ..> Joule : Dependency
+namespace NQoLBasicUnits{
+        class IMetricSystem
+}
+INewWithValue2 ..> Joule : Dependency
+namespace Core{
+        class INewWithValue2
+}
+ElectronVolt -- Joule : Link
+namespace NQoLUnits{
+        class ElectronVolt
+}
+ISolveFor2 ..> Joule : Dependency
+namespace Core{
+        class ISolveFor2
+}
+Watt -- Joule : Link
+namespace NQoLUnits{
+        class Watt
+}
+Second ..> Joule : Dependency
+namespace NQoLBasicUnits{
+        class Second
+}
+Volt -- Joule : Link
+namespace NQoLUnits{
+        class Volt
+}
+Charge ..> Joule : Dependency
+namespace NQoLUnits{
+        class Charge
+}
+MagneticMoment -- Joule : Link
+namespace NQoLUnits{
+        class MagneticMoment
+}
+Tesla ..> Joule : Dependency
+namespace NQoLUnits{
+        class Tesla
+}
+Henry ..> Joule : Dependency
+namespace NQoLUnits{
+        class Henry
+}
+Ampere2 ..> Joule : Dependency
+namespace NQoLUnits{
+        class Ampere2
+}
+Weber ..> Joule : Dependency
+namespace NQoLUnits{
+        class Weber
+}
+Ampere ..> Joule : Dependency
+namespace NQoLUnits{
+        class Ampere
+}
+Pascal -- Joule : Link
+namespace NQoLUnits{
+        class Pascal
+}
+Volume -- Joule : Link
+namespace NQoLBasicUnits{
+        class Volume
+}
+HeatCapacity -- Joule : Link
+namespace NQoLUnits{
+        class HeatCapacity
+}
+Kelvin -- Joule : Link
+namespace NQoLBasicUnits{
+        class Kelvin
+}
+Meter ..> Joule : Dependency
+namespace NQoLBasicUnits{
+        class Meter
+}
+Newton ..> Joule : Dependency
+namespace NQoLUnits{
+        class Newton
+}
+Dimension ..> Joule : Dependency
+namespace NQoLBasicUnits{
+        class Dimension
+}
+AbstractUnit ..> Joule : Dependency
+namespace Core{
+        class AbstractUnit
+}
+Gray ..> Joule : Dependency
+namespace Core{
+        class Gray
+}
+Kg -- Joule : Link
+namespace NQoLUnits{
+        class Kg
+}
+
+namespace NQoLUnits{
 class Farad
 }
 IMetricSystemFloats ..> Farad : Dependency
