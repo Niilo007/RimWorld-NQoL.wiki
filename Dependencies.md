@@ -1,6 +1,84 @@
 ```mermaid
 classDiagram
 namespace NQoLUnits{
+class Pascal
+}
+Newton -- Pascal : Link
+namespace NQoLUnits{
+        class Newton
+}
+Area -- Pascal : Link
+namespace Core{
+        class Area
+}
+Joule -- Pascal : Link
+namespace NQoLUnits{
+        class Joule
+}
+Volume -- Pascal : Link
+namespace NQoLBasicUnits{
+        class Volume
+}
+IMetricSystemFloats ..> Pascal : Dependency
+namespace NQoLBasicUnits{
+        class IMetricSystemFloats
+}
+IMetricSystem ..> Pascal : Dependency
+namespace NQoLBasicUnits{
+        class IMetricSystem
+}
+IDimension ..> Pascal : Dependency
+namespace NQoLBasicUnits{
+        class IDimension
+}
+IInterface ..> Pascal : Dependency
+namespace Core{
+        class IInterface
+}
+IFloat ..> Pascal : Dependency
+namespace Core{
+        class IFloat
+}
+IValue1 ..> Pascal : Dependency
+namespace Core{
+        class IValue1
+}
+IExtendedEquality1 ..> Pascal : Dependency
+namespace Core{
+        class IExtendedEquality1
+}
+ISolveFor2 ..> Pascal : Dependency
+namespace Core{
+        class ISolveFor2
+}
+ISolveFor4 ..> Pascal : Dependency
+namespace Core{
+        class ISolveFor4
+}
+Kelvin ..> Pascal : Dependency
+namespace NQoLBasicUnits{
+        class Kelvin
+}
+Mol -- Pascal : Link
+namespace NQoLUnits{
+        class Mol
+}
+ISolveFor3 ..> Pascal : Dependency
+namespace Core{
+        class ISolveFor3
+}
+Dimension ..> Pascal : Dependency
+namespace NQoLBasicUnits{
+        class Dimension
+}
+```
+
+
+-------------------------------------
+
+```mermaid
+classDiagram
+namespace NQoLUnits{
 class Joule
 }
 IEnergy ..> Joule : Dependency
