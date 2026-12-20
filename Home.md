@@ -28,6 +28,7 @@
       * 💬[By Text](Message-Filter#by-text)
     * 📩[Reversed Letter Stack](Reversed-Letter-Stack)
     * ✉[Close All Letters](Close-All-Letters "Close all letters with middle click.")
+    * 💯[Visible Incident Points](Visible-Incident-Points)
     * 🔣[Select Similar](Select-Similar)
     * 🔂[Contextual Next Thing](Contextual-Next-Thing)
     * 🎲[Starting Pawn Helper](Starting-Pawn-Helper)
